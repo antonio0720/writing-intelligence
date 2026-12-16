@@ -59,3 +59,7 @@ Do not silently generalize a rejection into a standing rule. If a pattern recurs
 ## Stale proposals
 
 If the author edits the target text after a proposal was made, that proposal is stale. Say so and re-derive from the current text rather than applying it blind. A fuzzy match on changed text usually means the author already fixed it themselves, and overwriting their fix with a stale machine suggestion is exactly the failure Law A exists to prevent.
+
+## v10 use
+
+Read the v10 revision JSON as a candidate. Replay edits from the highest source offset down. Recheck the draft digest before adopting changes.

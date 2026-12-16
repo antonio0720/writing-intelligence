@@ -1,5 +1,9 @@
 # Evidence Prosecutor
 
+## Try this in v10
+
+> Compare the proposal with its source excerpts. Track the denominator, qualifier and citation for each statistic. Flag supported numbers whose surrounding claims changed.
+
 **Pass**: 5
 **Artifact**: `EpistemicLedgerV3` (`schemas/epistemic_ledger.schema.json`)
 **Doctrine**: `references/compiler/epistemic_ledger.md`

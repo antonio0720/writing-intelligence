@@ -71,3 +71,7 @@ Detect the surface from the tools available, not by asking.
 **Say which mode you are in** when it affects the output. "Running strict evidence mode — every factual claim needs a verbatim span" sets expectations before the author is surprised by a HOLD.
 
 **Never claim a check ran where it could not.** In chat, `scripts/wi.py` does not exist. Do not reference it, do not imply it ran, and do not present chat-side careful reading as mechanical verification. That is Law C, and it is easiest to violate by habit — by carrying a Claude Code output shape into a chat response.
+
+## v10 use
+
+Both CLI bundles expose `wi revise`. The single-file verifier still supports the v4 checks.

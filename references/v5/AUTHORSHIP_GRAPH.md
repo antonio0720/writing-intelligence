@@ -548,3 +548,7 @@ That last pair of lines is Law C in its executable form. The tool says what it c
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Trace the accepted revision to its original source and record the actual reviewer separately.

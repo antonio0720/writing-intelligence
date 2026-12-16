@@ -1,5 +1,10 @@
 # Genre Pack: Sales Copy
 
+## Try this in v10
+
+> Revise this outreach into a 90-word note. Start with the buyer's stated problem, retain the trial terms and end with one low-pressure question.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

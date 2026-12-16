@@ -1,5 +1,8 @@
 # references/v8 — Story Intelligence
 
+**Using v10.** Separate narration from dialogue. Compare the edited scene against the existing story state before adopting a shorter version.
+
+
 v8 is the fiction half of Writing Intelligence brought up to the evidence standard v4–v7 built. It was delivered as four independent packages, each built and tested on its own, and folded into this repository additively — no v4–v7 file changed behaviour, and nothing from the four packages was dropped.
 
 **The v8 rule:** *a structural pass is not a good novel.* Mechanical consistency, interpretive signal, human editorial judgment and independent reader reception are four states, and no engine promotes one into another. Every publication gate returns HOLD (exit 3) by design.
@@ -46,4 +49,4 @@ bash scripts/test-v8.sh
 
 All four suites, the positive controls, the refusals (exit 2), the publication holds (exit 3), and the 340-requirement count.
 
-> **v9 preview (proposal, not a release):** the authorship-provenance work on PR #8 lives in [`../v9/README.md`](../v9/README.md). Craft guidance elsewhere in v8 that prescribed alternating or varying sentence lengths by formula is superseded in practice by v9's meaning-led rule: cadence follows the thought. It does not amend the law text above; v8.0.0 remains the published release.
+> In v10, use the [authorship tools](../v9/README.md) for memoir and the revision command on narration only. Preserve dialogue and story facts. Cadence follows the thought.

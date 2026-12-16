@@ -1,5 +1,8 @@
 # Fourth Independent Writing Intelligence v8 ZIP — JAPAN STORY OS
 
+For Writing Intelligence v10 use the Story bundle. Keep names, place, period, dialogue and romanization intact when tightening narration. The following package record preserves its original scope.
+
+
 This deliverable is **ZIP #4 / FINAL INDEPENDENT PART**, intended for later combination with the earlier three user-requested packages. It includes JP-181–JP-340, references to the cumulative 001–340 plan, and executable **offline** prototype checks. It is not an official v8 upstream release or a new canonical storyworld backend.
 
 **Start here:** `extensions/wi8/japan04/README.md`.

@@ -377,3 +377,7 @@ Not run: paraphrase support — WI_JUDGMENT_UNAVAILABLE, offline.
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Resolve permitted assistance before selecting register or intensity.

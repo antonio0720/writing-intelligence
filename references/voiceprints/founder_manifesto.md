@@ -1,5 +1,10 @@
 # Voiceprint: Founder Manifesto
 
+## Try this in v10
+
+> Shape this into a founder letter. Keep the specific decision I made and its cost. Mark any personal story that lacks support in my notes.
+
+
 ## Identity
 
 Vision-heavy. Conviction-dense. Future-claiming. The writer speaks from a

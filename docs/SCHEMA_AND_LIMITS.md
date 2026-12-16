@@ -1,5 +1,11 @@
 # Data Model: Noncanonical Normalized Projections
 
+## v10 revision report
+
+The default `wi revise` report contains `status`, `draft`, source and draft SHA-256 values, `before`, `after`, `edits`, `citation_spans` and category `totals`. Optional sample and overlap fields depend on the supplied inputs. Each edit uses a zero-based start and exclusive end in original Unicode characters. Citation spans identify review locations only.
+
+Use UTF-8 text up to 1,000,000 bytes per file. Limit a run to 64 literal locks, each at most 256 characters, and 10,000 candidate edits. On HOLD, stdout is empty and stderr carries the reason. The arc representation below remains a separate format.
+
 ## Provenance-bearing records
 
 `wi.arc.projection/v1` contains only: source identity, scope, characters, events, and semantic assertions. Events carry a *fixture/adapter-supplied* total world order and scene identifiers. The assertions may represent a `want`, `need`, `belief`, `ghost`, `arc_turn`, `choice`, `impact`, `relationship`, `cost` or `ending`, with stable identity and a version-specific record ID.

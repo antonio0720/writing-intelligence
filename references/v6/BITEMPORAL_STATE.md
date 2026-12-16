@@ -360,3 +360,7 @@ The last row is the one that cannot be answered without a knowledge axis, and it
 *A correction does not make the earlier report false. It makes it superseded, and those are different words because they are different facts.*
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Keep effective dates distinct from the date the writer approved a revised sentence.

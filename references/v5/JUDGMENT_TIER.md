@@ -368,3 +368,7 @@ The `Ran (judgment): none` line in every proof output this repository produces i
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Separate a measured contraction count from a reader’s judgment that the voice feels natural.

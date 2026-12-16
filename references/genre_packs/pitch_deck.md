@@ -1,5 +1,10 @@
 # Genre Pack: Pitch Deck / Investor Presentation
 
+## Try this in v10
+
+> Reduce each slide to one claim and its strongest supporting figure. Keep the reporting period visible. Put assumptions and definitions in speaker notes.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

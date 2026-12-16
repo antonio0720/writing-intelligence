@@ -629,3 +629,7 @@ Changing the meaning of `verified`, `stale`, `BLOCK`, `permitted`, `source quara
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Keep drafts and comparison reports private. A review report includes the proposed prose.

@@ -1,4 +1,7 @@
-# Writing Intelligence v9 — Benchmarks
+# Writing Intelligence v10 — Benchmarks
+
+For constrained revision, report word-count compliance, preserved locks, replay accuracy and refusals separately. Run `python3 -m unittest discover -s tests/v10`. These checks cannot establish editorial preference.
+
 
 Two classes of benchmark, measured two different ways, because they answer two different questions.
 

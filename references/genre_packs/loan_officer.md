@@ -1,5 +1,10 @@
 # Genre Pack — Loan Officer / Banking Communication
 
+## Try this in v10
+
+> Rewrite this explanation for a first-time borrower. Preserve rate, APR, dates and conditions. Mark estimates clearly and flag anything that sounds like a guarantee.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

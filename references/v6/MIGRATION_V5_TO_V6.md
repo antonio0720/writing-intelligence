@@ -411,3 +411,7 @@ Four things it does that nothing else can:
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Migrate existing state before trying a new edit. Compare the original document after migration.

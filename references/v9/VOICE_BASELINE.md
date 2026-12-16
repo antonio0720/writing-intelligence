@@ -59,3 +59,7 @@ Each measure outside your band is listed with its direction and whether that mea
 ## Withdrawing
 
 Delete the folder. v9 keeps no other copy.
+
+## v10 practice
+
+Compare a sample with `wi revise draft.txt --sample sample.txt`. Inspect mean sentence length, spread and contractions alongside the existing voice baseline. A short sample warrants caution.

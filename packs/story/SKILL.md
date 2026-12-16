@@ -12,6 +12,14 @@ description: Story Intelligence for Writing Intelligence v10 — the four offlin
 
 ---
 
+## Starter prompts for v10
+
+> Cut the train-platform scene to 400 words. The reader must see the missing key before Mara does. Keep her last line verbatim. Track who knows what before and after the cut and flag any clue the ending needs.
+
+> Test two endings against the promise in chapter one. In one ending she gets the job. In the other she turns it down. Show which earlier choice earns each outcome and where the cost becomes visible.
+
+Separate the proposed passage from the story analysis. Use this bundle's engines for supported story checks. For measured line edits, use the runtime companion and review the surviving beats after the cut.
+
 ## What this is
 
 v8 brings the fiction half of Writing Intelligence up to the standard v4–v7 built for evidence. Four engines, each built and tested on its own, folded into one release:

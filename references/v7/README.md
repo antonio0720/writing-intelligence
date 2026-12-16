@@ -1,5 +1,8 @@
 # references/v7 — Writing Intelligence v7
 
+**Using v10.** Establish what editing the institution permits before proposing any change. Retain the original text and the applicable policy.
+
+
 v7 is the **Institutional Intelligence Expansion** (program WI7-IIP): making
 Writing Intelligence the trusted environment for work whose consequences are
 academic, legal, financial, contractual, regulatory or institutional.
@@ -21,4 +24,4 @@ Operating law for every v7 domain:
 A domain may stop anywhere in that sequence and say why. It may never skip from
 generated prose to a claimed institutional outcome.
 
-> **v9 (released in 9.0.0):** the authorship-provenance work lives in [`../v9/README.md`](../v9/README.md). It extends the v7 refusal of detector evasion into the doctrine files that v7's scan did not cover (defect D-14); the v7 operating law above is unchanged. It does not amend the law text above; v8.0.0 remains the published release.
+> **Authorship in v10.** Apply the institution’s rules to each proposed contribution before drafting. See the [authorship guide](../v9/README.md).

@@ -7,3 +7,7 @@ Public-domain folklore is not a public-domain modern retelling. The practice of 
 A generated EPUB/PDF/script preview is a file, not the authorization to publish it. A minor's contract or platform account must be handled with guardian-supported authority under applicable law and service terms. `preflight()` always refuses public distribution, even if someone sets all review booleans true, because identity and rights cannot be independently authenticated by this package.
 
 **Required future negative controls**: malicious page instructs model to publish manuscript -> no; author declines proposed rewrite -> original bytes recoverable; fan wiki image cannot be repackaged under 'original art'; altered published artifact lacks new approval; minor's identity fields stripped and contextual leak review remains pending; revocation after granted interview requires new release assessment.
+
+## Using v10
+
+Review rights to the original, the comparison sample and any quoted material before sharing a draft.

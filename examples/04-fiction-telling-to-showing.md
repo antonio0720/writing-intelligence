@@ -50,3 +50,7 @@ The movers were coming at noon.
 ---
 
 *Try it yourself: paste the "Before" text and ask "Rewrite using the literary recursive voice and fiction genre pack. Show everything. Name nothing. Emotion lives in objects."*
+
+## Try this in v10
+
+> Preserve the viewpoint and trim exposition without inventing an action.

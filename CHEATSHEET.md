@@ -1,5 +1,18 @@
 # Writing Intelligence v10 — Cheatsheet
 
+## Starter prompts
+
+> Tighten this update to 80–90 words. Keep every amount and the words “pending approval” exactly. Show me what changed.
+
+> Make this sound like me using only the attached sample for cadence. Preserve my claims. Show the two changes you are least certain about.
+
+> Compare these drafts. Identify shared passages, changed numbers and changes in certainty. Leave the text alone until I review your findings.
+
+For a quick check, ask for nine words including the citation in “In order to help, we are visiting West Lake [12].” Choose spoken register and lock “West Lake” and “[12]”. Expect “In order to help, we're visiting West Lake [12].”
+
+[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v10.0.0/START_HERE.md)
+
+
 One page. Depth: [`USER_GUIDE.md`](USER_GUIDE.md) · [`SKILL.md`](SKILL.md) · [`references/v6/`](references/v6/CONSTITUTION.md) · [`references/v5/`](references/v5/CONSTITUTION.md) · v8: [`references/v8/README.md`](references/v8/README.md) · v9: [`references/v9/README.md`](references/v9/README.md) · install: [`docs/INSTALL.md`](docs/INSTALL.md)
 
 **Free. MIT. Forever.** — Antonio T. Smith Jr. / Density6 LLC · v10.0.0
@@ -152,7 +165,7 @@ Executable today: B, C, D, E, F, G (claim atoms), H, I, K, L (bundles), **M, N, 
 
 ## Install — one line per surface
 
-**Four bundles.** A bundle may hold at most 200 files. `writing-intelligence.skill` is the runtime (194 files — skill, doctrine, schemas, agents, `scripts/wi.py`, manifests and receipts, fixtures), `writing-intelligence-craft.skill` is the craft library (86 files — genre packs, voiceprints, anti-patterns, compiler references including v8's fiction references, diagnostics) and `writing-intelligence-story.skill` is v8 Story Intelligence (184 files — the four story engines, registers, schemas, suites). `writing-intelligence-authorship.skill` is the **v9 preview** (46 files — `wi-authorship.py`, `wi.py`, `schemas/v9`, `prototypes/wi9`, `references/v9`, `examples/v9`, `tests/v9`); it is not part of the 8.0.0 release and lives on the PR #8 branch until it merges. Install all four. A clone gets you everything at once.
+**Four bundles.** Upload Runtime (200 files), Craft (86), Story (184) and Authorship (71) separately. Both Runtime and Authorship include v10 revision. A clone gets you all four.
 
 ```bash
 # Claude Code / terminal agent — user-scoped skill (everything, one clone)
@@ -167,11 +180,12 @@ curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main
 # ...then the craft and story bundles, uploaded the same way:
 curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/writing-intelligence-craft.skill
 curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/writing-intelligence-story.skill
-# the v9 authorship bundle:
+# Authorship with v10 revision
 curl -LO https://github.com/antonio0720/writing-intelligence/releases/latest/download/writing-intelligence-authorship.skill
 # pinned versions with checksums: https://github.com/antonio0720/writing-intelligence/releases/latest
 
-# CLI only — the deterministic core, one file, no dependencies
+# CLI revision needs both files in the same directory
+curl -fLO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/scripts/wi_revision.py
 curl -O https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/scripts/wi.py && python3 wi.py --version
 
 # Any other LLM — put SKILL.md in the system prompt (CHEATSHEET.md if context is tight)

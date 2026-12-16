@@ -601,3 +601,7 @@ Derivation is scored on **exact set equality against hand-authored expected sets
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Recheck any source that a shortened sentence now appears to support more strongly.

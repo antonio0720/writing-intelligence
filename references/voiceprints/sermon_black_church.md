@@ -1,5 +1,10 @@
 # Voiceprint: Sermon — Black Church Tradition
 
+## Try this in v10
+
+> Use my own sermon sample to place the refrain and pauses. Keep the scripture intact and leave room for a response without inventing what the congregation said.
+
+
 ## Identity
 
 Cadence is theology. Rhythm carries meaning the words alone cannot. The sermon

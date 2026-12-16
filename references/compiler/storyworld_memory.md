@@ -1,5 +1,9 @@
 # Storyworld Memory — Doctrine
 
+## Try this in v10
+
+> Record the revised treaty terms in a proposed continuity note. Separate public knowledge from secrets and list every later scene affected by the date change.
+
 **Schema**: `schemas/storyworld_memory.schema.json`
 
 **Read alongside**: `references/compiler/narrative_intelligence_engine.md`

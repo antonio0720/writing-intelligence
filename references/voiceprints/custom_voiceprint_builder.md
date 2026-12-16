@@ -1,5 +1,10 @@
 # Custom Voiceprint Builder
 
+## Try this in v10
+
+> Compare three samples I wrote for the same audience. Separate recurring habits from topic vocabulary. Test the profile against a fourth sample I held back.
+
+
 ## Purpose
 
 Build a unique voiceprint from a writer's existing samples. This is the

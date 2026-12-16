@@ -111,3 +111,7 @@ report's own tables."
 ## When the Evidence Is Missing
 
 A move needs a source in hand. When the source is absent, do one of: ask the author for it, mark the claim `needs_source`, rewrite the claim to what is known, or cut it. Do not borrow a real-sounding example from this file. Where a competing source disagrees, keep both visible (see `references/diagnostics/source_conflict_detection.md`). A passage whose support is only a plan or a model (a prototype, a forecast) says so in the sentence: planned, prototyped, measured and released are separate states.
+
+## v10 practice
+
+Cut the setup by ten words and keep the observation, qualification and source together.

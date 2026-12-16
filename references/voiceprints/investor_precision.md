@@ -1,5 +1,10 @@
 # Voiceprint: Investor Precision
 
+## Try this in v10
+
+> Compress this update to 120 words. Keep booked revenue, pipeline and forecast distinct. Preserve every date and unit and state the material risk once.
+
+
 ## Identity
 
 Data-forward. Risk-aware. Actionable. The prose exists to inform a capital

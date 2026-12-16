@@ -67,3 +67,7 @@ returns `HOLD` (exit **3**) with, among others, `DECISION_REQUIRED` and `AUTHORI
 - The checker reads local files only and does not look anything up.
 
 Back to [`README.md`](README.md).
+
+## Try this in v10
+
+> After shortening the draft, show which claims lost their anchors.

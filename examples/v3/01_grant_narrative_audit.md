@@ -95,3 +95,7 @@ Apply Writing Intelligence v3.0 with:
 Source: [paste your draft]
 Program data: [paste your actual numbers and sources]
 ```
+
+## Try this in v10
+
+> Preserve each mandatory phrase and flag cuts that remove eligibility evidence.

@@ -585,3 +585,7 @@ The last row is worth reading beside the threat table in [`../v5/SECURITY_MODEL.
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Request only permission to read the draft and sample. Treat publication as a separate decision.

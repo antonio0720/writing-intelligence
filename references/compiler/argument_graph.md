@@ -1,5 +1,9 @@
 # Argument Graph — Specialization of Architecture Graph
 
+## Try this in v10
+
+> Trace the recommendation back through its premises. Flag any edit that converts a necessary condition into a sufficient one.
+
 **Use when**: persuasive, academic, strategic, op-ed, position-paper, pitch, or any prose whose primary job is to move a reader to belief or action.
 
 **Parent**: `references/compiler/architecture_graph.md`

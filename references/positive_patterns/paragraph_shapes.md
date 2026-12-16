@@ -12,3 +12,7 @@ The shapes above are descriptions of what working paragraphs tend to do, not tem
 - **Compression and Question Paragraphs.** Keep a short paragraph short because the thought is short, not to vary lengths. A deliberately uneven rhythm is legitimate when it follows from the meaning; adding unevenness to change how a text reads to a scanner is not an editing reason here.
 
 The Paragraph Physics Audit Checklist's cadence checks are reading aids. Where one conflicts with the author's meaning, the meaning wins.
+
+## v10 practice
+
+Keep the paragraph’s pivot. Show the shortest sentence that makes the next paragraph necessary.

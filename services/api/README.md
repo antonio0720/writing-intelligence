@@ -1,5 +1,8 @@
 # Writing Intelligence v3.1 — REST Reference Runtime
 
+**v10 users.** Revision is available through the [local CLI](../../USER_GUIDE.md#revision-under-constraints). This service adds no revision endpoint. Do not send private samples to an earlier route expecting a v10 comparison.
+
+
 A real, **deterministic**, tested Node/TypeScript implementation of the Writing Intelligence
 v3.0 doctrine's REST surface (spec: `docs/api/API_SPEC.md`). It runs the 11-pass compilation
 kernel with **zero LLM and zero ML dependencies** (Law 10) — pure rules + scoring.

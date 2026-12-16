@@ -1,5 +1,10 @@
 # Voiceprint: Sovereign Commander
 
+## Try this in v10
+
+> Tighten these instructions into a decision, an owner and a deadline. Keep the chain of approval explicit and flag any order beyond the speaker's authority.
+
+
 ## Identity
 
 Cold authority. Strategic compression. Zero filler. Every sentence is a command,

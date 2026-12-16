@@ -387,3 +387,7 @@ for re-anchoring; run `wi anchor --suggest` to get candidate locations.
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Store a proposed draft separately until the writer chooses which changes to bring into the workspace.

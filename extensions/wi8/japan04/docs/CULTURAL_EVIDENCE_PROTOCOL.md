@@ -23,3 +23,7 @@ Use source proximity, applicability and competence, not a rigid countrywide hier
 ### Ethical citation and ownership
 
 Record copyright/permission, quotation limits, access restrictions, sensitive living contributor terms and withdrawal/credit requirements. A traditional idea and a contemporary artist's expressive character design have different rights treatment. Open folklore is not a right to copy a modern illustrator's distinctive composition. The pack includes no third-party film screenshots, copyrighted page extracts or full source PDF. The six original planning seeds are proposals in a user-provided draft, not the child's confirmed intellectual property or accepted stories.
+
+## Using v10
+
+Protect scope qualifiers for place, period and source. Flag lost attribution.

@@ -145,3 +145,7 @@ Fake depth is what remains when a paragraph has no proposition of its own. The v
 ### Recording a keep/revise decision
 
 Log it in the review ledger (`prototypes/wi9/wi9_phrase_review.py`): `retain_as_written` for the earned versions above, `revise_for_clarity` when the idea is real and the wording blurs it, `needs_source` when the paradox or stake needs evidence the author has not given. Each entry carries a rationale of at least twelve characters, a reviewer and an offset-aware timestamp, and is bound to the document and rule-pack sha256. The ledger always reports `release_authorized: false`.
+
+## v10 practice
+
+Find the abstraction that survives every cut. Ask what specific event would make it testable.

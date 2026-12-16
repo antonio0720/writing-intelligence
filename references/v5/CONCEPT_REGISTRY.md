@@ -378,3 +378,7 @@ Three refusals, each one a thing this feature will be mistaken for.
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Use literal locks for each spelling of a governed term. Check aliases after editing.

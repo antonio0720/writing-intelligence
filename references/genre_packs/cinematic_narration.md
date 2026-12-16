@@ -1,5 +1,10 @@
 # Genre Pack: Cinematic Narration
 
+## Try this in v10
+
+> Fit the narration between these two timecodes. Mark the silence before the door opens and cut anything the camera already shows. Flag timing until we record a read.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

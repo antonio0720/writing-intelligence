@@ -1,5 +1,8 @@
 # WRITING INTELLIGENCE v9 — FULL ENGINEERING IMPLEMENTATION & AUTHORIAL VOICE HANDOFF
 
+**Historical record.** For the current v10 workflow start with [the user guide](../../USER_GUIDE.md#revision-under-constraints). The branch status and continuation prompts below describe the original handoff.
+
+
 **Project author:** Antonio T. Smith Jr.  
 **Organization:** Density6 LLC  
 **Delivery date:** October 27, 2026  

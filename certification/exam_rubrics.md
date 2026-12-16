@@ -1,5 +1,8 @@
 # Audit Procedure
 
+Optional v10 exercise — ask for seven words with “we are” locked in the [lake example](../examples/v10.md). Credit the operator for explaining why HOLD protects the request.
+
+
 There is no written exam. A reviewer marks the checklists in `operator_levels.md` by opening artifacts, and for the v6 tiers by putting the candidate in front of a workspace and watching what they do.
 
 This document is how the marks get produced.

@@ -230,3 +230,7 @@ Output NO report when:
 - User asks for a clean rewrite only
 - User asks for a specific transformation (compress, transfer, etc.)
 - User is in drafting mode and hasn't asked for evaluation
+
+## v10 practice
+
+Report the register, requested budget, measured count and any HOLD separately from editorial judgments.

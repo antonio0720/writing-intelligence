@@ -1,5 +1,7 @@
 # Migrating v4 → v5
 
+**Moving to v10 today.** Back up the entire workspace, including hidden files and `wi.lock`. Use [the current installation guide](INSTALL.md) and test on a copy. The v10 revision command can operate directly on a manuscript file without migrating the workspace.
+
 > **v9 note:** this guide is historical and unchanged. For the current upgrade path, including v8 -> v9, see the v8 -> v9 section of [`UPGRADE_README.md`](../UPGRADE_README.md).
 
 **Short version: nothing breaks.** v5 is additive. The eleven passes, twelve engines, twelve agents, genre packs, voiceprints, schemas and anti-slop doctrine are unchanged, and so are the six v4 laws. Every v4 command takes the same arguments and produces the same verdict words.

@@ -1,5 +1,12 @@
 # Release Checklist — Writing Intelligence
 
+## v10 distribution checks
+
+- [ ] Run `python3 -m unittest discover -s tests/v10`. Run both packaged CLIs against the [worked example](../examples/v10.md), including the unreachable budget.
+- [ ] Check the four SKILL descriptions against 1,024 characters, count files against 200 and verify `wi_revision.py` in both CLI bundles.
+- [ ] Check the [starter prompts](../START_HERE.md), install routes, announcement and tagged downloads against the same commit. Compare each downloaded file with its digest.
+
+
 Releases are published by [`.github/workflows/release.yml`](../.github/workflows/release.yml),
 never by hand.
 
@@ -126,11 +133,11 @@ because they fail with different messages.
 
 ### v9 — released in 9.0.0
 
-9.0.0 is the published version (2026-10-28, the owner's decision). The items below apply to any change to v9; the benchmark and independent-review items are still open after the release and must stay marked open.
+9.0.0 shipped (2026-10-28, the owner's decision). The items below apply to any change to v9; the benchmark and independent-review items are still open after the release and must stay marked open.
 
 - [ ] **[ci]** `python3 -m unittest discover -s tests/v9 -p 'test_*.py'` and `python3 -m unittest discover -s prototypes/wi9/tests -p 'test_*.py'` pass on Python 3.8, 3.11 and 3.13
 - [ ] **[ci]** The mutation step in `.github/workflows/wi9-proposal.yml` caught all four guards it disables, and left `scripts/wi-authorship.py` byte-identical afterwards
-- [ ] **[release]** `bash tests/v7/test_wi7.sh` passes. No version string was changed on the v9 branch (`wi.py --version`, `SKILL.md`, `plans/*.manifest.yaml`)
+- [ ] **[release]** `bash tests/v7/test_wi7.sh` passes. The newest manifest and the runtime version agree. Historical manifests retain their release numbers.
 - [ ] **[manual]** Receipts [`plans/receipts/WI9-00.json`](../plans/receipts/WI9-00.json) and [`plans/receipts/WI9-P0.json`](../plans/receipts/WI9-P0.json) exist and match the code they describe; any new repair adds a receipt, not an edit to an old one
 - [ ] **[manual]** `references/v9/WAVES.yaml` states each wave's real state. No wave reads shipped before it is
 - [ ] **[manual]** No document reports v9 benchmark results, quality scores or editor validation. WI9-07 has not run

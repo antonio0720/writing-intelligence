@@ -1,5 +1,10 @@
 # Genre Pack: Email
 
+## Try this in v10
+
+> Cut this follow-up to 75 words. Put the decision and due date in the first two lines. Preserve the existing project name and give the recipient one question to answer.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

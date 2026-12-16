@@ -1,5 +1,10 @@
 # Genre Pack — Technical Documentation
 
+## Try this in v10
+
+> Shorten the setup guide. Preserve commands, flags and version numbers exactly. Explain each expected result and give a recovery step for the first likely failure.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

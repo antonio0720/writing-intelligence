@@ -656,3 +656,7 @@ The distinction that matters in that table: the *actions* a plan orders are, in 
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Stop after a word-budget HOLD. Preserve the target until the writer changes it.

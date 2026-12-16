@@ -7,3 +7,7 @@ Use consented, appropriately supervised and privacy-protective feedback. Record 
 `reader_id_pseudonym`, `author_consent_ref`, `reader_consent_ref`, `work_digest`, `genre`, `language_background_opt_in`, `reading_conditions`, `confusion_spans`, `emotion_reported`, `personal_preference`, `source_factual_disputes`, `fix_suggestions`, `claimed_effect`, `confidence_label`, `retraction_or_correction`.
 
 No real reader feedback is supplied in this package. The benchmark cases measure structural refusal, not reading enjoyment. Young-author satisfaction must be solicited without requiring identity disclosure to a public endpoint.
+
+## Using v10
+
+Blind the order of the two drafts. Record comprehension separately from preference.

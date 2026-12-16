@@ -567,3 +567,7 @@ The asymmetry from [`../v5/STALENESS.md`](../v5/STALENESS.md) §8 applies unchan
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Simulate a proposed cut before adopting it. Identify the dependency that loses support.

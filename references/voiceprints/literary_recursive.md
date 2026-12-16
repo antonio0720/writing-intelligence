@@ -1,5 +1,10 @@
 # Voiceprint: Literary Recursive
 
+## Try this in v10
+
+> Let the opening image return in the last paragraph with a changed meaning. Preserve the long middle sentence if the return depends on its rhythm.
+
+
 ## Identity
 
 Layered. Image-driven. Temporal loops. Subtext carries more weight than text.

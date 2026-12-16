@@ -1,5 +1,10 @@
 # Genre Pack — YouTube Script
 
+## Try this in v10
+
+> Rewrite the first 30 seconds around the demonstration. Mark what appears on screen, remove repeated narration and check where the episode delivers the opening promise.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

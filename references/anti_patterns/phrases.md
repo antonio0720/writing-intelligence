@@ -269,3 +269,7 @@ Use the review ledger, `prototypes/wi9/wi9_phrase_review.py`, so the decision is
 4. Run `python3 prototypes/wi9/wi9_phrase_review.py --input draft.txt --report report.json --decisions decisions.json`. It returns `REVIEW` or `HOLD` (stale document or rules, unknown span, duplicate, missing rationale). It always reports `release_authorized: false`.
 
 Any edit to the draft changes its digest and makes the old decisions stale; re-scan. The reviewer name is declared, not authenticated, and a reviewed phrase is not proof of origin or of source truth. Editing a phrase to change a scanner's output, rather than to say the thing better, is outside this system's purpose.
+
+## v10 practice
+
+Compare each proposed substitution with the sentence it came from. Reject any edit that changes scope.

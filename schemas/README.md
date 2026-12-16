@@ -1,5 +1,8 @@
 # Writing Intelligence — Machine-Readable Schemas
 
+A v10 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
+
+
 There are two schema families in this repository, and they answer different questions (plus a v9 schema, below).
 
 | Family | Where | What it describes | Question it answers |

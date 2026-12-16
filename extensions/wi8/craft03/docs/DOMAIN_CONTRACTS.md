@@ -35,3 +35,7 @@ The Set–Rise–Twist–Tie technique from notes is an **optional** orchestrati
 ## Finding categories
 
 Every finding carries `severity`, `code`, `dimension`, `record`, `requirement`. Severity `error` means the typed projection is inconsistent (relative to its declarations); `review` means a human should assess it. Empty findings mean *no defined detector fired*, not literary success. A semantic/canon change must re-run the projection against the new canonical state and invalidate stale review evidence.
+
+## Using v10
+
+Compare the original and revised projection for missing participants and altered stakes.

@@ -491,3 +491,7 @@ The v3 schema at [`../../schemas/storyworld_memory.schema.json`](../../schemas/s
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Keep canon names locked. Compare the scene before and after for lost rules or costs.

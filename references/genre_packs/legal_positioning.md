@@ -1,5 +1,10 @@
 # Genre Pack: Legal Positioning
 
+## Try this in v10
+
+> Make this case summary readable for a client. Freeze the quoted clause, jurisdiction and deadlines. Separate agreed facts from disputed claims and questions for counsel.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

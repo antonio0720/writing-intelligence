@@ -1,5 +1,8 @@
 # Writing Intelligence v9 — Authentic Voice & Authorship Provenance
 
+**Using v10.** Run `python3 scripts/wi.py revise draft.txt` first when permitted. Use the proposed text as the candidate for meaning review. The original and proposed fingerprints identify the texts, never the writer.
+
+
 **Status:** released in **9.0.0** on 2026-10-28 by the owner. Each wave keeps its own acceptance stage below; the blinded benchmark (WI9-07) and an independent review (WI9-09) have not happened and are not claimed. **Project author:** Antonio T. Smith Jr. — Density6 LLC.
 
 **Full editorial protocol:** [`EDITORIAL_PROTOCOL.md`](EDITORIAL_PROTOCOL.md). **Blinded quality benchmark:** [`QUALITY_BENCHMARK.md`](QUALITY_BENCHMARK.md). **Wave states:** [`WAVES.yaml`](WAVES.yaml).

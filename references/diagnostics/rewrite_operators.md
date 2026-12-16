@@ -246,3 +246,7 @@ Method:
 2. Identify the single most important implication of the entire piece
 3. Express it in a way that extends beyond what was argued — into consequence, challenge, or image
 4. End on a sentence the reader will carry. Not a question. Not a platitude. A landing.
+
+## v10 practice
+
+Compare a light edit with a strong edit. Show which verbs shift obligation or agency and keep the safer version for review.

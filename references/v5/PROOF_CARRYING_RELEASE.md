@@ -486,3 +486,7 @@ Two of those rows are honest today rather than aspirational, and they are worth 
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Rebuild release evidence after changing a draft. An earlier receipt covers the earlier bytes.

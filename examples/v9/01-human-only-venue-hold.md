@@ -54,3 +54,7 @@ Exit status: **3**.
 The permitted route for this venue is **research only**: the author uses the notes to prepare source material, interview questions or a list of facts to confirm, then writes the pitch themselves. The v9 composition contract in `prototypes/wi9/wi9_composition.py` refuses to draft for a `human_only` venue for the same reason. The author decides what is true of their own history; this repository can record the declaration and refuse the combination.
 
 Next: [`02-claim-coverage.md`](02-claim-coverage.md).
+
+## Try this in v10
+
+> Check venue permission before proposing any replacement sentence.

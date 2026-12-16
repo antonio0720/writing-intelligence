@@ -1,5 +1,20 @@
 # Verification Contract and Release Refusal
 
+## v10 release checks
+
+Run these in a clean checkout.
+
+```bash
+python3 -m unittest discover -s tests/v10
+python3 scripts/check-manifest.py
+python3 scripts/check-links.py
+bash scripts/build-skill.sh --no-root
+```
+
+The builder exercises the extracted runtime and authorship revision commands. Check all four archives for at most 200 files and descriptions of at most 1,024 characters. Match the CLI, changelog, manifest and tag at 10.0.0. Follow the [release checklist](../governance/RELEASE_CHECKLIST.md). Download the published files, verify each companion SHA-256 checksum, then repeat the [installation example](INSTALL.md) with the downloaded runtime.
+
+The arc controls below concern the original v8 package. Its checksum list applies to that snapshot only.
+
 ## Locally executable verification
 
 - `bash tests/v8_arc/run.sh` runs deterministic unittest cases, CLI positive tests, negative-control refusal and release-hold control.
@@ -55,4 +70,4 @@ The workflow runs on Python 3.8, 3.11 and 3.13 on Linux, the full v9 suite on ma
 
 **Receipts.** [`../plans/receipts/WI9-00.json`](../plans/receipts/WI9-00.json) records the baseline and defect audit (validated; owner approval pending). [`../plans/receipts/WI9-P0.json`](../plans/receipts/WI9-P0.json) records the P0 repairs. A receipt says what ran, not that a wave shipped.
 
-**What v9.0.0 requires and does not yet have.** A `9.0.0` tag needs WI9-09 (independent review and rollout) and the owner's approval. Neither has happened. The 60-case editorial benchmark (WI9-07), a real writer's run of the voice tools on their own samples, and an external review have not run, so no document may report v9 quality results.
+**Historical scope.** The v9 release left WI9-07 and WI9-09 open. No v10 regression test establishes blinded editorial quality or independent review.

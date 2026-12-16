@@ -1,5 +1,7 @@
 # Integration contract: Writing Intelligence mainline
 
+**Current installation.** For v10, use [Story and the runtime](INSTALL.md). The add-only procedure below records the original v8 integration path. Run `bash scripts/test-v8.sh` from the checkout to exercise all four engines.
+
 ## Baseline observed
 
 `antonio0720/writing-intelligence`, branch `main`, observed commit `d4524f3caa5f75e005b23f94dcd1c71bb5002127` on 2026-10-24 using the connected GitHub repository. `README.md` reports v7.0.0. The existing compiler owns the 11 passes and canonical WI Python runtime; fiction is governed by the Fiction v2 pack, chapter construction, Narrative Intelligence Engine, Storyworld OS and storyworld schema. It already has `/tests/v7`, `/schemas/v6`, and `plans/v7.manifest.yaml` with shipped receipts. Do not rewrite its history or claim these new tests are v8 platform acceptance.
@@ -37,11 +39,11 @@ Map `canon.*` and `StoryworldMemoryV3` to IR IDs without retyping source truth. 
 
 The v7 manifest is a different program: do not mark its waves shipped on the strength of v8 fiction tests. For a formal v8 release, create a new authoritative program manifest and receipt format compatible with `scripts/check-manifest.py`, with actual console output, negative controls and remote readback. The included `plans/v8-fiction.proposal.json` is an explicit proposal, not a substitute for a WI release receipt.
 
-## v9 preview: integration notes
+## Authorship in v10 — integration notes
 
-*Preview (PR #8); proposed, not a release. v8.0.0 is the published version.*
+The v9 authorship tools ship alongside the v10 revision command.
 
 - v9 is additive on the same mainline. It adds `scripts/wi-authorship.py`, `schemas/v9/`, `references/v9/` and `prototypes/wi9/`; it removes nothing from the install list above and does not change the v7 CLI, or the fiction sidecar. The 200-file bundle ceiling still applies; re-check the file count before building any bundle that includes v9 files.
 - Add the v9 checks to the verification list for a clone that carries them: `python3 -m unittest discover -s tests/v9 -p 'test_*.py'` alongside `tests/v7/test_wi7.sh`.
 - A fiction sidecar result does not feed the authorship checker, and the checker does not feed fiction gates. They are separate questions: whether the story holds, and what the author declares about who wrote it.
-- The published release is v8.0.0. Do not mark any v9 wave shipped on the strength of fiction tests; wave states live in `references/v9/WAVES.yaml`.
+- Do not mark any v9 wave shipped on the strength of fiction tests; wave states live in `references/v9/WAVES.yaml`.

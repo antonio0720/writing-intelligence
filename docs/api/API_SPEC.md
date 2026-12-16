@@ -1,5 +1,7 @@
 # Writing Intelligence v3.0 — REST API Specification (Draft)
 
+**v10 client guidance.** Revision is available through the [local CLI](../INSTALL.md). There is no revision HTTP route in this specification. Keep the source and sample on the authorized machine. Handle HOLD separately from transport failures.
+
 **Status**: Draft. Reference implementation ships in v3.1.
 
 This document specifies a REST API surface that any Writing Intelligence v3.0 conformant implementation can expose. v3.0 ships the doctrine; v3.1 ships the reference implementation.

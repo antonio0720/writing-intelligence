@@ -1,5 +1,9 @@
 # Reader Experience — independent observation, not self-scoring
 
+## Try this in v10
+
+> Draft three neutral questions for a fresh reader about confusion, tension and payoff. Keep predictions separate from responses actually collected.
+
 **Status:** study schema and release gate executable; actual reader recruitment, collection and literary assessment are external human work.
 
 A machine can count but cannot substitute its count for a person's attachment, fear, confusion, surprise, hope or grief. The reader-experience subsystem therefore records two separate things: *editorial predictions* and *observed human responses*. Prediction never becomes observation by changing its label.

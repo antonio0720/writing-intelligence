@@ -119,3 +119,7 @@ Other notes:
 - The matrix says nothing about voice. Voiceprint similarity (see `references/voiceprints/`) is a diagnostic and never settles a collision.
 - Fiction rows (`fiction + journalism`, `thriller_scene_architecture + cinematic_narration`) are unchanged by v9. Fiction quality gates are not touched; see `fiction_quality_separation.md`.
 - Nothing here has been run against the unexecuted 60-case editorial benchmark (WI9-07). These rows are craft doctrine, not measured outcomes.
+
+## v10 practice
+
+Identify the governing genre before changing register. Protect any mandatory disclosure within a conversational section.

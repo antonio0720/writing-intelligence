@@ -432,3 +432,7 @@ Arguments are scored on **structural assertions only**. There is no benchmark fo
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+After trimming an argument, check that every conclusion still has a supporting premise.

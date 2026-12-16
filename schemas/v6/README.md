@@ -1,5 +1,8 @@
 # Writing Intelligence v6 — Definition Libraries
 
+A v10 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
+
+
 The twenty documents in this directory describe the objects a v6 workspace **holds**, the operations that move it from one state to the next, and the evidence a third party needs to check that the move was legitimate. They are the v6 successor to `../v5/`, and they differ from v5 in one structural way that is visible in every file: **a v6 document is a library of definitions, not a single object.**
 
 Validate against a named member of a document's `$defs`. Never validate against a document root. A root here carries no `type`, no `properties` and no `required`, because it is not describing a thing — it is holding the things.

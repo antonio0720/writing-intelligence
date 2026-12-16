@@ -1,5 +1,9 @@
 # Compiler Auto-Mode Engine
 
+## Try this in v10
+
+> Choose a review path for this mixed memoir and policy essay. Explain which passages need firsthand confirmation and which require external sources.
+
 ## Purpose
 
 Automatically configure the 6-pass pipeline based on analysis of the input

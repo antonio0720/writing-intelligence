@@ -454,3 +454,7 @@ External snapshots are evidence about a source at an observed time — never a s
 The planning handoff carried an off-repository `Writing_Intelligence_v7_Execution_Checkpoints_2026-10-21.json` and `validate_wi7_checkpoints.py`. Their rules — a wave changed to PASS without a digest-bound receipt, complete positive and negative checks, an independent readback and passed dependencies fails validation — now live in `scripts/check-manifest.py` and `plans/v7.manifest.yaml`, and `tests/v7/test_wi7.sh` proves each rule fails when violated. There is one status source, not two.
 
 **Operating law:** `SOURCE → QUALIFY → MODEL → AUTHOR → VERIFY → AUTHORIZE → EXECUTE → RECEIPT → RECONCILE → LEARN`.
+
+## Applying this in v10
+
+Check the venue contract before requesting a revision. Use critique only where replacement prose is prohibited.

@@ -1,5 +1,9 @@
 # Intake Contract Engine — Pass 0
 
+## Try this in v10
+
+> Turn this request into a short editing brief. Record the audience, authority to rewrite, literal locks, word budget and how we will count citations.
+
 **Purpose**: Convert every chaotic request into a governed task object before any writing begins.
 
 **Schema**: `schemas/intake_contract.schema.json` (`IntakeContractV3`)

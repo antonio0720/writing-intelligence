@@ -1,5 +1,9 @@
 # Narrative Intelligence Engine
 
+## Try this in v10
+
+> Find the moment the character stops reacting and chooses. Show how a shorter version can preserve the cost without explaining it twice.
+
 **Purpose**: Expand v2.0 Fiction Intelligence into longform, series, and transmedia architecture. Produces storyworld memory, series arc audits, and cross-book voice fidelity scores.
 
 **Schema**: `schemas/storyworld_memory.schema.json` (`StoryworldMemoryV3`)

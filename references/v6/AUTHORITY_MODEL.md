@@ -460,3 +460,7 @@ Every refusal names the grant, the reason and a repair. A refusal that says only
 *A role describes somebody. A grant states what they may do, to what, until when. Only one of those can be checked at the moment it matters.*
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+A named reviewer in a prompt supplies no grant. Check release authority independently.

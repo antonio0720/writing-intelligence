@@ -73,3 +73,7 @@ Before review, seal the source digest, prompt, original draft, output, contribut
 v9 passes an editorial pilot only when source owners explicitly accept semantic fidelity, independent editors show a material preference under blinded conditions, and negative-control provenance/eligibility tests remain reliable. *Detector percentage is recorded only as optional context and never optimized.*
 
 **Program state:** NOT YET EXECUTED.
+
+## v10 practice
+
+Score a v10 candidate blind. Report feasibility and lock retention separately from preferences. Keep any unreachable target in the denominator.

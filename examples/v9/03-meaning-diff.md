@@ -48,3 +48,7 @@ python3 scripts/wi.py authorship meaning review \
 - The diff is **lexical**. It catches where meaning most often moves — numbers, dates, plan and hedge words, negation, stance and cause words, concessions, quotations, first person — and a paraphrase that changes meaning without touching any of them can pass it.
 - Accepting a delta is the writer's decision, not a check that the new wording is true.
 - No detector is run, and nothing here says who wrote either version.
+
+## Try this in v10
+
+> Compare a tighter draft with the original and flag changes in certainty or timing.

@@ -1,5 +1,9 @@
 # Arc/Ending Projection Pass (Additive Specification)
 
+## Try this in v10
+
+> Project the protagonist's final choice onto two endings. Separate what she gets from what she learns. Identify the earlier scene each ending requires.
+
 **Status:** stand-alone prototype implemented for typed fixture exports; integrated v8 compiler pass **not implemented**.
 
 The compiler sees a normalized, read-only projection of already-authorized `fictional_canon` rather than inferring arbitrary inner needs from prose. It emits candidate `ending` interpretations and review findings; only a human writer using the canonical authority/proposal machinery may accept new canon. The pass must never modify storyworld nodes itself.

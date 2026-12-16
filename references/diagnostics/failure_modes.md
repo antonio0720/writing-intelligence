@@ -130,3 +130,7 @@ When evaluating a piece:
 3. Count Moderate Failures. Sum the penalties.
 4. Note Minor Failures for polish recommendations.
 5. Calculate total score: Start at 100, subtract failure penalties, apply caps.
+
+## v10 practice
+
+If the word budget returns HOLD, list the locks and count the source before attempting a looser target. Ask before relaxing a constraint.

@@ -385,3 +385,7 @@ The benchmark is exact rather than approximate because approximate anchor resolu
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Review the transcript separately and keep timecodes locked. Check the result against the recording.

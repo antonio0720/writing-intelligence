@@ -1,5 +1,9 @@
 # Section Architecture
 
+## Try this in v10
+
+> Allocate 600 words across problem, evidence and recommendation. Reserve room for the required disclaimer and show the remaining allowance after each section.
+
 ## Principle
 
 Every section in a piece of writing has a job. If the section does not perform

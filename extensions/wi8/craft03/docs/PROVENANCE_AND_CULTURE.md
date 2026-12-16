@@ -9,3 +9,7 @@ If scientific, tactical or procedural claims appear in external-facing text, rec
 For script/novel/audio/comic/game adaptation, retain meaning identities (crucial decision, consequence, information reveal) while recomputing how they are expressed. Script sound formatting, script page/minute assumptions and shot vocabulary are optional craft vocabulary in a novel, not mandatory format law.
 
 Human beta reading: consent to retain feedback, anonymization strategy, question script, audience inclusion criteria, sample size, intended audience, analysis method, disagreement and author response should be written to a signed review record. This module does not gather respondents and cannot claim reader impact.
+
+## Using v10
+
+Lock attributed terms and inspect any edit that generalizes a community practice.

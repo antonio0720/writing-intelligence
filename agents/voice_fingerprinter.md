@@ -1,5 +1,9 @@
 # Voice Fingerprinter
 
+## Try this in v10
+
+> Compare my sample and edited draft by sentence length and contractions. Identify one place where the shorter version loses my emphasis and explain why.
+
 **Pass**: 7
 **Artifact**: `VoiceFingerprintV3` + voice match report (`schemas/voice_fingerprint.schema.json`)
 **Doctrine**: `references/voiceprints/voice_fingerprint_engine.md`

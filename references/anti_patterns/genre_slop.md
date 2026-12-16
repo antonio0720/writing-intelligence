@@ -190,3 +190,7 @@ Before cleaning slop out of a pitch, byline or submission, read the venue's rule
 ### Recording a keep/revise decision
 
 For any phrase flagged in a genre section, record the call in the review ledger (`prototypes/wi9/wi9_phrase_review.py`) with one of `retain_as_written`, `revise_for_clarity`, `needs_source` or `not_applicable`, a rationale, a reviewer and an offset-aware time. Decisions are bound to the exact document and rule-pack digests and go stale when the draft changes.
+
+## v10 practice
+
+Identify one convention the reader needs and one stock phrase the piece can lose. Keep the convention.

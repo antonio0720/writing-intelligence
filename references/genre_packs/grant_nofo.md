@@ -1,5 +1,10 @@
 # Genre Pack — Grant Writing / NOFO / RFP Response
 
+## Try this in v10
+
+> Fit the need statement into 250 words. Preserve the service area, source year and denominator. Map the surviving sentences to the funder's scoring criteria.
+
+
 **v3.0 Domain Pack Schema** — high-value, complex, evidence-heavy.
 
 ## Purpose

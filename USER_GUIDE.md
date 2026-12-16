@@ -1,8 +1,21 @@
 # Writing Intelligence v10 — User Guide
 
+## Starter prompts
+
+> Tighten this update to 80–90 words. Keep every amount and the words “pending approval” exactly. Show me what changed.
+
+> Make this sound like me using only the attached sample for cadence. Preserve my claims. Show the two changes you are least certain about.
+
+> Compare these drafts. Identify shared passages, changed numbers and changes in certainty. Leave the text alone until I review your findings.
+
+For a quick check, ask for nine words including the citation in “In order to help, we are visiting West Lake [12].” Choose spoken register and lock “West Lake” and “[12]”. Expect “In order to help, we're visiting West Lake [12].”
+
+[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v10.0.0/START_HERE.md)
+
+
 The day-to-day manual for the Sovereign Meaning Runtime, the v8 Story Intelligence engines and the v9 authorship tools. The current release is 10.0.0.
 
-**Laws:** [`references/v6/CONSTITUTION.md`](references/v6/CONSTITUTION.md) · **v5 laws, still binding:** [`references/v5/CONSTITUTION.md`](references/v5/CONSTITUTION.md) · **One page:** [`CHEATSHEET.md`](CHEATSHEET.md) · **Install:** [`docs/INSTALL.md`](docs/INSTALL.md) · **Craft kernel, unchanged:** [`SKILL.md`](SKILL.md) · **v8 Story Intelligence:** [`references/v8/README.md`](references/v8/README.md) · **v9 preview:** [`references/v9/README.md`](references/v9/README.md)
+**Laws:** [`references/v6/CONSTITUTION.md`](references/v6/CONSTITUTION.md) · **v5 laws, still binding:** [`references/v5/CONSTITUTION.md`](references/v5/CONSTITUTION.md) · **One page:** [`CHEATSHEET.md`](CHEATSHEET.md) · **Install:** [`docs/INSTALL.md`](docs/INSTALL.md) · **Craft kernel, unchanged:** [`SKILL.md`](SKILL.md) · **v8 Story Intelligence:** [`references/v8/README.md`](references/v8/README.md) · **v9 authorship:** [`references/v9/README.md`](references/v9/README.md)
 
 Free. Open source. MIT. Forever.
 

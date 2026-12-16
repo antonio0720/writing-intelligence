@@ -1,5 +1,9 @@
 # Corpus Auditor
 
+## Try this in v10
+
+> Identify which sample paragraphs I may reuse, which I may study for cadence and which contain third-party quotations. Exclude uncertain material from the voice sample.
+
 **Pass**: 2
 **Artifact**: `CorpusMapV3` (`schemas/corpus_map.schema.json`)
 **Doctrine**: `references/compiler/corpus_governance.md` + `references/diagnostics/source_conflict_detection.md`

@@ -440,3 +440,7 @@ The last two are the same rule stated twice: **inbound material can never cause 
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Share a fingerprint only when authorized. The full revision report contains private text.

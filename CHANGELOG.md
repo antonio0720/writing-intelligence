@@ -11,6 +11,8 @@ Semantic versioning per `governance/VERSIONING.md`.
 
 Added offline `wi revise` to the runtime and authorship bundles. It proposes English edits under word budgets and literal locks, reports cadence and lexical overlap, and refuses unreachable counts. The build checks v9 and v10 alongside earlier suites.
 
+Added [starter prompts](START_HERE.md), a [worked CLI example](examples/v10.md), refreshed install instructions and role-specific exercises across all four skills.
+
 ## [9.0.0] — 2026-10-28 — **Authentic Voice & Authorship Provenance**
 
 9.0.0 is the release, by the owner's decision. Every writer keeps their own experience, numbers, positions and voice through every edit, on their own machine. Still open and stated as open: real writers' samples run through the voice tools, the 60-case blinded benchmark (WI9-07) and an independent review by someone who did not build v9 (WI9-09). `wi --version`, `SKILL.md`, the pack stamps and `plans/v9.manifest.yaml` moved to 9.0.0 together; the v8 story engines ship unchanged.

@@ -1,5 +1,9 @@
 # Prose Compiler v3 — Pass 6
 
+## Try this in v10
+
+> Give me a light edit and a more compressed alternative. Show the word savings and identify one sentence worth keeping at full length for emphasis.
+
 **Purpose**: Preserve v2.0's sentence-level excellence while making every transformation testable, logged, and voice-impact-aware.
 
 **Schema**: `schemas/prose_rewrite_log.schema.json` (`ProseRewriteLogV3`)

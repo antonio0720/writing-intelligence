@@ -1,5 +1,8 @@
 # Writing Intelligence v5 — State Schemas
 
+A v10 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
+
+
 The fifteen schemas in this directory describe the objects a v5 workspace **holds**, not the artifacts a writing pass **produces**. That distinction is the whole reason this directory exists alongside `../`.
 
 A v3 artifact is a photograph: true about a specific wording at a specific moment, with nothing that notices when it stops being true. A v5 object is a **state**: it has a durable identity, a hash-addressed content state, an explicit dependency on the states it was derived from, and a mechanism that marks it stale when any of those move. Everything below follows from that.

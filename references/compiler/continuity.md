@@ -1,5 +1,9 @@
 # Continuity System
 
+## Try this in v10
+
+> Compare the revised opening with chapter six. Track the date, the injured hand and who has the spare key. Flag contradictions by passage.
+
 ## Purpose
 
 For multi-chapter books, multi-section strategy documents, recurring brand

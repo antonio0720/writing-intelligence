@@ -1,5 +1,9 @@
 # Architecture Graph Engine — Pass 4
 
+## Try this in v10
+
+> Map the argument before and after the cut. Show which conclusion lost a supporting paragraph and where the missing premise belongs.
+
 **Purpose**: Replace loose structural advice with explicit graphs of nodes (sections, paragraphs, claims, beats) and edges (supports, contrasts, escalates, resolves, foreshadows, pays off).
 
 **Schema**: `schemas/architecture_graph.schema.json` (`ArchitectureGraphV3`)

@@ -214,3 +214,7 @@ The policy of the course, journal or institution comes first (principle WI9-G). 
 **6. When not to fix.** A phrase-catalog hit in an academic draft is an editorial question. "A growing body of research suggests ..." stays when the next sentences name the studies (`generic_claim` asks whether a source, date or sample can be identified). "It should be noted that the sample excludes participants under 18" is a limitation, not padding. A direct quotation is left exactly as the source has it even when it contains a flagged phrase. Record the call with `retain_as_written`, `revise_for_clarity`, `needs_source` or `not_applicable` in the review ledger (`prototypes/wi9/wi9_phrase_review.py`).
 
 **7. Fiction and creative writing courses.** v9 does not change fiction gates. The venue rule in point 2 still applies to a creative-writing assignment's integrity policy.
+
+## v10 practice
+
+Check the permitted level of assistance. Ask for a citation audit first. A matching phrase is a reason to inspect a source, never a verdict on the writer.

@@ -1,5 +1,9 @@
 # Scene Graph — Specialization of Architecture Graph
 
+## Try this in v10
+
+> Reconstruct the scene as an ordered chain of actions. Identify where the revised version shows a reaction before its trigger.
+
 **Use when**: fiction, screenplay, narrative nonfiction, transmedia, audio drama, game cutscene, chapter, or any prose whose primary engine is scene-level cause and effect.
 
 **Parent**: `references/compiler/architecture_graph.md`

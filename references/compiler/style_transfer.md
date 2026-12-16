@@ -1,5 +1,9 @@
 # Style Transfer Engine
 
+## Try this in v10
+
+> Use my approved sample to adjust formality and pacing. Preserve the draft's facts and flag any distinctive phrase shared with the sample for my review.
+
 ## Purpose
 
 Convert prose from any source genre/voice to any target genre/voice while

@@ -1,5 +1,10 @@
 # Genre Pack: Government Briefs
 
+## Try this in v10
+
+> Condense these options into a one-page decision brief. Separate delegated authority from requested authority, preserve statutory wording and show the cost of waiting.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

@@ -1,5 +1,11 @@
 # Voiceprint Guide
 
+## v10 sample comparison
+
+> Compare this draft with my own sample. Show where sentence length and contraction use differ. Suggest one change I can read aloud. Keep people, numbers and claims from the sample out of the draft.
+
+Run `python3 scripts/wi.py revise draft.txt --sample sample.txt --compare source.txt`. Use only authorized material. Read `before`, `after` and `sample` side by side. The spread is the population standard deviation of sentence-unit lengths. Fewer than three sample units trigger a warning. The sample supplies measurements only. The separate comparison file produces vocabulary overlap and shared five-word sequences. Neither measure identifies an author. Keep overlap examples private.
+
 How to build a measurable voice fingerprint that meets the v3.0 standard.
 
 ## Why Measurable

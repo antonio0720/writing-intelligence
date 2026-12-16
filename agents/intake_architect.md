@@ -1,5 +1,9 @@
 # Intake Architect
 
+## Try this in v10
+
+> Extract the target audience, venue permissions, word range and exact phrases from this brief. Ask only about conflicts that would change the edit.
+
 **Pass**: 0
 **Artifact**: `IntakeContractV3` (`schemas/intake_contract.schema.json`)
 **Doctrine**: `references/compiler/intake_contract.md`

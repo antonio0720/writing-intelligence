@@ -106,3 +106,7 @@ A waiver dies when its sentence changes. You cannot waive a claim and then rewri
 **It does not adjudicate source quality.** Surface what is knowable — date, origin, conflicts with other supplied sources — and leave the judgment with the author and their reviewers.
 
 **It does not search for sources.** If no source supports a claim, the answer is `needs_source`, not a constructed citation. Offering to search, where searching is available, is fine. Inventing is never.
+
+## Applying this in v10
+
+Recompute the proposal fingerprint from the UTF-8 draft before comparing it with the report.

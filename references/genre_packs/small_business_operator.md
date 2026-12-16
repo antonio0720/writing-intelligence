@@ -1,5 +1,10 @@
 # Genre Pack — Small Business Operator
 
+## Try this in v10
+
+> Turn this shift memo into a closing checklist. Give each step an owner, a time and a visible sign of completion. Flag missing instructions before filling gaps.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

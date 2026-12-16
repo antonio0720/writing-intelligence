@@ -39,3 +39,7 @@ Private author drafts -> local vault -> proposed changes -> author review -> pos
 6. A new manuscript build with outdated transit data remains explicit `NEEDS_CURRENT_SOURCE`, not 'verified'.
 7. A guardian workflow cannot force a private creative rewrite; public distribution is independently controlled.
 8. A reviewer saying 'beautiful' creates an attributed judgment, not a verified reader outcome.
+
+## Using v10
+
+Use the Story projection for context and apply prose edits in the separate Runtime skill.

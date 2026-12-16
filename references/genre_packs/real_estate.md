@@ -1,5 +1,10 @@
 # Genre Pack — Real Estate
 
+## Try this in v10
+
+> Write a 100-word listing using only the supplied property facts. Keep measurements and qualifiers together. Flag unsupported descriptions of the neighborhood.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

@@ -92,3 +92,7 @@ Rules that follow from this:
 - **Tonal mismatch** stays non-blocking here. A voice comparison is a diagnostic, never evidence about who wrote the text.
 
 None of this checks who wrote anything: every report carries `declaration_status: self_reported`.
+
+## v10 practice
+
+Keep conflicting dates attached to their sources. Show both readings before attempting to shorten the sentence.

@@ -737,3 +737,7 @@ into machinery that already runs.
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Use the proposal as an input to review. Re-run the applicable craft and evidence passes.

@@ -1,5 +1,7 @@
 # Writing Intelligence v3.0 — MCP Server Specification (Draft)
 
+**v10 tool boundary.** No MCP revision tool ships here. Where local execution is authorized, run the [CLI](../INSTALL.md) in the manuscript directory and report the returned status. Otherwise describe manual suggestions and leave counts unverified.
+
 **Status**: Draft. Reference implementation ships in v3.1.
 
 This document specifies a Model Context Protocol server surface for Writing Intelligence v3.0. Clients (Claude Desktop, Claude Code, custom agents) consume the tools to embed v3.0 capability in their workflows.

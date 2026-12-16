@@ -32,3 +32,7 @@ If this touches authorship, voice, sources or venues, say how it keeps: source b
 
 ## Would you build it?
 Are you willing to submit a PR for this, or are you requesting someone else build it?
+
+## v10 details
+
+Describe a v10 request that fails today and one case where the tool should refuse to propose a change.

@@ -212,3 +212,7 @@ Read next:
 - [`NON_GOALS.md`](NON_GOALS.md) — why similarity scores are not evidence
 - [`../v4/ACCOUNTABILITY_LAYER.md`](../v4/ACCOUNTABILITY_LAYER.md) — the v4 reliability language these types extend
 - [`../v4/LANGUAGE_TIERS.md`](../v4/LANGUAGE_TIERS.md) — when a `measured` metric is unavailable rather than zero
+
+## Applying this in v10
+
+Treat a lock match as a literal check. Record retained meaning only after review.

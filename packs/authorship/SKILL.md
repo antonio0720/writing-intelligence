@@ -7,7 +7,15 @@ description: Writing Intelligence v10 — authorship, sources, meaning and venue
 
 **Project owner:** Antonio T. Smith Jr. — Density6 LLC. **Version:** 10.0.0. Wave states: `references/v9/WAVES.yaml`.
 
-This bundle carries the v9 tools. It ships separately for the reason the story bundle does: a skill bundle may hold at most 200 files and the runtime had six files of headroom. Every tool runs on the writer's own material on their own machine; the bundle carries no voice samples, notes or model. Install it alongside `writing-intelligence`, `writing-intelligence-craft` and `writing-intelligence-story`.
+This bundle includes v10 revision and the v9 authorship tools. Install the separate Craft and Story bundles for their specialist guidance.
+
+## Starter prompts for v10
+
+> Review this 240-word application against my notes. Mark every time a team result becomes a personal achievement. Keep the amounts, dates and source wording intact. If the venue allows editing, show a 200-word proposal and identify every claim that still needs my confirmation.
+
+> Compare my original with this revision. Show me where “might” became “will,” which statements lost their citations and whether any disclosure requirement applies. Stop before submission.
+
+Start with the venue's current rules and the writer's evidence. If either is missing, identify what remains unresolved. Treat a word count as a separate check from the meaning review.
 
 ## Revision under constraints
 
@@ -43,7 +51,7 @@ Every report says `declaration_status: self_reported`. Nothing here can authenti
 | Path | What |
 |---|---|
 | `scripts/wi-authorship.py` | `audit` and `release` |
-| `scripts/wi.py` | the canonical v8 runtime; supplies the v4 claim classifier and the v6 grant store |
+| `scripts/wi.py` | the v10 runtime with constrained revision; supplies the v4 claim classifier and the v6 grant store |
 | `schemas/v9/authorship-dossier.schema.json` | the dossier contract (`wi9-authorship-2`) |
 | `prototypes/wi9/` | firsthand vault, meaning diff, grant-bound review ledger, voice measures, structure checks, chunked phrase scanner (334 rules), composition contract and model connector, benchmark aggregator |
 | `references/v9/` | README, defects, waves, editorial protocol, quality benchmark, engineering handoff |

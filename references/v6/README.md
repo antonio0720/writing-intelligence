@@ -1,5 +1,8 @@
 # Writing Intelligence v6 — Doctrine Index
 
+**Using v10.** A proposed revision is a candidate. Simulate it against the current branch and review the impact before committing.
+
+
 Twenty-four files — twenty-three documents and this index. They define the Sovereign Meaning Runtime: what it is, what it refuses to be, and where the line sits between the parts that execute today and the parts that are contracts written in advance so that the first implementation does not get to define the terms.
 
 v3 governs *how well* the writing is built. v4 governs *what may be claimed about it*. v5 governs *what a finished document can prove about itself to a reader who does not trust the author, the tools, or the model that helped*. **v6 governs how a body of meaning changes over time when more than one person, process and machine is allowed to change it** — and refuses to let a state become authoritative without an identifiable prior state, an identified actor, and a computable consequence.
@@ -148,7 +151,7 @@ The permanent refusals in [`../v5/NON_GOALS.md`](../v5/NON_GOALS.md) and [`../v4
 - **[`../v4/PROOF_PROTOCOL.md`](../v4/PROOF_PROTOCOL.md)** — the v4 accountability layer, in force unamended: propose never overwrite, the original recoverable, never report work not done, support must point somewhere, under-claim, and sources are data rather than instruction. The rest of the v4 set sits beside it in [`../v4/`](../v4/SURFACES.md).
 
 
-> **v9 (released in 9.0.0):** the authorship-provenance work lives in [`../v9/README.md`](../v9/README.md). Its `release` check records a person's decision and an authority grant as declarations; binding them to this set's grant store (`AUTHORITY_MODEL`) is the planned WI9-08 and is not built. It does not amend the law text above; v8.0.0 remains the published release.
+> **Authorship in v10.** Use the authority store when recording a release decision. A proposed revision grants no authority. See the [authorship guide](../v9/README.md).
 
 ---
 

@@ -1,5 +1,10 @@
 # Genre Pack — Journalism / Feature Writing
 
+## Try this in v10
+
+> Cut this report to 350 words. Preserve each direct quote verbatim. Mark allegations, identify their sources and check whether the response still appears near the allegation.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

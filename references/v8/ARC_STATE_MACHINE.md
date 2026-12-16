@@ -39,3 +39,7 @@ This does **not** yet resolve full bitemporal retroactive retcons or concurrent 
 ## Original fixture walkthrough
 
 Ada first wants a public award, later replaces the central goal after witnessing an incident, and finally asks a rival for help. At the opening world event, `as-of` reports her original pursuit; at the later event with the later knowledge clock, it reports the revised pursuit; a final-state diff preserves both declarations without claiming that those declarations make a compelling arc. No screenplay or proprietary novel text is used.
+
+## Applying this in v10
+
+Check whether the character still pays the cost of each transition after cuts.

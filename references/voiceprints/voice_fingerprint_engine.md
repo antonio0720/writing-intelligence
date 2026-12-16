@@ -1,5 +1,10 @@
 # Voice Fingerprint Engine
 
+## Try this in v10
+
+> Measure cadence and contractions in my sample and revision. Identify the paragraph with the largest audible shift. Treat the measurements as clues for a read-aloud check.
+
+
 **Purpose**: Upgrade voiceprints from descriptive docs into measurable authorial profiles.
 
 **Schema**: `schemas/voice_fingerprint.schema.json` (`VoiceFingerprintV3`)

@@ -1,5 +1,9 @@
 # Stress Tester
 
+## Try this in v10
+
+> Read the shorter version as a skeptical reviewer. Find the strongest objection the removed material used to answer and recommend the shortest defensible repair.
+
 **Pass**: 9
 **Artifact**: Stress battery report (embedded; see this spec)
 **Doctrine**: This spec + `tests/adversarial_cases.md`

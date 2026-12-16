@@ -1,5 +1,7 @@
 # Release, trust boundaries, provenance and safety
 
+**v10 scope.** Treat revision reports as manuscript material. They include proposed text, original spans and sometimes matching passages from other files. Share only approved excerpts. Historical package digests apply to their original snapshots.
+
 ## Threat model
 
 Untrusted inputs: novels, synopses, proposed IR, reviewer JSON, imported world lore, generated suggestions, genre templates and arbitrary file paths. Trust boundaries: (1) raw text → typed annotations; (2) typed annotations → evaluated findings; (3) findings → approved edit; (4) approved canon → publication artifact; (5) artifact → actual reader experience.
@@ -32,9 +34,9 @@ The proposed upgrade is subordinate to upstream law C (never report work not don
 
 Reader responses should be pseudonymized and contain only consented observations. Do not include raw identifiable reports, private emails, rights-protected passages or confidential manuscript excerpts in public CI artifacts. Public benchmark fixtures herein are synthetic **examples** and do not claim they were written or approved by actual beta readers.
 
-## v9 preview: release and trust boundaries
+## Authorship in v10 — release and trust boundaries
 
-*Preview (PR #8); proposed, not a release. v8.0.0 is the published version.*
+The v9 authorship tools ship alongside the v10 revision command.
 
 v9 adds one boundary to the list above: a **declaration** is not authentication. `scripts/wi-authorship.py` reports `declaration_status: self_reported` and reads only bounded, symlink-free files under the dossier directory; it sends nothing. `RELEASE_ELIGIBLE` is a gate on a package, never a transmission, and it requires a person's decision bound to the exact draft digest and an unexpired grant. The checker cannot prove a self-declared human-only manuscript was written by a person.
 

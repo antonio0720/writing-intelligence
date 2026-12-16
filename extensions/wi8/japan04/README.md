@@ -1,5 +1,8 @@
 # Writing Intelligence v8 — Japan Story OS (Independent ZIP #4)
 
+**Using this in v10.** Install Story for these checks. Use Runtime for revision, then recheck the scene against the original story projection. The package history below describes the earlier independent archive.
+
+
 **Product claim:** A locally executable, offline *projection and draft studio*, with reusable Japan-focused research/fiction contracts. **NOT** a fully shipped v8 feature, real-world culture verification, guardian authentication, source ingestion engine, manuscript generator, manga renderer, publishing integration, or canonical graph runtime. **GitHub is unchanged.**
 
 **Repository target:** `antonio0720/writing-intelligence`; inspected `main` at `d4524f3caa5f75e005b23f94dcd1c71bb5002127`, 2026-10-24. Revalidate HEAD before applying. Source: 160 requirements JP-181..JP-340 and the author's 97-page Japan Story OS planning PDF. Complete cumulative register 001..340 included as read-only reference in `source/notes/` at the archive root.

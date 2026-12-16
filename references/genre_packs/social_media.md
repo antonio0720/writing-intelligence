@@ -1,5 +1,10 @@
 # Genre Pack — Social Media
 
+## Try this in v10
+
+> Cut this post to the platform's character limit, including the link. Keep the disclosure visible before the fold and report the counted characters separately from words.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

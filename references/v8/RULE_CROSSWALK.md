@@ -79,3 +79,6 @@ The table describes *obligations*, not automatic judgments. See the originating 
 
 For each FI-XX: cite exactly what the manuscript does; quote the smallest necessary span; identify the intended genre/voice effect; record the strongest reason the passage might be acceptable; state the smallest change that would improve it; preserve the original and evidence of author choice. If a reviewer cannot distinguish an intentional exception from a defect, report that uncertainty, not an invented grade.
 
+## Applying this in v10
+
+Cite the relevant story requirement alongside each concern. A word count alone establishes no story outcome.

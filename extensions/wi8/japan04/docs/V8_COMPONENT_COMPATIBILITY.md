@@ -8,3 +8,7 @@
 | ZIP #4 JP181–340 | Young author/private creation, source-scoped Japan lore, language, folklore variants, optional world powers | Work only through canonical Storyworld/semantic extension | Standalone story database |
 
 **Integration rule:** canon write and version identity remain with the existing v5/v6 core. Four independent diagnostic packages can coexist as proposed adapters, but their disagreements must be typed, never average themselves into a false novel-wide truth. No package changes the creative author's approved story without a decision bound to exact state.
+
+## Using v10
+
+Run the Story checks after revision and compare the updated projection with the prior one.

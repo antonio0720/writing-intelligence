@@ -56,3 +56,7 @@ Track and surface, without adjudicating:
 ## Provenance
 
 For every source: title, date if determinable, origin as supplied, and — when it matters — whether the author has the right to use it as they intend. Do not assume; when the intended use is redistribution or heavy quotation and the provenance is unclear, say so once.
+
+## v10 use
+
+Treat the proposed text as a new draft. A preserved citation marker cannot verify its source.

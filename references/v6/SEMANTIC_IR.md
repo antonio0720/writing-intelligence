@@ -451,3 +451,7 @@ Two properties matter and both are consequences of the design rule.
 *The IR is not a description of a sentence. It is the state the sentence was compiled from, and it is the only thing the system agrees to be held to.*
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Map accepted edits back to claims before assigning persistent identifiers.

@@ -110,3 +110,7 @@ Ask the editor to answer without seeing the author name:
 A v9 program candidate succeeds when human author review and blind editorial review show that it preserved actual thought and evidence better than the v8 baseline **without** increased factual distortion, invented events, consent failures, or policy violations. No detector score can substitute for this result.
 
 **Release state: HOLD.** This file is governance guidance and an experimental plan, not proof that a prose generation engine implements it.
+
+## v10 practice
+
+Check venue permission, collect literal locks and run `wi revise` on the permitted draft. Recheck meaning and anchors against the accepted bytes.

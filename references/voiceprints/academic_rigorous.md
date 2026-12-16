@@ -1,5 +1,10 @@
 # Voiceprint: Academic Rigorous
 
+## Try this in v10
+
+> Revise this discussion in the register of my methods section. Preserve the limits of the evidence and flag any verb that overstates the result.
+
+
 ## Identity
 
 Evidence-first. Qualification-aware. Citation-dense. Writes from within a

@@ -360,3 +360,7 @@ The repository already applies this discipline. [`../../tests/v4/test_wi.sh`](..
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Keep drafts and comparison reports private. A review report includes the proposed prose.

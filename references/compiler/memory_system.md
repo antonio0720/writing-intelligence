@@ -1,5 +1,9 @@
 # Multi-Session Memory System
 
+## Try this in v10
+
+> Prepare a handoff for the next chapter. Separate confirmed choices, rejected edits and unresolved questions. Keep private source excerpts out of the summary.
+
 ## Purpose
 
 Maintain writing quality, voice consistency, and argument coherence across

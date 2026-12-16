@@ -1,5 +1,7 @@
 # Fiction Intelligence v8 — architecture specification
 
+**v10 usage.** Run revision on a copy of the prose. Keep story facts and character decisions in their existing projections. A language edit that changes a motivation requires a new story review.
+
 **Status:** proposed additive upgrade, executable standalone audit CLI + canonical integration still specified. **This is not an official v8 release.**
 
 ## The diagnosed defect
@@ -73,9 +75,9 @@ ELIGIBLE_FOR_HUMAN_DECISION or HOLD/BLOCK — never 'bestseller verified'
 
 The standalone CLI validates typed IDs and relationships, audits 60 rules as `UNASSESSED` unless supported, executes a subset of text and typed structural checks, produces deterministic reports and gates, and runs 41 unit/negative tests. It does **not** parse a novel into the IR, call LLM judgment, edit canon, write to GitHub, run the core WI runtime, export EPUB/PDF or substitute for independent readers. These are explicit integration milestones, not stealth 'done' claims.
 
-## v9 preview: what changes for fiction, and what does not
+## Authorship in v10 — what changes for fiction, and what does not
 
-*Preview (PR #8); proposed, not a release. v8.0.0 is the published version.*
+The v9 authorship tools ship alongside the v10 revision command.
 
 **Unchanged.** The fiction IR, the 60 audited rules, the gates (`BLOCK` for forbidden power or unpaid explicit cost, `HOLD` for an untested publication), the failure semantics above and the rule that a structural pass is not a verdict on the book. v9 does not touch `scripts/wi-fiction.py`, `scripts/wi-arc.py`, the v8 rule catalog or any fiction gate.
 

@@ -1,5 +1,9 @@
 # Corpus Governance Engine — Pass 2
 
+## Try this in v10
+
+> Sort the supplied examples by permission and purpose. Use only my approved writing for cadence and keep reference quotations out of the proposed copy.
+
 **Purpose**: Prevent source confusion, hallucinated context, and accidental blending of unrelated material.
 
 **Schema**: `schemas/corpus_map.schema.json` (`CorpusMapV3`)

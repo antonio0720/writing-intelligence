@@ -1,5 +1,10 @@
 # Genre Pack: Patent Claims & IP Writing
 
+## Try this in v10
+
+> Compare these claim drafts without rewriting them. Map each dependent claim to its parent and flag any change to antecedent basis or a required limitation.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

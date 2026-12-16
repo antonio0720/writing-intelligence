@@ -1,5 +1,10 @@
 # Genre Pack: Academic Writing
 
+## Try this in v10
+
+> Bring the abstract under 200 words. Preserve the sample size, confidence interval and study design. Highlight any edit that turns an association into a cause.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

@@ -22,3 +22,7 @@
 | `ContractError` | incomplete/malicious input | refuse; correct source schema; never silently coerce |
 
 Test oracle: deterministic checks establish *declared structural consistency*. Human source review establishes factual credibility at its chosen time/place. Author authority establishes fictional canon choices. Representative human readers can report what they felt. No one type of evidence substitutes for another.
+
+## Using v10
+
+Keep draft text and the revision JSON in the same privacy boundary.

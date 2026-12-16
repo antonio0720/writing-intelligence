@@ -43,3 +43,7 @@ Any detector or third-party tool output, recorded as-is with tool and date.
 
 ## Notes
 Anything else useful.
+
+## v10 details
+
+For v10, report observable changes to meaning or cadence with synthetic examples and the exact options used.

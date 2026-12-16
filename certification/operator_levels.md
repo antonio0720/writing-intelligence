@@ -1,5 +1,8 @@
 # Tier Requirements
 
+For v10 practice, a beginner can inspect edits, an operator can reproduce a refusal and a reviewer can check both hashes and replay every change. These exercises are unscored.
+
+
 What each tier requires, and what evidence satisfies it.
 
 ## How these lines are marked

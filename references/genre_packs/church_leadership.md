@@ -1,5 +1,10 @@
 # Genre Pack — Church Leadership
 
+## Try this in v10
+
+> Draft a Sunday announcement about the new meal rotation. Lead with who needs help, keep recipients anonymous and close with the signup deadline.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

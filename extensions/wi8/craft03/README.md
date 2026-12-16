@@ -1,5 +1,8 @@
 # Writing Intelligence v8 — *The Craft*, Independent Package #3
 
+**Using this in v10.** Install Story for these checks. Use Runtime for revision, then recheck the scene against the original story projection. The package history below describes the earlier independent archive.
+
+
 This archive implements a **standalone, offline, read-only diagnostic slice** of the newly proposed `C121–C180` requirements: opening strategy, action geometry, antagonistic causality, suspense contracts, mixed sequence outcomes, dated reference hygiene, and cross-medium equivalence signals. It neither replaces ZIP #1's B001–B060 nor ZIP #2's N061–N120. There is no new canonical story database. **No changes to GitHub were made.**
 
 ## Canonical baseline

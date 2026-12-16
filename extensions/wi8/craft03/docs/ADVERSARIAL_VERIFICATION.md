@@ -26,3 +26,7 @@
 14. Even all-green mechanical checks cannot produce a release verdict of publication-ready.
 
 Run `bash tests/v8_craft/run.sh`. For the current archive, count and actual outputs are recorded separately in `receipts/LOCAL_CRAFT03_TESTS.json`. Falsification should happen at the layer claiming truth. This suite cannot prove the upstream v6 adapter because no such adapter is included.
+
+## Using v10
+
+Test a shortened opening that loses its inciting event. The word count may pass while the story check fails.

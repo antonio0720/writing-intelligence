@@ -1,5 +1,10 @@
 # Fiction Arc and Ending Addendum — proposed for v8
 
+## Try this in v10
+
+> Trim the final chapter by one page. Trace the promise, the costly choice and its consequence through both versions. Restore any setup the payoff now lacks.
+
+
 The conscious external want and the inferred inner need are two distinguishable pressures. They may reinforce, conflict, change or remain unresolved. The author declares a character interpretation; readers may disagree. A four-quadrant ending frame is useful only when the writer intends a terminal binary want/need resolution, and even then it is just one analytical view.
 
 **Human before function:** a narrator, hero, foil, liar, confidant, or antagonist must be more than the structural job they perform. Record relationships, particular needs, constraints, chosen consequences and plausible contradictions without treating them as permanent psychometric labels.

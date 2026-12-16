@@ -17,3 +17,7 @@ What this skill refuses to do, and why the refusals are load-bearing rather than
 **Unauthorized voice modeling.** See `VOICE_CONSENT.md`.
 
 **Silent memory.** Preferences inferred across a conversation get stated before they are applied. An unstated standing rule the author never granted is a silent rewrite moved up a level.
+
+## Applying this in v10
+
+A feasible edit certifies neither authorship nor factual accuracy. Explain what remains for the reader to check.

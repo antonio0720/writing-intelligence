@@ -1,5 +1,9 @@
 # Sentence Surgeon
 
+## Try this in v10
+
+> Propose two ways to shorten this paragraph. Show each original span and replacement, explain the saving and flag any change to certainty or obligation.
+
 **Pass**: 6
 **Artifact**: `ProseRewriteLogV3` (`schemas/prose_rewrite_log.schema.json`)
 **Doctrine**: `references/compiler/prose_compiler_v3.md`

@@ -389,3 +389,7 @@ against the prior table version with the period named in the text.
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Map accepted edits back to claims before assigning persistent identifiers.

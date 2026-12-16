@@ -720,3 +720,7 @@ explanation, and it does.
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Apply original character offsets in descending order before rebuilding the source map.

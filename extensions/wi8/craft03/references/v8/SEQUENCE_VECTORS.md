@@ -5,3 +5,7 @@
 A reinterpretation does not rewrite decision-time truth. `interpretations[]` are observations or judgments by named agents at `known_at` instants. `as-of` filters those records to what the observer *was recorded as knowing*, while retaining older entries when later ones differ. Event order in the fictional world and knowledge time in the authoring workspace are different axes.
 
 A major twist lists earlier necessary events; an opponent's guaranteed result requires counterfactual alternatives. A substitute goal names its predecessor and the causal event that made the old target no longer controlling. Dangling substitutions or goal cycles must be rejected. This suite has no proof of thematic payoff absent manuscript evidence and readers.
+
+## Using v10
+
+Compare the order of reversals after tightening the scene transitions.

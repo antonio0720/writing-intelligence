@@ -1,5 +1,8 @@
 # Versioning — Writing Intelligence
 
+For v10, compare `python3 scripts/wi.py --version`, `plans/v10.manifest.yaml`, all four SKILL stamps and the changelog. Prior schema numbers, API versions and historical receipts keep their original values.
+
+
 Writing Intelligence follows [Semantic Versioning](https://semver.org/) (MAJOR.MINOR.PATCH).
 
 The version number is a promise about what still works. Since v6 the system also
@@ -195,7 +198,7 @@ Stated as a versioning constraint:
 
 ## v9 — how it is versioned
 
-9.0.0 is the published release (2026-10-28). `scripts/wi.py --version`, the `SKILL.md` stamp, the pack stamps and `plans/v9.manifest.yaml` all say 9.0.0, and `tests/v7` checks that they agree. The owner released 9.0.0 before the WI9-07 benchmark and the WI9-09 independent review; both remain open and are stated as open.
+Version 9.0.0 shipped on 2026-10-28. Its manifest preserves that baseline. WI9-07 and WI9-09 remain open.
 
 Decisions already made, so they are not re-argued in review:
 
@@ -220,12 +223,12 @@ use, because a pre-release artifact is still an artifact somebody may verify a y
 
 ## Skill Bundle Version Alignment
 
-The payload ships as three bundles (two before v8), plus a fourth for v9, all versioned with the repository:
+Writing Intelligence 10.0.0 ships in four bundles with one release version.
 
 - `writing-intelligence.skill` — the runtime
 - `writing-intelligence-craft.skill` — the craft library
 - `writing-intelligence-story.skill` — v8 Story Intelligence (`packs/story/SKILL.md`)
-- `writing-intelligence-authorship.skill` — v9 preview (`packs/authorship/SKILL.md`); not part of 8.0.0, and it takes the repository version when 9.0.0 is released
+- `writing-intelligence-authorship.skill` — authorship, meaning review, venue checks and v10 revision
 
 `SKILL.md` carries the version stamp, and `scripts/build-skill.sh` refuses to build unless
 the CLI version, the `SKILL.md` stamp and the `CHANGELOG.md` heading are one number.

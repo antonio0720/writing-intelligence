@@ -1,5 +1,9 @@
 # Chapter Construction Doctrine v1.0
 
+## Try this in v10
+
+> Cut this chapter to 2,000 words while preserving the opening disturbance and final choice. Identify the first scene that repeats a beat.
+
 ## Purpose
 
 This reference governs the construction of high-tension, architecturally precise

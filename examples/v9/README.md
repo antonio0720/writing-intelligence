@@ -28,3 +28,7 @@ Doctrine: [`../../references/v9/README.md`](../../references/v9/README.md) · de
 ## Author
 
 Antonio T. Smith Jr. / Density6 LLC
+
+## Try this in v10
+
+> Check editing permission, evidence and meaning before accepting a revision.

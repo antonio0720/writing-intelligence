@@ -1,5 +1,10 @@
 # Genre Pack: Thriller Scene Architecture v1.0
 
+## Try this in v10
+
+> Cut the chase by a third. Map the exits and elapsed time before and after. Keep the threat visible and flag any impossible movement.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

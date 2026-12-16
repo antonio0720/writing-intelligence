@@ -1,5 +1,9 @@
 # Fiction Rule Integrity — additive FI-35 through FI-44 contract
 
+## Try this in v10
+
+> Replay the scene against the magic system's costs. Record the resource balance before and after each use. Flag a shortcut introduced by compression.
+
 **Status:** some explicit contradiction checks executable in the sidecar; canon integration and source adjudication specified.
 
 ## Rule tuple

@@ -138,3 +138,7 @@ the same paragraph. After grounding, you earn the right to ascend again.
 ### Ladder rule for v9
 
 Descend with material you have. If you cannot name a real instance for the claim you made on the top rung, the claim is not yet earned: ask the author for the event or source, or lower the claim. A hypothetical instance may be used if it is labeled as hypothetical in the sentence ("Suppose a clinic ..."); a hypothetical never stands in for something that happened.
+
+## v10 practice
+
+Keep one detail that places the reader in the room. Remove a redundant description without inventing another object.

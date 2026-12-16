@@ -1,5 +1,9 @@
 # Epistemic Ledger Engine — Pass 5
 
+## Try this in v10
+
+> Classify the sentences in this shorter version by evidence type. Flag a prediction presented as an observation or a citation detached from its claim.
+
 **Purpose**: Make factual integrity a first-class system primitive. Every major claim in a v3.0 draft is classified, sourced, and accountable.
 
 **Schema**: `schemas/epistemic_ledger.schema.json` (`EpistemicLedgerV3`)

@@ -21,3 +21,7 @@ Literal ZIP entry paths include different top-level folders; canonical installat
 ## Stop conditions
 
 Block adoption on ambiguous canon owner, broken dependency closure, missing source rights, incompatible schema ID, undisclosed human decision, failing legacy regression, reader-review fabrication, or any wave claiming `shipped` without receipt. Do not lower tests or relax constraints to force a green result.
+
+## Using v10
+
+Install the current Story skill for the combined engines. The merge procedure below is historical.

@@ -57,3 +57,7 @@ It does not show a draft becoming "human". If a model produced the Before text, 
 ---
 
 *Try it yourself: write your own three or four facts about a decision you actually made, paste them with the "Before" text, and ask for a rewrite that uses only those facts and marks what it still needs.*
+
+## Try this in v10
+
+> Keep unsupported gaps visible and replace vague language only with details in my notes.

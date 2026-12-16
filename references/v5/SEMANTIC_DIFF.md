@@ -448,3 +448,7 @@ The true-negative set is the largest group on purpose. A diff engine that flags 
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Compare agency, certainty and timing after each strong edit. Inspect every verb expressing obligation.

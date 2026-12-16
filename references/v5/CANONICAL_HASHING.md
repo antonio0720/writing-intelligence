@@ -248,3 +248,7 @@ Every error is emitted in one shape:
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+The revision digests cover UTF-8 text including line endings. Recompute after changing normalization.

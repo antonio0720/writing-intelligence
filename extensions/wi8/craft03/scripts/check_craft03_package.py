@@ -40,7 +40,7 @@ def run():
                for p in ROOT.rglob('*') if p.is_file() and '__pycache__' not in p.parts
                and p.name!='CRAFT03_SHA256SUMS.txt' and not p.name.endswith('.pyc')}
         if listing!=found:
-            return fail('checksum mismatch; removed/added/modified files: '+str(sorted(set(listing)^set(found))[:10]))
+            return fail('checksum mismatch; removed/added/modified files: '+str(sorted(p for p in set(listing) | set(found) if listing.get(p) != found.get(p))[:10]))
     print('PASS: 60 numbered requirements; 29 instrumented IDs; 12 planned upstream waves; pinned baseline; 8 JSON schemas; checksum verified' if sums.exists() else 'PASS: requirements, wave, ownership and schema checks (checksums not sealed)')
     return 0
 if __name__=='__main__':sys.exit(run())

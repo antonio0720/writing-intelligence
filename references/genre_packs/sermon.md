@@ -1,5 +1,10 @@
 # Genre Pack: Sermons
 
+## Try this in v10
+
+> Shape these notes into a spoken opening and a closing refrain. Preserve the scripture quotation and translation. Mark pauses and distinguish my interpretation from the passage.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

@@ -532,3 +532,7 @@ The refusal at the end is the system working. A correct figure has been committe
 *Accepting a proposal and applying it are two events. A system that records them as one cannot tell you which of them happened.*
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Commit only the reviewed draft and preserve the prior state for comparison.

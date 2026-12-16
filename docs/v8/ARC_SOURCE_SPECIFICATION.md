@@ -1,5 +1,7 @@
 # Writing Intelligence v8 — Fiction, Character Arc & Ending Intelligence
 
+**v10 reading guide.** The requirements below retain their original identifiers. When a proposed edit changes what a character knows or chooses, revisit the affected evidence and ending rules before accepting the revised scene.
+
 **Proposed upgrade specification — no GitHub edits have been made.**
 
 - **Repository:** [https://github.com/antonio0720/writing-intelligence/](https://github.com/antonio0720/writing-intelligence/)

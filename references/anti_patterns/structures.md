@@ -131,3 +131,7 @@ Why it flags: LLMs optimize for sounding smart over being clear. The complexity 
 Detection: Rewrite the sentence in plain language. If the plain version says exactly the same thing in half the words, the original was performative.
 
 Fix: Default to the plainest structure that preserves meaning. Complexity should come from the idea, not the syntax.
+
+## v10 practice
+
+Find the paragraph that repeats the previous argument. Show me a shorter order without losing the concession.

@@ -1,5 +1,10 @@
 # Genre Pack: Dialogue v2.0
 
+## Try this in v10
+
+> Shorten this exchange to six turns. Let the older sister evade the question twice. Remove the speaker tags for a second read and flag lines either sister could say.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

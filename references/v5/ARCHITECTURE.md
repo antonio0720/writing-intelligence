@@ -402,3 +402,7 @@ The test is not a preference for austerity. It is the only ordering rule that su
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Keep revision outside the mutable workspace until the writer adopts a proposal.

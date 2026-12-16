@@ -96,3 +96,7 @@ After each release, maintainers monitor:
 - Doc drift reports (users report stale docs)
 
 A pattern of regression in any area triggers an investigation and possibly a patch release.
+
+## v10 constrained revision
+
+Run `python3 -m unittest discover -s tests/v10`. Protect exact locks, unchanged inputs, original offsets, standalone mode, repeated application, negative budgets and solver reachability. Verify the worked example in each extracted CLI bundle.

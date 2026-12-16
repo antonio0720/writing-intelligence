@@ -1,5 +1,9 @@
 # Character Role Archetypes v1.0
 
+## Try this in v10
+
+> Test whether the mentor and rival exert different pressures after the rewrite. Show where each forces a choice the other could not.
+
 ## Purpose
 
 This reference defines twelve structural roles that characters can occupy within

@@ -262,3 +262,7 @@ Read next:
 - [`NON_GOALS.md`](NON_GOALS.md) — the permanent refusals
 - [`../v4/SURFACES.md`](../v4/SURFACES.md) — the superseded v4 document
 - [`../../docs/INSTALL.md`](../../docs/INSTALL.md) — every install surface and what each can do
+
+## Applying this in v10
+
+Use the runtime or authorship CLI for revision. A chat-only edit carries no measured receipt.

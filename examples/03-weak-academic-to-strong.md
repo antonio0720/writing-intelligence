@@ -51,3 +51,7 @@ The counterevidence deserves honest weight. A separate population analysis (S3) 
 ---
 
 *Try it yourself: paste the "Before" text and ask "Rewrite this using the academic rigorous voice and academic genre pack, using only the sources I give you and marking what is missing. Engage the counterargument."*
+
+## Try this in v10
+
+> Show me where the evidence ends. Do not fill a missing citation.

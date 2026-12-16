@@ -677,3 +677,7 @@ Merge is scored the way the diff engine is scored in [`../v5/SEMANTIC_DIFF.md`](
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Regenerate offsets after a merge. Keep conflicting revisions visible to the writer.

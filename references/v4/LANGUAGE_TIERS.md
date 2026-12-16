@@ -46,3 +46,7 @@ Do not compare a metric computed in one language against a baseline built in ano
 A translated document carries the source document's claims. Verification does not survive translation automatically — the translated sentence must be checked against the source passage, and if the source passage is in a third language, say so and mark the support `cross-language` so a reviewer knows they need to read two languages to check it.
 
 Preserve the original alongside the translation, always. Law B applies with extra force here, because a translation error is invisible to a monolingual reader in a way a rewrite error is not.
+
+## Applying this in v10
+
+Report a measured count as measured. Describe improved flow as an editorial judgment.

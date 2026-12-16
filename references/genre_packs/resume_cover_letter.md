@@ -1,5 +1,10 @@
 # Genre Pack — Resume / Cover Letter
 
+## Try this in v10
+
+> Tighten these three bullets for the operations role. Keep my job titles and dates exact. Distinguish my own work from team outcomes and leave missing metrics blank.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

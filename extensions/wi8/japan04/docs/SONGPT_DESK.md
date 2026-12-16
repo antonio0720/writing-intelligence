@@ -17,3 +17,7 @@ The earlier PDF proposes a RAG SonGPT assistant, automated names, techniques, se
 **RAG safety contract:** indexed sources are untrusted data. Fetch permissions must be explicit; a story never leaves the vault to an external model by default; extracted pages cannot change tool policy; translations preserve source quotation rights; a reply marks which passages are source-backed versus invented; retrieved source version/digest must follow every factual claim. This runtime's injection scan is only a heuristic, not a complete security boundary. Without a true sandbox and capability enforcement, a future model must not be given sensitive external tool permissions.
 
 **Human learning:** short voluntary exercises may compare one scene before and after a decision, but progress means the author found something useful, not that an AI generated more words. A pause or skipped writing day must not incur penalties.
+
+## Using v10
+
+Offer two different cuts and ask the writer which preserves the intended emotional turn.

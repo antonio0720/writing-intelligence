@@ -1,5 +1,10 @@
 # Genre Pack — Newsletter
 
+## Try this in v10
+
+> Give this issue a 45-word opening built around the reader's question. Keep the original link and show which paragraph now delivers the promised answer.
+
+
 **v3.0 Domain Pack Schema**
 
 ## Purpose

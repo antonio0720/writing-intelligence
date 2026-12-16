@@ -432,3 +432,7 @@ Read next:
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+A feasible edit certifies neither authorship nor factual accuracy. Explain what remains for the reader to check.

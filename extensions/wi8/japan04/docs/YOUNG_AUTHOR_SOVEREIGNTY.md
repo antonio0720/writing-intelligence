@@ -22,3 +22,7 @@ Stop release on unverified authorization, unresolved sensitive identity, unattri
 ## Learning without coercion
 
 No minimum words per day, no mandatory 12-episode season, no mandatory training/tournament/ranking, no creativity performance scalar. Optional writer-chosen goals and reviews should assess whether assistance was useful. Abandoned worlds remain available for voluntary rediscovery.
+
+## Using v10
+
+Keep the author’s own language available for comparison. Ask which lines should remain untouched.

@@ -26,3 +26,7 @@ The project must choose **one** pathway: extend v6's enumerated node type vocabu
 ## No direct edits in this package
 
 No contents of `scripts/wi.py`, `schemas/v6/*`, `references/v5/*`, `references/v6/*`, `plans/v7.manifest.yaml` or `SKILL.md` have been changed. A future merge must prepare an inspectable diff, execute v4–v7 normal + negative suites, obtain authorized review and re-read accepted state.
+
+## Using v10
+
+Use Story for structural checks and Runtime for line edits. Rebuild any projection affected by a cut.

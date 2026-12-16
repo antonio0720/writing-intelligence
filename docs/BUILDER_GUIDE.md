@@ -1,4 +1,13 @@
-# Writing Intelligence v3.0 — Builder Guide
+# Writing Intelligence v10 — Builder Guide
+
+## Integrating the v10 revision command
+
+Run `python3 scripts/wi.py revise draft.txt --words 120-140 --lock "West Lake"` with an argument array. Use a private working directory and permit only files authorized for this review. Keep the JSON report private because it includes the draft and original wording.
+
+1. Read stdout as JSON only after exit 0. Distinguish `REVIEW` from `UNCHANGED`. Show the proposal alongside the source.
+2. Verify `source_sha256` against the input bytes before applying anything. Offsets count Unicode code points in the original, including CRLF. Apply accepted spans in descending offset order and repeat review after any partial acceptance.
+3. On exit 3, parse stderr for `HOLD` and its reason. On other failures, surface the command error. Never promote missing output to an empty revision.
+4. From the checkout run `python3 -m unittest discover -s tests/v10`. Include at least one impossible count and one missing lock in adapter tests.
 
 For the developer integrating Writing Intelligence into a product, editor, CI pipeline, MCP server, multi-agent system, or custom workflow.
 

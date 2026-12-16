@@ -36,3 +36,7 @@ Does this genre have venue rules about who may write or assist (for example a hu
 
 ## Sources / references
 What did you draw from to build this pack? (Style guides, editorial standards, professional experience)
+
+## v10 details
+
+Supply a starter prompt, a protected term and a plausible length constraint.

@@ -1,5 +1,10 @@
 # Genre Pack: Transmedia Character Deepening v1.0
 
+## Try this in v10
+
+> Adapt this scene for audio and a comic panel. Keep the character's secret intact. Show which sound or visual cue replaces the narrator in each version.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

@@ -1,6 +1,14 @@
 # Install
 
-Writing Intelligence v8 runs on eight surfaces. They share one doctrine and differ in what they can physically do — whether a filesystem exists, whether a workspace can persist, whether a proof can be recomputed.
+**Writing Intelligence 10.0.0** · [Get the four downloads](https://github.com/antonio0720/writing-intelligence/releases/tag/v10.0.0)
+
+Start with `writing-intelligence.skill` for everyday editing. Add Craft for genre-specific guidance, Story for fiction analysis and Authorship for evidence and venue review. Both the runtime and Authorship include the same offline revision command. Install all four for the full collection.
+
+**First prompt**
+
+> Tighten this for a spoken update. Keep West Lake and [12] exactly as written. Aim for nine words counting the citation. Show the proposed edit and explain it. My draft is “In order to help, we are visiting West Lake [12].”
+
+Without shell access, ask for a manual proposal. With Python available, try the [local check](#5-cli-only--no-model-required).
 
 Pick your surface, install once, then read [the capability matrix](#the-capability-matrix) so you know which half of the system you are getting. **Free. Open source. MIT. Forever.**
 
@@ -34,36 +42,16 @@ Three cells deserve their own sentences.
 
 ## What is inside the `.skill` bundles (four of them)
 
-The payload ships as **four bundles**, each under the 200-file ceiling, each built and verified by `scripts/build-skill.sh`:
+The payload ships as **four bundles**, each within the 200-file ceiling, each built and verified by `scripts/build-skill.sh`:
 
 | Bundle | Files | Holds |
 |---|---|---|
-| `writing-intelligence.skill` | 200 | The runtime with constrained revision — `SKILL.md`, the v4–v8 doctrine indexes, `references/v4`–`v7`, all schemas through v6, the agents, `docs/`, `governance/`, `plans/` with the v6/v7/v8 manifests and receipts, `scripts/wi.py`, `scripts/check-manifest.py`, and the `tests/v4`–`v7` fixtures |
+| `writing-intelligence.skill` | 200 | The runtime with constrained revision — `SKILL.md`, the v4–v8 doctrine indexes, `references/v4`–`v7`, all schemas through v6, the agents, `docs/`, `governance/`, `plans/` with the v6 through v10 manifests and receipts, `scripts/wi.py`, `scripts/check-manifest.py`, and the `tests/v4`–`v7` fixtures |
 | `writing-intelligence-craft.skill` | 86 | The craft library — genre packs, voiceprints, anti- and positive patterns, diagnostics, the compiler references, including v8's fiction references and genre addenda |
 | `writing-intelligence-story.skill` | 184 | v8 Story Intelligence — the fiction & thriller, arc & ending, craft (C121–C180) and Japan Story OS engines, `references/v8`, `rules/`, `schemas/v8`, `policies/`, `tests/v8`, `tests/v8_arc`, `scripts/test-v8.sh` |
 | `writing-intelligence-authorship.skill` | 71 | Includes v10 revision.  **New in v9** — `scripts/wi-authorship.py`, `scripts/wi.py`, `schemas/v9`, `prototypes/wi9`, `references/v9`, `examples/v9`, `tests/v9`, `scripts/test-v9.sh` |
 
-Install all four on every surface that takes uploaded skills. The section below describes the original single-bundle layout and is kept for history; the table above is current.
-
-
-A skill bundle may contain **at most 200 files**. Over that, the upload is
-rejected outright — it does not degrade, it simply will not load. So the bundle
-ships the operating set and `scripts/build-skill.sh` fails the build if the
-count is ever exceeded.
-
-**Ships in the bundle (182 files):** `SKILL.md`, the twenty `references/v5/`
-doctrine documents, the eight `references/v4/` accountability documents, the
-craft corpus (`compiler`, `genre_packs`, `voiceprints`, `anti_patterns`,
-`diagnostics`, `positive_patterns`, `academic`), all 26 schemas, the twelve
-agents, `docs/`, `governance/`, `scripts/wi.py`, and the `tests/v4` and
-`tests/v5` fixtures so the verifier can be proven from the extracted bundle.
-
-**Repository only:** `benchmarks/`, `certification/`, `examples/`, `release/`,
-the regression corpora at the top of `tests/`, and `services/api/`. Nothing in
-the shipped set links to any of them, and a `git clone` is one command away.
-
-If you want everything, clone the repository instead of uploading the bundle —
-see [Claude Code — as a skill](#claude-code--as-a-skill) above.
+Each skill has its own `SKILL.md`. A Claude description can contain up to 1,024 characters. The runtime uses all 200 file slots, so check the build before adding any file. A repository checkout also includes development tools and the optional REST service.
 
 ## 1. Claude Code and other terminal agents *(fullest surface)*
 
@@ -95,34 +83,23 @@ The skill triggers on any writing, editing, auditing, fact-checking or verificat
 
 ## 2. Cowork and Claude.ai — the uploaded bundle
 
-1. Download **all three bundles**, and the v9 bundle if you want it:
+1. Download your chosen skills and their matching `.sha256` files from the same [v10.0.0 release](https://github.com/antonio0720/writing-intelligence/releases/tag/v10.0.0). The following shell example retrieves and checks the entire set in a new directory.
 
    ```bash
-   curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/writing-intelligence.skill
-   curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/writing-intelligence-craft.skill
-   curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/writing-intelligence-story.skill
-   # the v9 authorship bundle:
-   curl -LO https://github.com/antonio0720/writing-intelligence/releases/latest/download/writing-intelligence-authorship.skill
+   set -e
+   cd "$(mktemp -d)"
+   pwd
+   base=https://github.com/antonio0720/writing-intelligence/releases/download/v10.0.0
+   for pack in writing-intelligence writing-intelligence-craft writing-intelligence-story writing-intelligence-authorship; do
+     curl -fLO "$base/$pack.skill"
+     curl -fLO "$base/$pack.skill.sha256"
+     shasum -a 256 -c "$pack.skill.sha256"
+   done
    ```
 
-   This tracks `main`, so it always matches these instructions. CI rebuilds the bundle on every push and fails if it does not byte-match the committed one, so this file cannot quietly go stale.
-
-   Want a pinned version? Take it from [Releases](https://github.com/antonio0720/writing-intelligence/releases), where each bundle ships with a `.sha256` beside it. Note that `releases/latest` resolves to the newest **published release** — if a version has landed on `main` and has not been released yet, `latest` is behind it.
-
-2. In Claude: **Settings → Capabilities → Skills → Upload skill** (labelled **Settings → Skills** in some versions).
-3. Select a downloaded `.skill` file. Repeat for each; each appears as its own skill (`writing-intelligence`, `writing-intelligence-craft`, `writing-intelligence-story`, and for the preview `writing-intelligence-authorship`).
-4. If a v7 copy is already installed, replace it: delete or disable the old skill of the same name, then upload the v8 file.
-
-**Verify what you downloaded** before uploading:
-
-```bash
-unzip -l writing-intelligence.skill | head
-shasum -a 256 writing-intelligence.skill
-```
-
-The bundle is a zip carrying the full doctrine payload — `SKILL.md`, `README.md`, `USER_GUIDE.md`, `CHEATSHEET.md`, all `references/` (including `references/v5/`), `schemas/`, `agents/`, `docs/`, `tests/` and `scripts/wi.py`. It excludes the REST service and repository scaffolding, which are not useful inside a chat surface and more than double the download.
-
-**Cowork gets the whole deterministic core and all four v8 story engines**, because Cowork has a filesystem and a shell. Claude.ai without a filesystem does not — see §4.
+2. Check that each selected archive reports `OK`. If a check fails, stop and retrieve that pair again.
+3. Open the skills upload control in Claude settings. Upload each selected `.skill` separately. Keep the checksums on disk.
+4. Replace older versions of the same skills together. Keep your prior files for rollback. Try the first prompt above and inspect the result. A correct response alone cannot establish that the CLI ran.
 
 ---
 
@@ -152,9 +129,16 @@ For a smaller context budget, [`../CHEATSHEET.md`](../CHEATSHEET.md) is the comp
 `scripts/wi.py` is the deterministic tier and the canonical core. **Stdlib-only Python 3.8+.** No pip install, no dependencies, no network calls, no model.
 
 ```bash
-curl -O https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/scripts/wi.py
-python3 wi.py --version
+# From the directory containing the verified runtime download
+unzip -q writing-intelligence.skill -d "$(pwd)/wi10"
+cd wi10/writing-intelligence
+python3 scripts/wi.py --version
+sample=$(mktemp)
+printf 'In order to help, we are visiting West Lake [12].' > "$sample"
+python3 scripts/wi.py revise "$sample" --register spoken --lock 'West Lake' --words 9
 ```
+
+Look for `wi 10.0.0`, then `REVIEW` with a nine-word proposal, “In order to help, we're visiting West Lake [12].” Keep `scripts/wi_revision.py` beside `scripts/wi.py`. If you have only an older standalone script, replace it with the extracted distribution.
 
 This is the half of the system that does not require trusting anything. It compares bytes, numbers and dates. Command table: [`../CHEATSHEET.md`](../CHEATSHEET.md). Worked walkthrough: [`../USER_GUIDE.md`](../USER_GUIDE.md).
 
@@ -231,7 +215,7 @@ python3 scripts/wi.py --version
 ```
 
 ```
-wi 5.0.1
+wi 10.0.0
 ```
 
 ### 2. The v4 adversarial suite
@@ -293,7 +277,7 @@ python3 scripts/wi.py doctor
 ```
 
 ```
-Writing Intelligence 5.0.1 — capability report
+Writing Intelligence 10.0.0 — capability report
 
 python            3.11.15
 schema            5.0.0
@@ -359,9 +343,7 @@ my-project/
 └── outputs/                 what gets sent
 ```
 
-**Which of those are populated in this build.** `workspace.db`, `objects/sha256/` and `graph/` are written and read by every command. `snapshots/`, `decisions/`, `judgments/`, `builds/`, `reports/`, `attestations/` and `cache/` are created empty; the mechanisms that fill them — hashed decision records, judgment records, build manifests, attestations — are **specified and not executable in this build**. The directories exist so that a workspace has one shape everywhere, not because something is quietly writing to them.
-
-`wi.lock`, the pinned-versions lockfile described in [`../references/v5/WORKSPACE.md`](../references/v5/WORKSPACE.md), is likewise **specified and is not written by this build**.
+The workspace commands persist graph state and source objects. Initialization and ingestion write `wi.lock` with the runtime version and source digests. See [workspace details](../references/v5/WORKSPACE.md). Running `wi revise` alone creates no workspace, review decision or lockfile.
 
 ### What to commit and what to ignore
 
@@ -459,10 +441,10 @@ Migration guides: [`MIGRATION_v4_to_v5.md`](MIGRATION_v4_to_v5.md) · [`MIGRATIO
 | **Python** | 3.8 or newer |
 | **Dependencies** | None. Standard library only — no pip, no virtualenv, no lockfile |
 | **Network** | Never used. The core opens no connection |
-| **Size** | One file, `scripts/wi.py`, about 3,300 lines |
+| **Revision files** | `scripts/wi.py` and `scripts/wi_revision.py` from the same release |
 | **Disk** | The workspace is one SQLite file plus a copy of each source, addressed by digest |
 | **Tested on** | Linux (Python 3.8, 3.11, 3.13) and macOS (3.12) in CI, on every push |
-| **Windows** | Supported by construction — stdlib only, no shell dependencies, `pathlib` throughout — and **not covered by CI today**. Run `bash tests/v4/test_wi.sh` under Git Bash or WSL to confirm your environment |
+| **Windows** | The authorship suite tests selected text operations and explicit refusal for unsupported POSIX checks. Use macOS or Linux for the full workflow. |
 
 CI also checks that every relative link in this repository resolves (`python3 scripts/check-links.py`) and that the committed `.skill` bundle byte-matches a fresh build, so a stale bundle cannot ship silently.
 
@@ -499,6 +481,10 @@ The dossier format and its limits are in [`SCHEMA_AND_LIMITS.md`](SCHEMA_AND_LIM
 
 ## Troubleshooting
 
+**Revision returns HOLD.** Inspect stderr. Check the spelling and capitalization of each lock. If the budget is unreachable, run again without `--words` to inspect available changes. Keep required wording intact and agree on any revised limit before delivery.
+
+**Only the old command list appears.** Check `python3 scripts/wi.py --version` in the directory you actually opened. Replace mismatched files with the verified runtime archive.
+
 **The skill does not trigger in Claude Code.** Confirm `~/.claude/skills/writing-intelligence/SKILL.md` exists and its YAML frontmatter is intact — the `name` and `description` fields are what the loader reads. Restart after installing.
 
 **`python3: command not found`.** The core needs Python 3.8 or newer. On macOS it ships with the system; on Debian/Ubuntu, `apt install python3`. There are no other dependencies.
@@ -523,4 +509,4 @@ The dossier format and its limits are in [`SCHEMA_AND_LIMITS.md`](SCHEMA_AND_LIM
 
 ---
 
-**Antonio T. Smith Jr. / Density6 LLC** · MIT · v5.0.0
+**Antonio T. Smith Jr. / Density6 LLC** · MIT · v10.0.0

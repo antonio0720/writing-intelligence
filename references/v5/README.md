@@ -1,5 +1,8 @@
 # Writing Intelligence v5 — Doctrine Index
 
+**Using v10.** Check protected terms before rebuilding claim anchors. A new spelling can move the span even if the claim stands.
+
+
 Twenty documents. They define what v5 is, what it refuses to be, and where the line sits between the parts that execute today and the parts that are contracts written in advance so the first implementation does not get to define the terms.
 
 Everything here is written to one rule: **a status line at the top of every section says whether that section is executable or specified.** No document in this directory describes a capability as though it ships when it does not.
@@ -123,7 +126,7 @@ How it is built and where it runs.
 **Fiction and mixed-realm narrative:** [STORYWORLD_OS.md](STORYWORLD_OS.md) → [SEMANTIC_IR.md](SEMANTIC_IR.md) section 6 → [CONSTITUTION.md](CONSTITUTION.md) section 6.
 
 
-> **v9 (released in 9.0.0):** the authorship-provenance work lives in [`../v9/README.md`](../v9/README.md). Its claim-coverage and venue-contract checks consume the evidence-anchor ideas defined in this set (`EVIDENCE_ANCHORS`, `RIGHTS_AND_CONSENT`) as self-reported declarations. It does not amend the law text above; v8.0.0 remains the published release.
+> **Authorship in v10.** Recheck exact source spans after accepting a proposal. See the [authorship guide](../v9/README.md).
 
 ## Author
 

@@ -403,3 +403,7 @@ Steps 10, 11 and 12 did not become laws. They are consequences: federation, port
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Trace a changed obligation through its dependent claims before accepting the shorter wording.

@@ -1,5 +1,10 @@
 # Genre Pack: Medical Writing
 
+## Try this in v10
+
+> Simplify the discharge handout for a family caregiver. Keep the clinician's instructions, units and warning signs verbatim. List ambiguous directions for clinical review.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

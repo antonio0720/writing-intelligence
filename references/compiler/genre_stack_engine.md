@@ -1,5 +1,9 @@
 # Genre Stack Engine
 
+## Try this in v10
+
+> Blend a technical explanation with a founder letter. Specify which genre controls the opening, which controls evidence and how to resolve a conflict over jargon.
+
 **Purpose**: Allow multiple genre packs to operate simultaneously without collision.
 
 **Schema**: `schemas/genre_stack.schema.json` (`GenreStackV3`)

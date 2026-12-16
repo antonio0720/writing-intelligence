@@ -15,3 +15,7 @@
 **Endings and the catalog.** The Ending Types to Avoid overlap the catalog's `generic_closure` category ("only time will tell", "the possibilities are endless") and `empty_emphasis`. The experimental 334-rule catalog asks *what earned consequence or unresolved question should end the passage?* A match is an editorial question: a closing line that is the author's habitual sign-off, a quotation, or a liturgical formula is retained on purpose. Record the call in the review ledger (`prototypes/wi9/wi9_phrase_review.py`) with `retain_as_written` or `revise_for_clarity`.
 
 **Sequences of answers.** When a piece has several parts (three answers to three questions), do not give each the same opening gesture and the same closing turn. Give each the shape its facts need; a short part may be one plain sentence.
+
+## v10 practice
+
+Read only the opening and closing lines. Which promise survived the cut and which one disappeared?

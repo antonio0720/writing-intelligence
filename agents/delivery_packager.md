@@ -1,5 +1,9 @@
 # Delivery Packager
 
+## Try this in v10
+
+> Prepare a clean proposal and a separate change report. Compare the final text against my locked phrases and word range. Mark any unresolved constraint before handoff.
+
 **Pass**: 10
 **Artifact**: `DeliveryBundleV3` (`schemas/delivery_bundle.schema.json`)
 **Doctrine**: `references/compiler/arena_delivery.md` + `references/output_modes/platform_formats.md`

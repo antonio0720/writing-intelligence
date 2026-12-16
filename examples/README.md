@@ -1,5 +1,8 @@
 # Examples
 
+Start with [v10 revision](v10.md) to see how a word budget changes an edit and how to handle HOLD. For conversational work, choose a [starter prompt](../START_HERE.md).
+
+
 Worked demonstrations, grouped by the layer of the system they exercise.
 
 The root examples and the v3 set show **prose being repaired**. The v6 set shows

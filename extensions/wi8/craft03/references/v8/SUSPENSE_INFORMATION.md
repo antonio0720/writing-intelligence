@@ -5,3 +5,7 @@
 Model information as actor-specific: `reader_knows`, `actor_knowledge`, `used_knowledge`. An author-declared actor knowledge state is checkable for its internal consistency. Politeness and etiquette can be constraints if breaking them has material cost. Dialogue may enact threat, bargaining, concealment, consent or power transitions without moving a single body. Silence only counts as useful causal delay when something becomes newly possible or impossible.
 
 No quota for cliffhangers, dramatic irony, short sentences or time bombs may automatically fail a scene. Independent-reader reports must be attributed as reader observations and their disagreements preserved.
+
+## Using v10
+
+List who knows each fact before and after the edit. Preserve the reveal order.

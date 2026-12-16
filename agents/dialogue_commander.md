@@ -1,5 +1,9 @@
 # Dialogue Commander
 
+## Try this in v10
+
+> Make this conversation less formal without changing the witness's quoted testimony. Flag every contraction that alters a character's established speech.
+
 **Pass**: 6 (runs when dialogue is present)
 **Artifact**: Dialogue stress report (embedded in stress battery)
 **Doctrine**: `references/genre_packs/dialogue.md` (v2.0 — 22 techniques + 9 tension elements + 100-point scoring)

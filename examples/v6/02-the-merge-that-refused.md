@@ -352,3 +352,7 @@ allowed to take that decision, and for how long.
 ## Connection to v9
 
 *Released in Writing Intelligence 9.0.0.* A merge that keeps both numbers and exits 2 is the model for **conflicting authorship declarations**. If two branches carry different `origin` values, contribution logs or venue contracts for the same draft, a v9-aware workflow preserves both and asks a person, rather than writing a blended declaration or dropping the AI entry that makes a `human_only` venue unavailable. See the v9 section of [`../../docs/MERGE_CONTRACT.md`](../../docs/MERGE_CONTRACT.md). This is guidance for using the existing merge discipline; v9 adds no merge command, and the transcripts above were not re-recorded.
+
+## Try this in v10
+
+> Preserve both versions where the evidence conflicts. Show me which decision remains open.

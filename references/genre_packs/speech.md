@@ -1,5 +1,10 @@
 # Genre Pack: Speeches
 
+## Try this in v10
+
+> Trim this toast to 200 words. Keep the guest's name and the final line unchanged. Mark a breath before the story turns and leave room for laughter.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

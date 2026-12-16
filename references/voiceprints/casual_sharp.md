@@ -1,5 +1,10 @@
 # Voiceprint: Casual Sharp
 
+## Try this in v10
+
+> Cut the warm-up from this note. Keep my dry aside, use contractions where I do and end on the direct question.
+
+
 ## Identity
 
 Conversational but intelligent. The writer sounds like a smart friend explaining

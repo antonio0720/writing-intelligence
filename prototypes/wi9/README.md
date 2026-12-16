@@ -1,5 +1,8 @@
 # Writing Intelligence v9 — Owner Handoff Reference Kernel
 
+In v10, generate a candidate with `python3 scripts/wi.py revise draft.txt` from the repository root. Save the proposed text separately before running the meaning comparison. Keep the JSON receipt out of the manuscript.
+
+
 **Project owner and designated author:** Antonio T. Smith Jr. — Density6 LLC
 
 This is an **isolated experimental reference implementation**, not the canonical Writing Intelligence v9 release or a replacement for `scripts/wi.py`.

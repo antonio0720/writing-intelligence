@@ -1,5 +1,9 @@
 # Scorekeeper
 
+## Try this in v10
+
+> Report measured counts separately from judgments about tone and clarity. Quote one sentence to justify each editorial judgment and identify missing comparison data.
+
 **Pass**: 10
 **Artifact**: Scorecard (`references/diagnostics/scorecard.md`)
 **Doctrine**: `references/diagnostics/scorecard.md` + this spec

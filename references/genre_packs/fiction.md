@@ -1,5 +1,10 @@
 # Genre Pack: Fiction v2.0
 
+## Try this in v10
+
+> Revise the kitchen scene from the child's point of view. Keep the broken cup in sight. Mark any detail only the adults could know.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

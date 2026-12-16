@@ -39,3 +39,7 @@ How should it be rewritten? Show a before/after if possible.
 
 ## Where you found it
 Did you encounter this in a draft, published writing or your own editing experience? Do not paste text you lack the right to share, and do not cite detector output as the evidence for a pattern.
+
+## v10 details
+
+Include a sentence where the phrase is necessary and a second where shortening it helps.

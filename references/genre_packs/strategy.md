@@ -1,5 +1,10 @@
 # Genre Pack: Strategy Documents
 
+## Try this in v10
+
+> Reduce this plan to the decision, the tradeoff and the first reversible experiment. Preserve the budget ceiling and identify the result that would change our direction.
+
+
 ## Weighting Adjustments
 
 | Category | Weight Modifier | Reason |

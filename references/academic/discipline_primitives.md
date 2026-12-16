@@ -176,3 +176,7 @@ A primitive is useful when the writer's own analysis performs it: an historian w
 - **Nothing here supplies evidence.** The "What Strong Writing Looks Like" examples describe the move; they contain no real citations to reuse, and any example facts are illustrative. Real writing names real sources the writer has read, and never an invented study, page or quotation.
 
 The human-only and disclosure rules in `academic_mode.md` ("v9: Academic Integrity") apply to any assignment that uses these primitives. Fiction, poetry and creative nonfiction courses follow their own gates, which v9 does not change.
+
+## v10 practice
+
+Lock the discipline’s terms, units and symbols. Ask which proposed simplification would change the operational definition.

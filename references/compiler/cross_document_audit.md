@@ -1,5 +1,9 @@
 # Cross-Document Consistency Auditing
 
+## Try this in v10
+
+> Compare the summary, appendix and press note. Find every inconsistent figure or reporting period and point to the source that should settle it.
+
 ## Purpose
 
 When a writer produces multiple documents — a blog series, a grant suite,

@@ -465,3 +465,7 @@ The consequence is that a valid capsule and a current release are different asse
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Verify the capsule for the reviewed version. Rebuild after any new edit.

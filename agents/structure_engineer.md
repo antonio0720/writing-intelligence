@@ -1,5 +1,9 @@
 # Structure Engineer
 
+## Try this in v10
+
+> Map each paragraph to a reader question. Merge duplicate answers, keep prerequisites ahead of instructions and show the resulting word budget by section.
+
 **Pass**: 4
 **Artifact**: `ArchitectureGraphV3` (`schemas/architecture_graph.schema.json`)
 **Doctrine**: `references/compiler/architecture_graph.md` + `argument_graph.md` + `scene_graph.md`

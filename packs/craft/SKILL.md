@@ -12,6 +12,14 @@ description: The craft library for Writing Intelligence — 27 genre packs (gran
 
 ---
 
+## Starter prompts for v10
+
+> Turn these field notes into a short newsletter for parents. Start with the change to Friday pickup. Keep the school name, times and quoted policy exact. End with one action a parent can take today.
+
+> Read my two sample paragraphs and mark where this speech loses my cadence. Give me two openings in my register. Explain which words carry the contrast when spoken aloud.
+
+Choose the genre pack for the reader's task, then use the writer's own examples for voice. If a hard word limit applies, verify it with the runtime companion when available. Flag any unmeasured count.
+
 ## What this is, and why it ships separately
 
 This bundle is the craft corpus of Writing Intelligence — the reference material the eleven passes consult while the writing is actually being built. Genre conventions. Measured voiceprints. The anti-pattern diagnostics that flag templated, empty or generic prose for an editor's judgment — a phrase match never proves who or what wrote a passage. The positive-pattern corpus that shows what good looks like instead of only naming what bad looks like. The diagnostic scan library. The compiler references for every pass.

@@ -1,5 +1,9 @@
 # Novel Architecture — additive FI-45 through FI-52 engine contract
 
+## Try this in v10
+
+> Map the midpoint reversal to the final decision. List the chapters that must change if we move the revelation one chapter earlier.
+
 **Status:** narrative doctrine plus limited annotated checks in `scripts/fiction_v8/engine.py`. A complete novel parser and canonical graph adapter do not yet exist.
 
 The state of a novel at moment *t* is a typed vector: 

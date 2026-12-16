@@ -1,6 +1,22 @@
 # Writing Intelligence v10 — Operator Manual
 
-Writing Intelligence 10.0.0 adds `python3 scripts/wi.py revise draft.txt` in the runtime and authorship bundles. Replace the old bundles together. Existing v9 dossiers remain compatible. Run `python3 -m unittest discover -s tests/v10` from a checkout to verify the revision engine.
+## v10 revision desk
+
+Start with a real brief. Try any of these prompts with an attached draft.
+
+- **Newsletter** — “Bring this to 160–180 words. Preserve every date, quoted passage and source label. Give me the original and proposed counts and the edits that saved the most words.”
+- **Speech** — “Make this easier to say aloud. Compare the cadence with my attached sample. Show me two places to pause without borrowing a story from the sample.”
+- **Restricted submission** — “Read the venue policy first. If rewriting is prohibited, identify unclear sentences by location and ask me questions. Leave the wording alone.”
+
+For an authorized edit, run the following from the extracted runtime. Replace both filenames and the lock with actual inputs.
+
+```bash
+python3 scripts/wi.py revise draft.txt --level light --register spoken --lock "West Lake" --words 160-180 --sample sample.txt
+```
+
+Read the `edits` list against the original. Review every change in obligation and certainty. If the draft comes back `UNCHANGED`, distinguish an already suitable sentence from a protected or unmatched one. On `HOLD`, explain the rejected constraint and keep the source intact. If the author edits the proposal, measure the resulting file again. Run the v9 meaning and venue checks on the actual candidate before consequential delivery.
+
+Never redirect output over the input. The shell can truncate it before the editor starts.
 
 For the user who has moved past basic prompts and is running the system on real work, repeatedly, at quality scale.
 

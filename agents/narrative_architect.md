@@ -1,5 +1,9 @@
 # Narrative Architect
 
+## Try this in v10
+
+> Trace the decision that makes the ending possible. If the shorter proposal removes it, show the smallest passage that restores the cause.
+
 **Pass**: 11 (narrative work only)
 **Artifact**: `StoryworldMemoryV3` (`schemas/storyworld_memory.schema.json`)
 **Doctrine**: `references/compiler/narrative_intelligence_engine.md` + `storyworld_memory.md`

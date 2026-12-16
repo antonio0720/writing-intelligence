@@ -1,5 +1,9 @@
 # Genre Marshal
 
+## Try this in v10
+
+> Adapt this research memo for a public newsletter. Tell me which evidence rules remain binding and which technical terms can move to a glossary.
+
 **Pass**: 1
 **Artifact**: `GenreStackV3` (`schemas/genre_stack.schema.json`)
 **Doctrine**: `references/compiler/genre_stack_engine.md` + `references/diagnostics/genre_collision_matrix.md`

@@ -39,3 +39,7 @@ An automated security and correctness review of the v9 code was run from a fresh
 ## What is not waiting on the owner
 
 Everything else in [`WAVES.yaml`](WAVES.yaml) marked open is engineering work: the private vault (WI9-02), the thought-fidelity pass (WI9-04), and the last WI9-08 items listed there.
+
+## v10 practice
+
+For v10 evaluation, supply only authorized samples and the intended register. Use synthetic material when sharing receipts publicly.

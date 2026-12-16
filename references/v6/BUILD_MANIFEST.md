@@ -452,3 +452,7 @@ Read next:
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Check the revision command and its companion module against plans/v10.manifest.yaml.

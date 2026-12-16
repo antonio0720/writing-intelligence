@@ -474,3 +474,7 @@ The hygiene stage is [`../v4/SOURCE_HYGIENE.md`](../v4/SOURCE_HYGIENE.md) applie
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Re-locate evidence after a cut. Offsets in the edit report refer to the source draft.

@@ -10,6 +10,18 @@ description: Writing Intelligence v10 — write, edit, humanize or tighten prose
 **Version:** 10.0.0
 **Lineage:** v1.0 (7-pass compiler) → v2.0 (Fiction Intelligence Engine) → v3.0 (11-pass governed kernel) → v4.0 (accountability layer + deterministic verification) → v5.0 (semantic identity, dependency graph, proof-carrying release) → v6.0 (executable meaning — branches, authority, simulation, conflict-preserving merge) → v7.0 (Institutional Intelligence — authentic authorship, receipt-governed program for consequential work) → **v8.0 (Story Intelligence — 340 fiction requirements across four offline engines: fiction & thriller, arc & ending, the craft, Japan Story OS)** → **v9.0 (Authentic Voice & Authorship Provenance — firsthand vault, meaning diff, grant-bound review, per-writer voice)** → **v10.0 (constrained revision)**
 
+## Starter prompts
+
+> Tighten this update to 80–90 words. Keep every amount and the words “pending approval” exactly. Show me what changed.
+
+> Make this sound like me using only the attached sample for cadence. Preserve my claims. Show the two changes you are least certain about.
+
+> Compare these drafts. Identify shared passages, changed numbers and changes in certainty. Leave the text alone until I review your findings.
+
+For a quick check, ask for nine words including the citation in “In order to help, we are visiting West Lake [12].” Choose spoken register and lock “West Lake” and “[12]”. Expect “In order to help, we're visiting West Lake [12].”
+
+[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v10.0.0/START_HERE.md)
+
 ## Revision under constraints
 
 For a request to humanize, tighten, change register or meet a word limit, preserve the writer's position, uncertainty and attribution. Check venue rules before drafting. If outside prose is prohibited, provide only the permitted critique. Never invent experience or optimize for a detector.
@@ -289,7 +301,7 @@ The refusals are load-bearing, not decorative. Full reasoning in [`references/v6
 
 ## The companion packs
 
-**Four bundles in v9.** `writing-intelligence` (this runtime), `writing-intelligence-craft` (the craft library, including the v8 fiction compiler references and genre addenda), `writing-intelligence-story` (the four v8 story engines) and `writing-intelligence-authorship` (the v9 authorship, vault, meaning, voice and review tools). Install all four; they are one system in four artifacts.
+**Four bundles in v10.** `writing-intelligence` (this runtime), `writing-intelligence-craft` (the craft library, including the v8 fiction compiler references and genre addenda), `writing-intelligence-story` (the four v8 story engines) and `writing-intelligence-authorship` (the v9 authorship, vault, meaning, voice and review tools). Install all four; they are one system in four artifacts.
 
 
 The craft library — 27 genre packs, the voiceprint corpus, anti-pattern and positive-pattern diagnostics, the compiler references and the diagnostic set — ships as a second installable bundle, `writing-intelligence-craft`. This is not a downgrade. A skill bundle may hold at most 200 files, and a bundle that exceeds it does not degrade, it simply does not load — which would make every install instruction in this repository false. Splitting the runtime from the library is what keeps both under the ceiling with room to grow.

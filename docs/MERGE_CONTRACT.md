@@ -1,5 +1,7 @@
 # Later Two-ZIP Merge Contract — Keep Them Separate Until Authorized
 
+**Using v10.** Install the [current bundles](INSTALL.md) together. This historical reconciliation procedure governs earlier proposal archives. Do not overlay them onto v10. Both runtime and authorship ship the same revision module, maintained in `scripts/wi_revision.py`.
+
 The owner explicitly requested **two separate ZIPs** for a later combined v8. This archive, WI8-ARC, represents notes-driven `N061–N120`; the preceding FICTION package owns the implementation of the carried-forward `B001–B060`. This ZIP includes all 120 textual requirements in its source-specification and JSON register for traceability **but does not vendor or redefine the previous module's runtime**.
 
 ## Path collision policy

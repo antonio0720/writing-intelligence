@@ -557,3 +557,7 @@ Read next:
 ---
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
+
+## Applying this in v10
+
+Show HOLD as a refusal and UNCHANGED as a run without edits. Neither authorizes release.

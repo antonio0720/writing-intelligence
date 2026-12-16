@@ -1,5 +1,8 @@
 # Deliveries
 
+For v10, review only an editable working copy of a delivery. Preserve the original bytes and receipt. Run `wi revise` before final review and regenerate any digest for the approved text.
+
+
 Finished work that has been shipped somewhere — a landing page, a filing, a
 covenant, a brief.
 

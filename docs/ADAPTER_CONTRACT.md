@@ -1,5 +1,7 @@
 # Canonical Graph Adapter Contract — Strict Read-Only Boundary
 
+**v10 integration.** A revision report refers to one exact source. Verify its digest before presenting character offsets. Keep proposals outside the graph until the writer chooses a candidate. Recompute anchors and impact for that candidate. The read-only adapter has no review authority.
+
 ## Current technical fact
 
 The observed `schemas/v6/semantic_node.schema.json` defines a **closed `NodeType` enum**. It contains `canon.character`, `canon.event`, `structure.scene`, and `extension.derivation`, but not `narrative.want`, `narrative.need`, `narrative.ending`. The v5 Storyworld OS documents a rich character state machine largely as **specified**, not executable. A separate JSON file containing narrative records would *not* become an authoritative character database just because it looks like graph state.

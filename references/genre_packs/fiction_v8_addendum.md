@@ -1,5 +1,10 @@
 # Fiction genre pack — v8 candidate addendum
 
+## Try this in v10
+
+> Audit the escape scene against the three limits in my story bible. Show which action spends the final charge and flag any later use without a recharge.
+
+
 **Status:** proposed. Do not overwrite `references/genre_packs/fiction.md` from the current v7 repository.
 
 ## The correction to “Character as Function”

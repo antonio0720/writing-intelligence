@@ -1,5 +1,9 @@
 # Arena Delivery Engine — Pass 8
 
+## Try this in v10
+
+> Adapt this announcement for email and a meeting agenda. Keep the deadline identical and verify each channel's length limit independently.
+
 **Purpose**: Convert the same intelligence into the exact delivery format where it must perform.
 
 **Schema**: `schemas/delivery_bundle.schema.json` (`DeliveryBundleV3`)

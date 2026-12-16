@@ -1,5 +1,9 @@
 # Domain Pack Guide
 
+## v10 pack authoring
+
+Give each pack a protected-terms example, an editing boundary and a failure case. For a public notice try “Keep ‘within 30 days’ verbatim. Shorten the lead for a general audience. Flag changes to legal duties for my review.” Pass the phrase to `wi revise` with `--lock "within 30 days"`. Test a missing phrase and an impossible word count. Both must return HOLD. Store approved terminology in the pack and keep private drafts out of fixtures.
+
 How to build a new genre pack that meets the v3.0 standard.
 
 ## Why Domain Packs Matter

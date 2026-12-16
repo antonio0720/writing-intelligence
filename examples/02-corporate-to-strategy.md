@@ -60,3 +60,7 @@ Our leadership team is committed to empowering our people to deliver best-in-cla
 ---
 
 *Try it yourself: paste the "Before" text and ask "Rewrite this as a strategy memo using the sovereign commander voice and strategy genre pack."*
+
+## Try this in v10
+
+> Keep the decision, owner and timing while trimming this memo to the requested length.

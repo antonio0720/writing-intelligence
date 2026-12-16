@@ -246,3 +246,7 @@ Pass 1 (Diagnostic Scan), check against BOTH the original 9 signatures
 AND this expanded library. Every finding is reported with its span and its
 question; the author decides. Phrase and rhythm matches are editorial
 diagnostics and are never used to target or predict an AI-detector score.
+
+## v10 practice
+
+Compare the sentence spread with my sample. Explain one useful repetition before proposing a cut.

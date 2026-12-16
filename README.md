@@ -15,6 +15,14 @@ Created by **[Antonio T. Smith Jr.](https://densitysix.com)** — Founder & CEO,
 
 ---
 
+## Start here
+
+[16 starter prompts](START_HERE.md) · [Run a worked example](examples/v10.md) · [Quick reference](CHEATSHEET.md) · [Complete guide](USER_GUIDE.md)
+
+> Make this email warmer in 90–110 words. Keep the price and deadline. Show edits that change a promise.
+
+> Read this scene for tension. Preserve the dialogue and tell me what the reader expects at the turn.
+
 ## What v10 adds
 
 A seven-word draft reads “In order to plan, we are ready.” Ask for six words and a spoken register. The editor proposes “In order to plan, we're ready.” Ask for four and it proposes “To plan, we're ready.” Lock “we are” and the four-word request returns HOLD.
@@ -422,13 +430,13 @@ A skill bundle may hold at most 200 files. A bundle over that ceiling does not d
 | **`writing-intelligence-story.skill`** | 184 | **New in v8.** Story Intelligence: the fiction & thriller, arc & ending, craft (C121–C180) and Japan Story OS engines, their 340-requirement registers, schemas and suites, and `scripts/test-v8.sh` |
 | **`writing-intelligence-authorship.skill`** | 71 | Includes v10 revision.  **New in v9.** `scripts/wi-authorship.py` (audit, release), `scripts/wi.py` (its claim classifier and v6 grant store), `schemas/v9`, the `prototypes/wi9` kernel and per-writer tools (vault, meaning diff, ledger, voice, structure, chunked scan, model connector) with 334 phrase rules, `references/v9`, `examples/v9`, `tests/v9` and `scripts/test-v9.sh`, which runs inside the extracted bundle |
 
-The runtime now holds 194 files, including the v7 and v8 doctrine, manifests and receipts. They are one system in four artifacts. `scripts/build-skill.sh` enforces the 200-file ceiling and the 1024-character skill description limit as build gates for all four and prints the arithmetic, so it cannot regress into an upload nobody can install.
+The runtime now holds 200 files, including the v7 and v8 doctrine, manifests and receipts. They are one system in four artifacts. `scripts/build-skill.sh` enforces the 200-file ceiling and the 1024-character skill description limit as build gates for all four and prints the arithmetic, so it cannot regress into an upload nobody can install.
 
 If only the runtime is present, the craft doctrine summarized in [`SKILL.md`](SKILL.md) still governs and the genre packs are one `git clone` away — degraded, and honestly degraded, rather than broken.
 
 ### Claude Code or any terminal agent — as a skill *(recommended)*
 
-One clone gets you all four bundles' contents, the CLI, the v8 engines and the v9 tools.
+One clone gets you all four bundles' contents, the CLI, the v8 engines, the v9 tools and v10 revision.
 
 ```bash
 git clone https://github.com/antonio0720/writing-intelligence \
@@ -447,7 +455,7 @@ curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main
 
 Then **Settings → Capabilities → Skills → Upload skill**. That link tracks `main`, so it always matches the version of this README you are reading — CI fails if the committed bundle and a fresh build of the tree ever disagree.
 
-Do the same for the other two — both are committed at the repository root, beside the runtime:
+Do the same for the other three — all are committed at the repository root, beside the runtime:
 
 ```bash
 curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/writing-intelligence-craft.skill
@@ -456,11 +464,11 @@ curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main
 curl -LO https://github.com/antonio0720/writing-intelligence/releases/latest/download/writing-intelligence-authorship.skill
 ```
 
-Pinned versions of all three, with checksums, are on [**Releases**](https://github.com/antonio0720/writing-intelligence/releases/latest).
+Pinned versions of all four, with checksums, are on [**Releases**](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ### CLI only — no model required
 
-`scripts/wi.py` is the deterministic tier and runs entirely on its own. One file. Copy it anywhere Python 3.8+ exists.
+Keep `scripts/wi.py` and `scripts/wi_revision.py` together for revision on Python 3.8+. The standalone verifier still works with `wi.py` alone. Use the authorship bundle or checkout for the v9 tools.
 
 ### Projects, any LLM, REST, air-gapped
 
@@ -473,6 +481,8 @@ Full matrix of every surface and exactly what each one can and cannot do: [**`do
 Do not take this README's word for any of it.
 
 ```bash
+python3 -m unittest discover -s tests/v10
+bash scripts/test-v9.sh
 bash tests/v4/test_wi.sh     # 3 checks  — the v4 accountability floor
 bash tests/v5/test_wi5.sh    # 32 checks — workspace, staleness, bundles, drift
 bash tests/v6/test_wi6.sh    # 70 checks — authority, decisions, merge, capsules
@@ -707,4 +717,4 @@ Two companion files sit beside the licence and neither of them narrows it. [`NOT
 
 *v1.0 proved AI-sounding prose can be defeated by compilation instead of cosmetic cleanup. v2.0 proved fiction can be engineered as a living architecture. v3.0 proved authorship can be governed without being flattened. v4.0 proved it can be held accountable. v5.0 proved it can be inspected by someone who has no reason to trust you. **v6.0 proves it can be changed — by several people, across time, under authority — without anybody losing track of what is still true.***
 
-*v9 is working to show that a writer can keep what is theirs — experience, numbers, positions and voice — through every edit, without anyone pretending a machine wrote like a person. Until real writers, a blinded benchmark and an independent reviewer have tested that, the release says so plainly.*
+*v10 lets a writer protect specific wording and review every proposed change before accepting it.*

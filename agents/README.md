@@ -1,5 +1,9 @@
 # The Writing Board — Twelve Specialist Agents
 
+## Try this in v10
+
+> Route this 150-word grant summary through intake, evidence, revision and delivery. Show where the length limit conflicts with required wording. Keep the unedited source available for review.
+
 Writing Intelligence decomposes the 11-pass kernel into a coordinated multi-agent writing board. Each agent owns one job and emits one artifact. The board runs as a single skill or as a multi-agent orchestration.
 
 **Manifest**: `agents/agent_manifest.yaml` — canonical roster, dependencies, schemas, conflict resolution.
