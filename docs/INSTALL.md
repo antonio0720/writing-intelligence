@@ -38,10 +38,10 @@ The payload ships as **four bundles**, each under the 200-file ceiling, each bui
 
 | Bundle | Files | Holds |
 |---|---|---|
-| `writing-intelligence.skill` | 197 | The runtime — `SKILL.md`, the v4–v8 doctrine indexes, `references/v4`–`v7`, all schemas through v6, the agents, `docs/`, `governance/`, `plans/` with the v6/v7/v8 manifests and receipts, `scripts/wi.py`, `scripts/check-manifest.py`, and the `tests/v4`–`v7` fixtures |
+| `writing-intelligence.skill` | 200 | The runtime with constrained revision — `SKILL.md`, the v4–v8 doctrine indexes, `references/v4`–`v7`, all schemas through v6, the agents, `docs/`, `governance/`, `plans/` with the v6/v7/v8 manifests and receipts, `scripts/wi.py`, `scripts/check-manifest.py`, and the `tests/v4`–`v7` fixtures |
 | `writing-intelligence-craft.skill` | 86 | The craft library — genre packs, voiceprints, anti- and positive patterns, diagnostics, the compiler references, including v8's fiction references and genre addenda |
 | `writing-intelligence-story.skill` | 184 | v8 Story Intelligence — the fiction & thriller, arc & ending, craft (C121–C180) and Japan Story OS engines, `references/v8`, `rules/`, `schemas/v8`, `policies/`, `tests/v8`, `tests/v8_arc`, `scripts/test-v8.sh` |
-| `writing-intelligence-authorship.skill` | 70 | **New in v9** — `scripts/wi-authorship.py`, `scripts/wi.py`, `schemas/v9`, `prototypes/wi9`, `references/v9`, `examples/v9`, `tests/v9`, `scripts/test-v9.sh` |
+| `writing-intelligence-authorship.skill` | 71 | Includes v10 revision.  **New in v9** — `scripts/wi-authorship.py`, `scripts/wi.py`, `schemas/v9`, `prototypes/wi9`, `references/v9`, `examples/v9`, `tests/v9`, `scripts/test-v9.sh` |
 
 Install all four on every surface that takes uploaded skills. The section below describes the original single-bundle layout and is kept for history; the table above is current.
 
@@ -470,7 +470,7 @@ CI also checks that every relative link in this repository resolves (`python3 sc
 
 ## Running the v9 tools
 
-**9.0.0 is the release.** Every install route above installs 9.0.0, including the authorship bundle. From a checkout you can also run the v9 tools directly with `python3 scripts/wi.py authorship <tool>`, standard library only, offline, Python 3.8 or newer, on macOS or Linux (Windows refuses with `PLATFORM_UNSUPPORTED`). See [`../references/v9/README.md`](../references/v9/README.md).
+**10.0.0 is the release.** The latest downloads install 10.0.0, including the authorship bundle. From a checkout you can also run the v9 tools directly with `python3 scripts/wi.py authorship <tool>`, standard library only, offline, Python 3.8 or newer, on macOS or Linux (Windows refuses with `PLATFORM_UNSUPPORTED`). See [`../references/v9/README.md`](../references/v9/README.md).
 
 ```bash
 # 1. The authorship-claim declaration checker (not an authorship verifier)

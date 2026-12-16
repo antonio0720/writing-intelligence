@@ -7,7 +7,7 @@ description: The craft library for Writing Intelligence — 27 genre packs (gran
 
 **Author:** Antonio T. Smith Jr. — Founder & CEO, Density6 LLC
 **License:** MIT
-**Version:** 9.0.0
+**Version:** 10.0.0
 **Companion to:** `writing-intelligence` — the Sovereign Meaning Runtime
 
 ---
@@ -52,7 +52,7 @@ These are the craft rules. They are not softened by being in the smaller bundle.
 
 ## v9 — authorship and venue rules
 
-9.0.0 is the release; its blinded benchmark has not run yet. When a craft task touches who wrote something or what the author lived: use only the author's supplied material for first-person scenes (never invent one; hypotheticals stay labeled); for a **human-only** venue give research briefs and interview prompts, not a ghostwritten submission; treat voice resemblance as style, never as authorship. The checkers (`scripts/wi-authorship.py`, `prototypes/wi9/`) ship in the authorship bundle and the repository, not in this one — see `references/v9/README.md` there. They check declarations and flag editorial questions; they do not authenticate a writer.
+v9 shipped in 9.0.0, and its blinded benchmark has not run yet. When a craft task touches who wrote something or what the author lived: use only the author's supplied material for first-person scenes (never invent one; hypotheticals stay labeled); for a **human-only** venue give research briefs and interview prompts, not a ghostwritten submission; treat voice resemblance as style, never as authorship. The checkers (`scripts/wi-authorship.py`, `prototypes/wi9/`) ship in the authorship bundle and the repository, not in this one — see `references/v9/README.md` there. They check declarations and flag editorial questions; they do not authenticate a writer.
 
 ---
 

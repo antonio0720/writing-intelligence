@@ -1,6 +1,6 @@
-# Writing Intelligence v9 — User Guide
+# Writing Intelligence v10 — User Guide
 
-The day-to-day manual for the Sovereign Meaning Runtime, the v8 Story Intelligence engines and the v9 authorship tools. The current release is 9.0.0.
+The day-to-day manual for the Sovereign Meaning Runtime, the v8 Story Intelligence engines and the v9 authorship tools. The current release is 10.0.0.
 
 **Laws:** [`references/v6/CONSTITUTION.md`](references/v6/CONSTITUTION.md) · **v5 laws, still binding:** [`references/v5/CONSTITUTION.md`](references/v5/CONSTITUTION.md) · **One page:** [`CHEATSHEET.md`](CHEATSHEET.md) · **Install:** [`docs/INSTALL.md`](docs/INSTALL.md) · **Craft kernel, unchanged:** [`SKILL.md`](SKILL.md) · **v8 Story Intelligence:** [`references/v8/README.md`](references/v8/README.md) · **v9 preview:** [`references/v9/README.md`](references/v9/README.md)
 
@@ -10,9 +10,33 @@ Created by **[Antonio T. Smith Jr.](https://densitysix.com)** — Founder & CEO,
 
 ---
 
+## Revision under constraints
+
+Run from the extracted runtime or authorship directory, or from a checkout.
+
+```sh
+python3 scripts/wi.py revise draft.txt --level strong --register spoken --words 120-140 --lock "West Lake" --sample sample.txt --compare source.txt
+```
+
+| Option | How to use it |
+|---|---|
+| `--level` | Light trims padding. Standard adds simpler diction. Strong also shortens verb phrases. Use lowercase values. Standard is the default. |
+| `--register` | Choose neutral (default), spoken for contractions, or formal for expansions. |
+| `--words` | Supply a positive integer or inclusive range. The solver selects whole edits and checks the result. It never pads a draft. |
+| `--lock` | Repeat for up to 64 exact, case-sensitive phrases of up to 256 characters. A missing phrase stops the run. |
+| `--sample` | Compare sentence length, spread, long sentences and contractions with a sample you have permission to use. |
+| `--compare` | Inspect shared vocabulary and unique five-word sequences. Examples may contain private text. |
+| `--text` | Print the proposal alone. Redirect only to a new path. Shell redirection can erase your input before the command runs. |
+
+Default JSON includes SHA-256 fingerprints, zero-based character offsets with exclusive ends, category totals and the draft. Exit 0 means REVIEW or UNCHANGED. Exit 3 reports HOLD on stderr without a draft. For an unreachable target, review the available edits without a budget. Change constraints only with the writer's consent.
+
+English plain text, UTF-8, up to one million bytes per file and 10,000 candidates. Counts include protected material. Words are Unicode word runs joined by internal apostrophes or hyphens. Sentence units split on line breaks or terminal punctuation followed by whitespace. Abbreviations and decimals can affect measurements.
+
+The editor skips fenced blocks and conservatively skips lines with common quotation, markup, link or formula markers. Citation spans flag bracket groups and parenthetical years for inspection. These heuristics cannot parse every document format. Lock critical wording and inspect meaning, particularly modal verbs. Overlap cannot establish copying or authorship. No text is sent or saved by the command.
+
 ## What changed for you in v9
 
-9.0.0 is the release (2026-10-28). Overview: [`references/v9/README.md`](references/v9/README.md).
+9.0.0 shipped (2026-10-28). Overview: [`references/v9/README.md`](references/v9/README.md).
 
 - **Nothing you already run changed.** Every v4–v8 command, exit code and digest is the same. The v9 tools are new and optional, and all of them are reachable as `wi authorship <tool>`.
 - **Everything is yours and stays on your machine.** v9 ships no voice samples, no notes and no model. You build your own voice baseline from your own writing, keep your firsthand material in your own private vault, and record decisions under your own grant. Nothing is uploaded or committed, and the private stores refuse to live inside a git repository.

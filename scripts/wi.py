@@ -63,7 +63,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-VERSION = "9.0.0"
+VERSION = "10.0.0"
 
 # --------------------------------------------------------------------------
 # Text normalization. Offsets are Unicode code point indices over NFC text.
@@ -6404,6 +6404,19 @@ def main(argv=None):
     sp.add_argument("--branch")
     sp.add_argument("--json", action="store_true")
     sp.set_defaults(func=cmd_why)
+
+    sp = sub.add_parser("revise", help="propose offline line edits with locks and word budgets")
+    if Path(__file__).with_name("wi_revision.py").is_file():
+        import wi_revision
+        wi_revision.configure(sp)
+    else:
+        # A standalone copy must still run all core commands.
+        def missing_revision(args):
+            raise WIError("WI_INPUT_INVALID", "revision engine missing",
+                          ["install the writing-intelligence runtime or authorship bundle"],
+                          {"expected": "scripts/wi_revision.py"})
+        sp.add_argument("rest", nargs=argparse.REMAINDER)
+        sp.set_defaults(func=missing_revision)
 
     sp = sub.add_parser("authorship",
                         help="v9: authorship audit and release, vault, meaning diff, review ledger, voice, phrase and structure checks, model connector")

@@ -1,24 +1,31 @@
-# Writing Intelligence v9 — Authentic Voice & Authorship Provenance
+# Writing Intelligence v10 — Revision under constraints
+
 
 [![Release](https://img.shields.io/github/v/release/antonio0720/writing-intelligence?label=release&color=0b7285)](https://github.com/antonio0720/writing-intelligence/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0b7285)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/dependencies-none-0b7285)](scripts/wi.py)
 
-**Story Intelligence on the Sovereign Meaning Runtime** — the evidence standard of v4–v7, now for fiction too.
+**Write to a word limit without losing a name, quotation or number.** Preview each change locally, inspect its effect and decide what to keep. No server, account or API key required.
 
-Every writing tool on the market makes prose *sound* better. Some can now tell you whether a sentence is supported. None of them can tell you what a change would do before you make it, who was allowed to make it, or what is still true afterward — and none of them will refuse to invent a number when two people disagree.
-
-This one does all four, offline, with no model running, and can prove it to someone who has no reason to trust you.
-
-**Free. Open source. MIT. No account, no server, no API key, no telemetry. Forever.**
-
-*Release status: **9.0.0 is the release** (2026-10-28). Every tool below runs offline on your own machine; install the four bundles from the [latest release](https://github.com/antonio0720/writing-intelligence/releases/latest). Still open, and stated rather than hidden: real writers' samples run through the voice tools, the 60-case blinded benchmark (WI9-07) and an independent review by someone who did not build v9 (WI9-09). v8's Story Intelligence (below) ships unchanged inside 9.0.0.*
+[Download v10.0.0](https://github.com/antonio0720/writing-intelligence/releases/latest) · [Install](#install)
 
 Created by **[Antonio T. Smith Jr.](https://densitysix.com)** — Founder & CEO, [Density6 LLC](https://densitysix.com)
 
 [**What v9 adds**](#what-v9-adds) · [**What v8 is**](#what-v8-is-in-one-paragraph) · [**See it work**](#see-it-work) · [**60-second tour**](#the-60-second-tour) · [**Install**](#install) · [**The eighteen laws**](#the-eighteen-laws) · [**What runs and what does not**](#what-runs-and-what-does-not) · [**What it refuses to do**](#what-it-refuses-to-do)
 
 ---
+
+## What v10 adds
+
+A seven-word draft reads “In order to plan, we are ready.” Ask for six words and a spoken register. The editor proposes “In order to plan, we're ready.” Ask for four and it proposes “To plan, we're ready.” Lock “we are” and the four-word request returns HOLD.
+
+```sh
+printf 'In order to plan, we are ready.\n' > example-v10.txt
+python3 scripts/wi.py revise example-v10.txt --register spoken --words 6
+python3 scripts/wi.py revise example-v10.txt --register spoken --words 4 --text
+```
+
+The original stays on disk. Review the [options and limits](USER_GUIDE.md#revision-under-constraints) and [release notes](release/RELEASE_NOTES_v10.0.0.md). The v9 blinded benchmark and independent review remain open.
 
 ## What v9 adds
 
@@ -410,10 +417,10 @@ A skill bundle may hold at most 200 files. A bundle over that ceiling does not d
 
 | Bundle | Files | Contains |
 |---|---|---|
-| **`writing-intelligence.skill`** | 197 | The runtime: the skill, the v4–v7 doctrine and the v8 index, the v6–v8 manifests and receipts, the schemas, the twelve agents, `scripts/wi.py`, and the fixtures that prove the verifier works |
+| **`writing-intelligence.skill`** | 200 | The runtime with constrained revision: the skill, the v4–v7 doctrine and the v8 index, the v6–v8 manifests and receipts, the schemas, the twelve agents, `scripts/wi.py`, and the fixtures that prove the verifier works |
 | **`writing-intelligence-craft.skill`** | 86 | The craft library: 27 genre packs plus the v8 fiction addenda, the voiceprint corpus and fingerprint engine, the anti-pattern and positive-pattern diagnostics, the compiler references (including v8's novel architecture, rule integrity, reader experience and arc-ending projection), the diagnostic set |
 | **`writing-intelligence-story.skill`** | 184 | **New in v8.** Story Intelligence: the fiction & thriller, arc & ending, craft (C121–C180) and Japan Story OS engines, their 340-requirement registers, schemas and suites, and `scripts/test-v8.sh` |
-| **`writing-intelligence-authorship.skill`** | 70 | **New in v9.** `scripts/wi-authorship.py` (audit, release), `scripts/wi.py` (its claim classifier and v6 grant store), `schemas/v9`, the `prototypes/wi9` kernel and per-writer tools (vault, meaning diff, ledger, voice, structure, chunked scan, model connector) with 334 phrase rules, `references/v9`, `examples/v9`, `tests/v9` and `scripts/test-v9.sh`, which runs inside the extracted bundle |
+| **`writing-intelligence-authorship.skill`** | 71 | Includes v10 revision.  **New in v9.** `scripts/wi-authorship.py` (audit, release), `scripts/wi.py` (its claim classifier and v6 grant store), `schemas/v9`, the `prototypes/wi9` kernel and per-writer tools (vault, meaning diff, ledger, voice, structure, chunked scan, model connector) with 334 phrase rules, `references/v9`, `examples/v9`, `tests/v9` and `scripts/test-v9.sh`, which runs inside the extracted bundle |
 
 The runtime now holds 194 files, including the v7 and v8 doctrine, manifests and receipts. They are one system in four artifacts. `scripts/build-skill.sh` enforces the 200-file ceiling and the 1024-character skill description limit as build gates for all four and prints the arithmetic, so it cannot regress into an upload nobody can install.
 

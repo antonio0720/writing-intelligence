@@ -1,0 +1,16 @@
+schema: wi.build-manifest/v1
+program: writing-intelligence-v10
+core_version: 10.0.0
+version_target: 10.0.0
+baseline_sha: 5a630891d51ba26b393a71aea55e1f59ab2b01f6
+waves:
+  - id: WI10-01
+    name: Constrained editorial proposals
+    status: shipped
+    depends_on: []
+    proves:
+      commands: [revise]
+      artifacts: [scripts/wi_revision.py, plans/v10.md]
+    exit:
+      - CLI proposes reversible edits and refuses unreachable word budgets
+      - Both CLI bundles run the same revision engine

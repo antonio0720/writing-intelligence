@@ -79,6 +79,7 @@ PAYLOAD=(
   references/v8/README.md
   schemas
   scripts/wi.py
+  scripts/wi_revision.py
   scripts/check-manifest.py
   tests/v4
   tests/v5
@@ -155,6 +156,7 @@ AUTH_PAYLOAD=(
   references/v9
   schemas/v9
   scripts/wi.py
+  scripts/wi_revision.py
   scripts/wi-authorship.py
   scripts/test-v9.sh
   prototypes/wi9
@@ -294,6 +296,8 @@ if command -v python3 >/dev/null 2>&1; then
       exit 1
     fi
   done
+  python3 -m unittest discover -s tests/v10
+  bash scripts/test-v9.sh
   # v8: the four story engines and their cross-engine twins.
   if RESULT=$(bash scripts/test-v8.sh 2>&1); then
     echo "$RESULT" | tail -1 | sed 's/^/    /'
@@ -634,6 +638,12 @@ AVERIFY="$(mktemp -d)"
 unzip -qq "$AUTH_BUNDLE" -d "$AVERIFY"
 [ -f "$AVERIFY/$AUTH_NAME/SKILL.md" ] \
   || { echo "FAIL authorship bundle has no SKILL.md" >&2; exit 1; }
+# Exercise the two actual distributions independently of the checkout.
+for DIR in "$VERIFY/$NAME" "$AVERIFY/$AUTH_NAME"; do
+  printf 'In order to plan, we are ready.' > "$DIR/probe.txt"
+  proposal=$(cd "$DIR" && python3 scripts/wi.py revise probe.txt --words 4 --register spoken --text)
+  test "$proposal" = "To plan, we're ready." || { echo "FAIL packaged revision" >&2; exit 1; }
+done
 if RESULT=$( cd "$AVERIFY/$AUTH_NAME" && bash scripts/test-v9.sh 2>&1 ); then
   echo "$RESULT" | sed 's/^/    /'
 else

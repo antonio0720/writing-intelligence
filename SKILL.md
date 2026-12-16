@@ -1,14 +1,24 @@
 ---
 name: writing-intelligence
-description: Writing Intelligence v9 — Authentic Voice & Authorship Provenance on the Sovereign Meaning Runtime. Keeps a writer's own experience, numbers, positions and voice through every edit — first-person claims checked against their private firsthand vault, a meaning diff that shows every change a revision makes to what they meant, review decisions bound to their own grant, voice measured from their own samples, and human-only venue rules enforced before anything is sent — never a detector-score target. Carries the governed craft kernel (11 passes, 27 genre packs, voiceprints, anti-slop), claims anchored to exact source spans with branches, expiring grants, conflict-preserving merge and offline proof capsules, and v8's 340 fiction requirements (tension, arcs, endings, suspense, a Japan Story OS). Use whenever the user wants to write, rewrite, edit, ghostwrite, audit, fact-check or verify prose. Trigger when unnamed — 'clean this up', 'make this sound like me', 'did the edit change what I said', 'check my sources'.
+description: Writing Intelligence v10 — write, edit, humanize or tighten prose while preserving the writer’s voice, evidence and intent. Use for natural rewrites, exact word counts, locked phrases, sample comparisons, redlines, fact checks, authorship review, grants, speeches, articles, fiction and technical writing. Includes offline revision proposals, cadence and overlap measurements, source anchors, change review, story analysis and proof capsules. Trigger on requests such as make this sound like me, cut this to 150 words, keep my quotes intact or check what changed.
 ---
 
-# Writing Intelligence v9 — Authentic Voice & Authorship Provenance on the Sovereign Meaning Runtime
+# Writing Intelligence v10 — Revision under constraints
 
 **Author:** Antonio T. Smith Jr. — Founder & CEO, Density6 LLC
 **License:** MIT
-**Version:** 9.0.0
-**Lineage:** v1.0 (7-pass compiler) → v2.0 (Fiction Intelligence Engine) → v3.0 (11-pass governed kernel) → v4.0 (accountability layer + deterministic verification) → v5.0 (semantic identity, dependency graph, proof-carrying release) → v6.0 (executable meaning — branches, authority, simulation, conflict-preserving merge) → v7.0 (Institutional Intelligence — authentic authorship, receipt-governed program for consequential work) → **v8.0 (Story Intelligence — 340 fiction requirements across four offline engines: fiction & thriller, arc & ending, the craft, Japan Story OS)** → **v9.0 (Authentic Voice & Authorship Provenance — firsthand vault, meaning diff, grant-bound review, per-writer voice)**
+**Version:** 10.0.0
+**Lineage:** v1.0 (7-pass compiler) → v2.0 (Fiction Intelligence Engine) → v3.0 (11-pass governed kernel) → v4.0 (accountability layer + deterministic verification) → v5.0 (semantic identity, dependency graph, proof-carrying release) → v6.0 (executable meaning — branches, authority, simulation, conflict-preserving merge) → v7.0 (Institutional Intelligence — authentic authorship, receipt-governed program for consequential work) → **v8.0 (Story Intelligence — 340 fiction requirements across four offline engines: fiction & thriller, arc & ending, the craft, Japan Story OS)** → **v9.0 (Authentic Voice & Authorship Provenance — firsthand vault, meaning diff, grant-bound review, per-writer voice)** → **v10.0 (constrained revision)**
+
+## Revision under constraints
+
+For a request to humanize, tighten, change register or meet a word limit, preserve the writer's position, uncertainty and attribution. Check venue rules before drafting. If outside prose is prohibited, provide only the permitted critique. Never invent experience or optimize for a detector.
+
+Run `python3 scripts/wi.py revise draft.txt --register spoken --words 80-100 --lock "East Fork"` when a file and those constraints apply. Substitute the actual limits and locks. Omit unrequested options. For pasted prose without execution, label the edit as manual. Never claim an unmeasured count.
+
+Review each proposal against its sentence. Read the text aloud for repeated sentence shapes. Vary pacing at a real turn of thought. Replace vague transitions with the actual connection between ideas. Compare cadence to an authorized sample without borrowing its facts. Flag changed certainty, causation and obligations. Leave citations and quotations intact. For code, discuss comments separately and leave executable text alone.
+
+Return the proposal and reasons for material changes. A HOLD means explain the constraint and preserve the input. After manual changes, recheck counts and locks. Use the authorship bundle's meaning diff and venue review before consequential delivery.
 
 ---
 
@@ -39,7 +49,7 @@ Exit codes across all four: `0` analysis ran or mechanical-only pass, `2` malfor
 
 ## v9 — authentic voice and authorship provenance
 
-9.0.0 is the release (program WI9-AUTHORSHIP). Report no benchmark or quality result for v9: the WI9-07 benchmark has not run and no independent review has happened. When a task touches **authorship, venue rules, evidence, voice or cadence**, apply these rules and use the v9 tools:
+9.0.0 introduced these tools (program WI9-AUTHORSHIP). Report no benchmark or quality result for v9: the WI9-07 benchmark has not run and no independent review has happened. When a task touches **authorship, venue rules, evidence, voice or cadence**, apply these rules and use the v9 tools:
 
 - **Source before style.** Author notes, transcripts and drafts come first. Never write an "I did / I saw" scene the author has not supplied; a hypothetical stays labeled hypothetical, and a roadmap is not a completed build.
 - **Venue contract first.** Read the venue's rule before drafting. For a **human-only** venue, produce research briefs and interview prompts only — no AI-written or AI-rewritten pitch, reply or essay for submission, even if the person will press send.

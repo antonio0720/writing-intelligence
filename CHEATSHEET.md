@@ -1,14 +1,18 @@
-# Writing Intelligence v9 — Cheatsheet
+# Writing Intelligence v10 — Cheatsheet
 
 One page. Depth: [`USER_GUIDE.md`](USER_GUIDE.md) · [`SKILL.md`](SKILL.md) · [`references/v6/`](references/v6/CONSTITUTION.md) · [`references/v5/`](references/v5/CONSTITUTION.md) · v8: [`references/v8/README.md`](references/v8/README.md) · v9: [`references/v9/README.md`](references/v9/README.md) · install: [`docs/INSTALL.md`](docs/INSTALL.md)
 
-**Free. MIT. Forever.** — Antonio T. Smith Jr. / Density6 LLC · v9.0.0
+**Free. MIT. Forever.** — Antonio T. Smith Jr. / Density6 LLC · v10.0.0
 
 ---
 
+## v10 — revision
+
+`python3 scripts/wi.py revise draft.txt --words 150 --register spoken --lock "West Lake"` · [Options and refusal cases](USER_GUIDE.md#revision-under-constraints)
+
 ## v9 — authorship, meaning and venue checks
 
-9.0.0 is the release (2026-10-28); the WI9-07 benchmark and the WI9-09 independent review are still open. Nothing below changes a v4–v8 command. Detail: [`references/v9/README.md`](references/v9/README.md) · defects: [`references/v9/defects.md`](references/v9/defects.md) · waves: [`references/v9/WAVES.yaml`](references/v9/WAVES.yaml) · schema: [`schemas/v9/authorship-dossier.schema.json`](schemas/v9/authorship-dossier.schema.json).
+9.0.0 shipped (2026-10-28); the WI9-07 benchmark and the WI9-09 independent review are still open. Nothing below changes a v4–v8 command. Detail: [`references/v9/README.md`](references/v9/README.md) · defects: [`references/v9/defects.md`](references/v9/defects.md) · waves: [`references/v9/WAVES.yaml`](references/v9/WAVES.yaml) · schema: [`schemas/v9/authorship-dossier.schema.json`](schemas/v9/authorship-dossier.schema.json).
 
 | Command | Does | Exit |
 |---|---|---|

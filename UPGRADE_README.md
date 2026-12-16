@@ -1,5 +1,7 @@
 # Writing Intelligence — Fiction & Thriller Intelligence v8 Candidate
 
+Writing Intelligence 10.0.0 adds `python3 scripts/wi.py revise draft.txt` in the runtime and authorship bundles. Replace the old bundles together. Existing v9 dossiers remain compatible. Run `python3 -m unittest discover -s tests/v10` from a checkout to verify the revision engine.
+
 **Deliverable:** standalone, add-only implementation package for `antonio0720/writing-intelligence`. **Status:** locally tested proposal, not merged, not deployed, not the published v8 release. GitHub main observed at `d4524f3caa5f75e005b23f94dcd1c71bb5002127` on 2026-10-24.
 
 ## What you have
@@ -55,7 +57,7 @@ Automatic extraction of every scene from a full novel, AI-quality adjudication, 
 
 ## v8 -> v9
 
-**Status:** 9.0.0 is the release (2026-10-28). `wi --version`, `SKILL.md`, the manifest and the changelog all say 9.0.0. Records: [`references/v9/README.md`](references/v9/README.md), [`references/v9/WAVES.yaml`](references/v9/WAVES.yaml).
+**Status:** 9.0.0 shipped (2026-10-28). `wi --version`, `SKILL.md`, the manifest and the changelog all matched at that tag. Records: [`references/v9/README.md`](references/v9/README.md), [`references/v9/WAVES.yaml`](references/v9/WAVES.yaml).
 
 - **Nothing breaks.** Every v4–v8 command, exit code, digest and bundle format behaves as before. v9 adds files; it removes none of your tooling.
 - **New, optional commands, all through `wi authorship`.** `audit` and `release` (REVIEW/RELEASE_ELIGIBLE exit 0, HOLD exit 3; sends nothing); `vault` for your own firsthand material; `meaning` to see every change a revision makes to what you meant; `ledger` and `phrase-review` for review decisions bound to your own v6 grant; `voice`, `voice-review` and `voice-compare` for your own voice; `scan` (chunked for long manuscripts) and `structure` for editorial questions; `compose` to call a model you choose, after the venue and evidence gates.

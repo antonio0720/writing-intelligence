@@ -26,6 +26,10 @@ v5 answers *is this supported?* v6 answers *what changed, what did that break, w
 
 ---
 
+## v10 — Revision under constraints
+
+The runtime and authorship bundles share one offline proposal engine. See the [behavioral specification](plans/v10.md). Editorial quality and meaning still require review.
+
 ## v9 — Authentic Voice & Authorship Provenance (WI9-AUTHORSHIP) — released in 9.0.0
 
 **9.0.0 is released** (2026-10-28, the owner's decision). Sequence (from [`ENGINEERING_HANDOFF.md`](references/v9/ENGINEERING_HANDOFF.md) §6): truth boundary → corpus → author voice → thought preservation → craft → external evaluation → integration → release. Each wave keeps its own acceptance stage ([`WAVES.yaml`](references/v9/WAVES.yaml)); a stage moves only on a PASS receipt with a CI readback, so a released tool can still sit at PROTOTYPE until a real writer and an independent reviewer have used it. Record: [`references/v9/README.md`](references/v9/README.md) · defects: [`references/v9/defects.md`](references/v9/defects.md).

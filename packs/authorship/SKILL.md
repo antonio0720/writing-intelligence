@@ -1,13 +1,23 @@
 ---
 name: writing-intelligence-authorship
-description: Writing Intelligence v9 — authorship, sources, meaning and venue rules for writing under a person's name. Ties every consequential claim to an exact span of the writer's own sources and checks first-person claims against their private firsthand vault; lists every change a revision makes to what they meant (numbers, dates, plans called done, reversed opinions) for them to accept or reject under their own grant; measures their own voice from their own samples; asks editorial questions about phrases and shape; refuses AI prose for human-only venues; reads release authority from the v6 grant store. Load alongside writing-intelligence when a piece goes out under a person's name, a venue restricts AI help, or first-person experience must be sourced. It never certifies who wrote anything, never targets an AI-detector score, and never sends. Trigger when unnamed — 'can I send this pitch', 'did the edit change what I said', 'check my sources'.
+description: Writing Intelligence v10 — authorship, sources, meaning and venue rules for writing under a person's name. Ties every consequential claim to an exact span of the writer's own sources and checks first-person claims against their private firsthand vault; lists every change a revision makes to what they meant (numbers, dates, plans called done, reversed opinions) for them to accept or reject under their own grant; measures their own voice from their own samples; asks editorial questions about phrases and shape; refuses AI prose for human-only venues; reads release authority from the v6 grant store. Load alongside writing-intelligence when a piece goes out under a person's name, a venue restricts AI help, or first-person experience must be sourced. It never certifies who wrote anything, never targets an AI-detector score, and never sends. Trigger when unnamed — 'can I send this pitch', 'did the edit change what I said', 'check my sources'.
 ---
 
-# Writing Intelligence — Authorship (v9)
+# Writing Intelligence — Authorship (v10)
 
-**Project owner:** Antonio T. Smith Jr. — Density6 LLC. **Version:** 9.0.0. Wave states: `references/v9/WAVES.yaml`.
+**Project owner:** Antonio T. Smith Jr. — Density6 LLC. **Version:** 10.0.0. Wave states: `references/v9/WAVES.yaml`.
 
 This bundle carries the v9 tools. It ships separately for the reason the story bundle does: a skill bundle may hold at most 200 files and the runtime had six files of headroom. Every tool runs on the writer's own material on their own machine; the bundle carries no voice samples, notes or model. Install it alongside `writing-intelligence`, `writing-intelligence-craft` and `writing-intelligence-story`.
+
+## Revision under constraints
+
+For a request to humanize, tighten, change register or meet a word limit, preserve the writer's position, uncertainty and attribution. Check venue rules before drafting. If outside prose is prohibited, provide only the permitted critique. Never invent experience or optimize for a detector.
+
+Run `python3 scripts/wi.py revise draft.txt --register spoken --words 80-100 --lock "East Fork"` when a file and those constraints apply. Substitute the actual limits and locks. Omit unrequested options. For pasted prose without execution, label the edit as manual. Never claim an unmeasured count.
+
+Review each proposal against its sentence. Read the text aloud for repeated sentence shapes. Vary pacing at a real turn of thought. Replace vague transitions with the actual connection between ideas. Compare cadence to an authorized sample without borrowing its facts. Flag changed certainty, causation and obligations. Leave citations and quotations intact. For code, discuss comments separately and leave executable text alone.
+
+Return the proposal and reasons for material changes. A HOLD means explain the constraint and preserve the input. After manual changes, recheck counts and locks. Use the authorship bundle's meaning diff and venue review before consequential delivery.
 
 ## What it is for
 

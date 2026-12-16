@@ -1,4 +1,6 @@
-# Contributing to Writing Intelligence v8
+# Contributing to Writing Intelligence v10
+
+Writing Intelligence 10.0.0 adds `python3 scripts/wi.py revise draft.txt` in the runtime and authorship bundles. Replace the old bundles together. Existing v9 dossiers remain compatible. Run `python3 -m unittest discover -s tests/v10` from a checkout to verify the revision engine.
 
 Welcome. Writing Intelligence is free and open under MIT. Contributions are how it stays alive and how it gets better than its author alone could make it.
 
@@ -304,7 +306,7 @@ Every accepted contribution is acknowledged in `CHANGELOG.md`. Operators who con
 
 ## Contributing to v9 (authorship, meaning and venue checks)
 
-9.0.0 is the release. Read [`references/v9/README.md`](references/v9/README.md), [`defects.md`](references/v9/defects.md) and [`WAVES.yaml`](references/v9/WAVES.yaml) first. The checker is `scripts/wi-authorship.py`; the per-writer tools and kernel are `prototypes/wi9/`; the contract is `schemas/v9/authorship-dossier.schema.json`. Tests: `bash scripts/test-v9.sh` (or `python3 -m unittest discover -s tests/v9` and `-s prototypes/wi9/tests`), plus `bash tests/v7/test_wi7.sh` and `python3 scripts/check-links.py`.
+9.0.0 shipped. Read [`references/v9/README.md`](references/v9/README.md), [`defects.md`](references/v9/defects.md) and [`WAVES.yaml`](references/v9/WAVES.yaml) first. The checker is `scripts/wi-authorship.py`; the per-writer tools and kernel are `prototypes/wi9/`; the contract is `schemas/v9/authorship-dossier.schema.json`. Tests: `bash scripts/test-v9.sh` (or `python3 -m unittest discover -s tests/v9` and `-s prototypes/wi9/tests`), plus `bash tests/v7/test_wi7.sh` and `python3 scripts/check-links.py`.
 
 - **Every refusal gets a negative-control test.** A new HOLD code, venue rule or file-boundary check ships with a case that must be refused *and* a twin that must pass, so a check that refuses everything (or nothing) is caught. A guard that has only ever passed certifies nothing.
 - **Show the guard can fail.** Disable the check, watch the suite go red, restore it. If a mutation escapes, add the case that isolates it before you rely on the guard (the grant-expiry mutation in [`defects.md`](references/v9/defects.md) escaped once; a case was added). Record the mutation in the PR.
