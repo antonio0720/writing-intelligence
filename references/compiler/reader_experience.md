@@ -1,8 +1,10 @@
 # Reader Experience — independent observation, not self-scoring
 
-## Try this in v10
+## Try this in v11
 
 > Draft three neutral questions for a fresh reader about confusion, tension and payoff. Keep predictions separate from responses actually collected.
+
+**Use it in Studio.** Words per sentence and spread show how a page breathes. They cannot tell you whether a reader cared, so ask one. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Status:** study schema and release gate executable; actual reader recruitment, collection and literary assessment are external human work.
 

@@ -1,7 +1,8 @@
 # Writing Intelligence v5 — Doctrine Index
 
-**Using v10.** Check protected terms before rebuilding claim anchors. A new spelling can move the span even if the claim stands.
+**Using v11.** Check protected terms before rebuilding claim anchors. A new spelling can move the span even if the claim stands.
 
+**Use it in Studio.** Draft in Studio and track meaning here. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 Twenty documents. They define what v5 is, what it refuses to be, and where the line sits between the parts that execute today and the parts that are contracts written in advance so the first implementation does not get to define the terms.
 
@@ -126,7 +127,7 @@ How it is built and where it runs.
 **Fiction and mixed-realm narrative:** [STORYWORLD_OS.md](STORYWORLD_OS.md) → [SEMANTIC_IR.md](SEMANTIC_IR.md) section 6 → [CONSTITUTION.md](CONSTITUTION.md) section 6.
 
 
-> **Authorship in v10.** Recheck exact source spans after accepting a proposal. See the [authorship guide](../v9/README.md).
+> **Authorship in v11.** Recheck exact source spans after accepting a proposal. See the [authorship guide](../v9/README.md).
 
 ## Author
 

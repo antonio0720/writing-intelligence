@@ -18,6 +18,8 @@ The source draft's six starters—Neon Shrine Couriers, Tsukumogami Detectives, 
 
 Shōnen/shōjo/seinen/josei describe broad publishing audiences, not fixed narrative genres. Thriller, school slice-of-life, romance, mecha, tournament, mystery, and literary realism combine freely. Mono no aware, ma, wabi-sabi and related aesthetic terms may be studied with provenance and historical nuance, not introduced as compulsory decorative markers. An author can write a quiet single-day story about friendship with no battle, festival, villain or message.
 
-## Using v10
+## Using v11
 
 Retain distinct regional variants and label the writer’s inventions separately.
+
+**Use it in Studio.** Lock the names of beings, places and rites. A generated synonym can name something else. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

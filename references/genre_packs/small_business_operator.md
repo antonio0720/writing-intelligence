@@ -1,9 +1,10 @@
 # Genre Pack — Small Business Operator
 
-## Try this in v10
+## Try this in v11
 
 > Turn this shift memo into a closing checklist. Give each step an owner, a time and a visible sign of completion. Flag missing instructions before filling gaps.
 
+**Use it in Studio.** No assistant account is needed. Open Studio, choose **Revise prose**, paste the message and lock your price and hours. Download the result before closing the tab. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

@@ -1,8 +1,10 @@
 # Novel Architecture — additive FI-45 through FI-52 engine contract
 
-## Try this in v10
+## Try this in v11
 
 > Map the midpoint reversal to the final decision. List the chapters that must change if we move the revelation one chapter earlier.
+
+**Use it in Studio.** Save each chapter as a .txt file, launch with `--library ./chapters` and search a new chapter for wording you have already used. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Status:** narrative doctrine plus limited annotated checks in `scripts/fiction_v8/engine.py`. A complete novel parser and canonical graph adapter do not yet exist.
 

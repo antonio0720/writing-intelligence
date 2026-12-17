@@ -533,6 +533,8 @@ The refusal at the end is the system working. A correct figure has been committe
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Commit only the reviewed draft and preserve the prior state for comparison.
+
+**Use it in Studio.** Commit the original before opening Studio, then commit the accepted draft separately. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

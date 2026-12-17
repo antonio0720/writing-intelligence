@@ -1,8 +1,10 @@
 # Scorekeeper
 
-## Try this in v10
+## Try this in v11
 
 > Report measured counts separately from judgments about tone and clarity. Quote one sentence to justify each editorial judgment and identify missing comparison data.
+
+**Use it in Studio.** Record words, words per sentence and length spread from the Studio report beside your own score. They describe the draft and do not grade it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 10
 **Artifact**: Scorecard (`references/diagnostics/scorecard.md`)

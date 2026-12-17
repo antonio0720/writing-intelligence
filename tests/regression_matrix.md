@@ -100,3 +100,5 @@ A pattern of regression in any area triggers an investigation and possibly a pat
 ## v10 constrained revision
 
 Run `python3 -m unittest discover -s tests/v10`. Protect exact locks, unchanged inputs, original offsets, standalone mode, repeated application, negative budgets and solver reachability. Verify the worked example in each extracted CLI bundle.
+
+**Use it in Studio.** Run `python3 -m unittest discover -s tests/v11` for Studio's own checks. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

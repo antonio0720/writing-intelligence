@@ -1,9 +1,10 @@
 # Genre Pack — Real Estate
 
-## Try this in v10
+## Try this in v11
 
 > Write a 100-word listing using only the supplied property facts. Keep measurements and qualifiers together. Flag unsupported descriptions of the neighborhood.
 
+**Use it in Studio.** Lock the address, price and square footage, then revise on Standard and Spoken. Check price per foot in **Math expression**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

@@ -18,6 +18,8 @@ The earlier PDF proposes a RAG SonGPT assistant, automated names, techniques, se
 
 **Human learning:** short voluntary exercises may compare one scene before and after a decision, but progress means the author found something useful, not that an AI generated more words. A pause or skipped writing day must not incur penalties.
 
-## Using v10
+## Using v11
 
 Offer two different cuts and ask the writer which preserves the intended emotional turn.
+
+**Use it in Studio.** Use Studio as the second desk for narration edits. Keep cultural questions at this one. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

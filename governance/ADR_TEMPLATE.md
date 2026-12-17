@@ -166,3 +166,5 @@ written up as an ADR:
   (`PROOF_OBLIGATIONS.md`)
 - Two bundles rather than one, and the 200-file ceiling as a build gate
   (`scripts/build-skill.sh`)
+
+**Use it in Studio.** Draft the record with paragraphs labelled Decision, Context, Evidence and Risk, then run **Reorder paragraphs**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

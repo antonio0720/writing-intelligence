@@ -23,6 +23,8 @@
 
 Test oracle: deterministic checks establish *declared structural consistency*. Human source review establishes factual credibility at its chosen time/place. Author authority establishes fictional canon choices. Representative human readers can report what they felt. No one type of evidence substitutes for another.
 
-## Using v10
+## Using v11
 
 Keep draft text and the revision JSON in the same privacy boundary.
+
+**Use it in Studio.** Studio returns HOLD with a reason and writes no files. Nothing is lost when a task is refused. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

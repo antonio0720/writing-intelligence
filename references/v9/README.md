@@ -1,7 +1,8 @@
 # Writing Intelligence v9 — Authentic Voice & Authorship Provenance
 
-**Using v10.** Run `python3 scripts/wi.py revise draft.txt` first when permitted. Use the proposed text as the candidate for meaning review. The original and proposed fingerprints identify the texts, never the writer.
+**Using v11.** Run `python3 scripts/wi.py revise draft.txt` first when permitted. Use the proposed text as the candidate for meaning review. The original and proposed fingerprints identify the texts, never the writer.
 
+**Use it in Studio.** Run Studio first when rewriting is permitted, then these checks. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Status:** released in **9.0.0** on 2026-10-28 by the owner. Each wave keeps its own acceptance stage below; the blinded benchmark (WI9-07) and an independent review (WI9-09) have not happened and are not claimed. **Project author:** Antonio T. Smith Jr. — Density6 LLC.
 

@@ -263,6 +263,8 @@ Read next:
 - [`../v4/SURFACES.md`](../v4/SURFACES.md) — the superseded v4 document
 - [`../../docs/INSTALL.md`](../../docs/INSTALL.md) — every install surface and what each can do
 
-## Applying this in v10
+## Applying this in v11
 
 Use the runtime or authorship CLI for revision. A chat-only edit carries no measured receipt.
+
+**Use it in Studio.** Choose Studio for quick local edits and the skills for guided work with an assistant. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

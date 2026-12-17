@@ -549,6 +549,8 @@ That last pair of lines is Law C in its executable form. The tool says what it c
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Trace the accepted revision to its original source and record the actual reviewer separately.
+
+**Use it in Studio.** Record which passages came from a Studio rewrite when the venue asks for disclosure. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -164,3 +164,5 @@ All 160 rows are **specified**. A `partial_local_mechanism` means a callable con
 | JP-338 | Offline Reconstitution and Open Formats | vault local open JSON UTF-8 | Not integrated |
 | JP-339 | Operational Receipt Discipline | tests + receipt templates (not upstream wave shipped) | Not integrated |
 | JP-340 | Young-Author Success Measurements | no artificial writing performance score | Not integrated |
+
+**Use it in Studio.** None of these requirements run in Studio. Check them here. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

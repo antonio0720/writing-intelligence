@@ -1,9 +1,10 @@
 # Genre Pack — Newsletter
 
-## Try this in v10
+## Try this in v11
 
 > Give this issue a 45-word opening built around the reader's question. Keep the original link and show which paragraph now delivers the promised answer.
 
+**Use it in Studio.** Give **Revise prose** a range such as `40-50` for the opening. Run **Compare texts** against last week's issue to find a line you already used. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

@@ -1,6 +1,6 @@
 # Deliveries
 
-For v10, review only an editable working copy of a delivery. Preserve the original bytes and receipt. Run `wi revise` before final review and regenerate any digest for the approved text.
+For v11, review only an editable working copy of a delivery. Preserve the original bytes and receipt. Run `wi revise` before final review and regenerate any digest for the approved text.
 
 
 Finished work that has been shipped somewhere — a landing page, a filing, a
@@ -58,6 +58,8 @@ the boundary belongs in the delivery itself, not in a note attached to it.
 
 Working examples of the governed sequence that produces a state worth rendering:
 [`../examples/v6/README.md`](../examples/v6/README.md).
+
+**Use it in Studio.** Download both the draft and the JSON report. Send the client the draft and keep the report with your records. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

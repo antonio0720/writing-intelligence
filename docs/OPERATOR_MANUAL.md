@@ -1,8 +1,20 @@
-# Writing Intelligence v10 — Operator Manual
+# Writing Intelligence v11 — Operator Manual
 
-## v10 revision desk
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
+## v11 revision desk
 
 Start with a real brief. Try any of these prompts with an attached draft.
+
+**Use it in Studio.** Keep a short launch note for each client with their locks, register and folders. Start Studio with the same options every time. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 - **Newsletter** — “Bring this to 160–180 words. Preserve every date, quoted passage and source label. Give me the original and proposed counts and the edits that saved the most words.”
 - **Speech** — “Make this easier to say aloud. Compare the cadence with my attached sample. Show me two places to pause without borrowing a story from the sample.”

@@ -478,3 +478,5 @@ Why this scores 90:
 - Emotional depth through indirection: the character never says "I'm struggling." The bird, the counting, the insomnia say it
 - Standalone quality: a reader unfamiliar with the primary text can still engage with this as a character portrait
 - The button: "I won't." — Two words that reveal the character's real state beneath the measured prose
+
+**Use it in Studio.** Compare a Studio proposal with a gold output to see what an editor still has to do. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

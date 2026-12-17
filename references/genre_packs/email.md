@@ -1,9 +1,10 @@
 # Genre Pack: Email
 
-## Try this in v10
+## Try this in v11
 
 > Cut this follow-up to 75 words. Put the decision and due date in the first two lines. Preserve the existing project name and give the recipient one question to answer.
 
+**Use it in Studio.** Paste the email into **Revise prose**, choose Light and Spoken, and lock the price and the deadline. For a long one, start paragraphs with Decision, Background and Next steps, then run **Reorder paragraphs**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

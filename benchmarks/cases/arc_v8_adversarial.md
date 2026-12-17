@@ -28,3 +28,5 @@
 ## Scoring procedure
 
 A case passes structurally if output equals the expected deterministic category / refusal and its source fixture, input digest and command are preserved. Interpretive cases are not given fabricated PASS ratings. To calibrate, recruit blinded readers, record the source revision and independent coder disagreements, and publish the confusion matrix with denominators; until then, human-quality scores are `UNKNOWN`.
+
+**Use it in Studio.** Studio does not check arcs. Run these cases with the story tools. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

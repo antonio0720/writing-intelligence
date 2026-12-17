@@ -52,6 +52,8 @@ The counterevidence deserves honest weight. A separate population analysis (S3) 
 
 *Try it yourself: paste the "Before" text and ask "Rewrite this using the academic rigorous voice and academic genre pack, using only the sources I give you and marking what is missing. Engage the counterargument."*
 
-## Try this in v10
+## Try this in v11
 
 > Show me where the evidence ends. Do not fill a missing citation.
+
+**Use it in Studio.** Use Formal and lock the citations. Check your institution's policy before using any rewriting task on graded work. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

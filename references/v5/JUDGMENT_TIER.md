@@ -369,6 +369,8 @@ The `Ran (judgment): none` line in every proof output this repository produces i
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Separate a measured contraction count from a reader’s judgment that the voice feels natural.
+
+**Use it in Studio.** REVIEW in Studio means a person still has to decide. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

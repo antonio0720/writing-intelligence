@@ -1,9 +1,10 @@
 # Genre Pack: Cinematic Narration
 
-## Try this in v10
+## Try this in v11
 
 > Fit the narration between these two timecodes. Mark the silence before the door opens and cut anything the camera already shows. Flag timing until we record a read.
 
+**Use it in Studio.** Set a word target in **Revise prose** to match the running time. At 150 spoken words a minute, 60 seconds is about 150 words. HOLD means the cut is yours to choose. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

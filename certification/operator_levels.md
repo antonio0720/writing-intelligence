@@ -1,6 +1,6 @@
 # Tier Requirements
 
-For v10 practice, a beginner can inspect edits, an operator can reproduce a refusal and a reviewer can check both hashes and replay every change. These exercises are unscored.
+For v11 practice, a beginner can inspect edits, an operator can reproduce a refusal and a reviewer can check both hashes and replay every change. These exercises are unscored.
 
 
 What each tier requires, and what evidence satisfies it.
@@ -142,3 +142,5 @@ This is a limit, not a feature, and it is stated in `README.md` under "What cert
 | V7 | Review ledger honest | Phrase scan, report and decisions | Each disposition has a rationale; none was set to clear a count; the candidate states a phrase match is a question, not detection |
 | V8 | Voice baseline consented | Sample list | Three or more consented authentic samples of 500 or more words per genre; the candidate states similarity is not proof of authorship |
 | V9 | No detector targeting | Revision history | No change was made to move a vendor score; cadence changes are justified by meaning |
+
+**Use it in Studio.** Beginners can start with **Revise prose**. Operators add word ranges and locks. Reviewers compare fingerprints and new terms. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

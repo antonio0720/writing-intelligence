@@ -1,8 +1,10 @@
 # Data Model: Noncanonical Normalized Projections
 
-## v10 revision report
+## v11 revision report
 
 The default `wi revise` report contains `status`, `draft`, source and draft SHA-256 values, `before`, `after`, `edits`, `citation_spans` and category `totals`. Optional sample and overlap fields depend on the supplied inputs. Each edit uses a zero-based start and exclusive end in original Unicode characters. Citation spans identify review locations only.
+
+**Use it in Studio.** Studio accepts 256,000 bytes per field. Local-model tasks accept 6,500 characters of draft and 3,000 of sample. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 Use UTF-8 text up to 1,000,000 bytes per file. Limit a run to 64 literal locks, each at most 256 characters, and 10,000 candidate edits. On HOLD, stdout is empty and stderr carries the reason. The arc representation below remains a separate format.
 

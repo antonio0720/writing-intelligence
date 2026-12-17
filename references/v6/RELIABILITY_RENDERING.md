@@ -558,6 +558,8 @@ Read next:
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Show HOLD as a refusal and UNCHANGED as a run without edits. Neither authorizes release.
+
+**Use it in Studio.** Lock rendered confidence labels so a rewrite cannot soften them. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

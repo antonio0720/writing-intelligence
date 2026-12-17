@@ -1,5 +1,15 @@
 # Roadmap
 
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
 Writing Intelligence is a living project. **v6.0 shipped August 2026. v7.0 shipped October 2026** — as governance, with the institutional workflows planned and stated as planned. **v8.0 shipped October 2026** — Story Intelligence, four offline fiction engines, with their canonical integration planned and stated as planned. **v9.0 shipped 2026-10-28** — authentic voice and authorship provenance, with its benchmark and independent review still open and stated as open (below). Here's where it goes next.
 
 Built by **Antonio T. Smith Jr. / Density6 LLC**

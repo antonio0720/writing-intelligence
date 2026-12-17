@@ -16,6 +16,8 @@
 
 **Sequences of answers.** When a piece has several parts (three answers to three questions), do not give each the same opening gesture and the same closing turn. Give each the shape its facts need; a short part may be one plain sentence.
 
-## v10 practice
+## v11 practice
 
 Read only the opening and closing lines. Which promise survived the cut and which one disappeared?
+
+**Use it in Studio.** Paste only the first or last paragraph into **Revise prose** and try three word targets. Keep the version that still makes the promise. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -209,3 +209,5 @@ A root hash is either equal to another root hash or it is not. There is no parti
 - **A candidate root computed from the proposal rather than the resulting state.** Passes SIM-01 and SIM-03, fails SIM-04 assertion 1 in the wrong direction: the prediction would keep matching after the base moved, which is worse than not matching, because it would confirm a stale plan.
 - **Silent staleness widening.** If `WI_DECISION_STALE` were extended to fire on unrelated drift, SIM-04 assertions 1–4 become unreachable and the case reports failures that are in fact a tightened guarantee. The case would need rewriting rather than the change reverting — noted here so the next reader does not read a red SIM-04 as a regression without checking which branch of the table changed.
 - **`committed: false` becoming a constant.** Assertion 1 of SIM-02 would still pass. Only assertion 2 would catch it.
+
+**Use it in Studio.** Use a Studio draft as the proposed change and compare the prediction with the result. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

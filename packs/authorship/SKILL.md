@@ -1,15 +1,15 @@
 ---
 name: writing-intelligence-authorship
-description: Writing Intelligence v10 — authorship, sources, meaning and venue rules for writing under a person's name. Ties every consequential claim to an exact span of the writer's own sources and checks first-person claims against their private firsthand vault; lists every change a revision makes to what they meant (numbers, dates, plans called done, reversed opinions) for them to accept or reject under their own grant; measures their own voice from their own samples; asks editorial questions about phrases and shape; refuses AI prose for human-only venues; reads release authority from the v6 grant store. Load alongside writing-intelligence when a piece goes out under a person's name, a venue restricts AI help, or first-person experience must be sourced. It never certifies who wrote anything, never targets an AI-detector score, and never sends. Trigger when unnamed — 'can I send this pitch', 'did the edit change what I said', 'check my sources'.
+description: Writing Intelligence v11 — authorship, sources, meaning and venue rules for writing under a person's name. Ties every consequential claim to an exact span of the writer's own sources and checks first-person claims against their private firsthand vault; lists every change a revision makes to what they meant (numbers, dates, plans called done, reversed opinions) for them to accept or reject under their own grant; measures their own voice from their own samples; asks editorial questions about phrases and shape; refuses AI prose for human-only venues; reads release authority from the v6 grant store. Load alongside writing-intelligence when a piece goes out under a person's name, a venue restricts AI help, or first-person experience must be sourced. It never certifies who wrote anything, never targets an AI-detector score, and never sends. Trigger when unnamed — 'can I send this pitch', 'did the edit change what I said', 'check my sources'.
 ---
 
-# Writing Intelligence — Authorship (v10)
+# Writing Intelligence — Authorship (v11)
 
-**Project owner:** Antonio T. Smith Jr. — Density6 LLC. **Version:** 10.0.0. Wave states: `references/v9/WAVES.yaml`.
+**Project owner:** Antonio T. Smith Jr. — Density6 LLC. **Version:** 11.0.0. Wave states: `references/v9/WAVES.yaml`.
 
-This bundle includes v10 revision and the v9 authorship tools. Install the separate Craft and Story bundles for their specialist guidance.
+This bundle includes v11 revision and the v9 authorship tools. Install the separate Craft and Story bundles for their specialist guidance.
 
-## Starter prompts for v10
+## Starter prompts for v11
 
 > Review this 240-word application against my notes. Mark every time a team result becomes a personal achievement. Keep the amounts, dates and source wording intact. If the venue allows editing, show a 200-word proposal and identify every claim that still needs my confirmation.
 
@@ -51,7 +51,7 @@ Every report says `declaration_status: self_reported`. Nothing here can authenti
 | Path | What |
 |---|---|
 | `scripts/wi-authorship.py` | `audit` and `release` |
-| `scripts/wi.py` | the v10 runtime with constrained revision; supplies the v4 claim classifier and the v6 grant store |
+| `scripts/wi.py` | the v11 runtime with constrained revision; supplies the v4 claim classifier and the v6 grant store |
 | `schemas/v9/authorship-dossier.schema.json` | the dossier contract (`wi9-authorship-2`) |
 | `prototypes/wi9/` | firsthand vault, meaning diff, grant-bound review ledger, voice measures, structure checks, chunked phrase scanner (334 rules), composition contract and model connector, benchmark aggregator |
 | `references/v9/` | README, defects, waves, editorial protocol, quality benchmark, engineering handoff |

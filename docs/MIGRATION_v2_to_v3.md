@@ -1,6 +1,8 @@
 # Migrating from Writing Intelligence v2.0 → v3.0
 
-**Moving to v10 today.** Keep original voice samples and genre notes alongside your old drafts. Follow [current installation](INSTALL.md) to obtain the runtime and Craft. Use the conversion steps below only for legacy v2 material.
+**Moving to v11 today.** Keep original voice samples and genre notes alongside your old drafts. Follow [current installation](INSTALL.md) to obtain the runtime and Craft. Use the conversion steps below only for legacy v2 material.
+
+**Use it in Studio.** You can try Studio on old drafts straight away. It reads plain text and needs no migration. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 > **v9 note:** this guide is historical and unchanged. For the current upgrade path, including v8 -> v9, see the v8 -> v9 section of [`UPGRADE_README.md`](../UPGRADE_README.md).
 

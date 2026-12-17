@@ -165,6 +165,8 @@ Leave the wording, or add the source and keep the wording, when:
 
 Record the call in the phrase review ledger (`prototypes/wi9/wi9_phrase_review.py`): `retain_as_written` for a legitimate use with the reason, `needs_source` when the author has to find or confirm a source, `revise_for_clarity` when the support exists and the sentence hides it. The ledger binds each decision to the exact document and rule-pack digests, so a later edit makes it stale and forces a fresh look. The reviewer identity is self-declared; the ledger proves a decision was recorded, not that the claim is true.
 
-## v10 practice
+## v11 practice
 
 Mark statements that borrow authority from an unnamed expert. Leave the attribution open until I provide a source.
+
+**Use it in Studio.** After a **Paraphrase**, search `new_terms` for words such as “proven”, “experts” or “studies” that your source never used. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,9 +1,10 @@
 # Fiction genre pack — v8 candidate addendum
 
-## Try this in v10
+## Try this in v11
 
 > Audit the escape scene against the three limits in my story bible. Show which action spends the final charge and flag any later use without a recharge.
 
+**Use it in Studio.** Lock every rule, power limit and proper name before using **Revise prose**. Recheck the scene against its story file afterwards. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Status:** proposed. Do not overwrite `references/genre_packs/fiction.md` from the current v7 repository.
 

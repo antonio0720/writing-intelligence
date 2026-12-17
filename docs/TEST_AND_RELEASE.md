@@ -1,17 +1,21 @@
 # Verification Contract and Release Refusal
 
-## v10 release checks
+## v11 release checks
 
 Run these in a clean checkout.
 
+**Use it in Studio.** Try every task once with its **Try an example** button before a release. Include one HOLD. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
+
 ```bash
+python3 -m unittest discover -s tests/v11
+python3 scripts/build-studio.py
 python3 -m unittest discover -s tests/v10
 python3 scripts/check-manifest.py
 python3 scripts/check-links.py
 bash scripts/build-skill.sh --no-root
 ```
 
-The builder exercises the extracted runtime and authorship revision commands. Check all four archives for at most 200 files and descriptions of at most 1,024 characters. Match the CLI, changelog, manifest and tag at 10.0.0. Follow the [release checklist](../governance/RELEASE_CHECKLIST.md). Download the published files, verify each companion SHA-256 checksum, then repeat the [installation example](INSTALL.md) with the downloaded runtime.
+The builder exercises the extracted runtime and authorship revision commands. Check all four archives for at most 200 files and descriptions of at most 1,024 characters. Match the CLI, changelog, manifest and tag at 11.0.0. Follow the [release checklist](../governance/RELEASE_CHECKLIST.md). Download the published files, verify each companion SHA-256 checksum, then repeat the [installation example](INSTALL.md) with the downloaded runtime.
 
 The arc controls below concern the original v8 package. Its checksum list applies to that snapshot only.
 

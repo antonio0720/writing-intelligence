@@ -58,6 +58,8 @@ It does not show a draft becoming "human". If a model produced the Before text, 
 
 *Try it yourself: write your own three or four facts about a decision you actually made, paste them with the "Before" text, and ask for a rewrite that uses only those facts and marks what it still needs.*
 
-## Try this in v10
+## Try this in v11
 
 > Keep unsupported gaps visible and replace vague language only with details in my notes.
+
+**Use it in Studio.** Paste the “before” text into **Revise prose** on Strong and compare it with the edited version here. The difference is the judgment a person adds. For whole rewrites, launch with a local writer and try **Select a revision**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

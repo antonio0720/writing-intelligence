@@ -630,6 +630,8 @@ Changing the meaning of `verified`, `stale`, `BLOCK`, `permitted`, `source quara
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Keep drafts and comparison reports private. A review report includes the proposed prose.
+
+**Use it in Studio.** Close Studio when you finish. Stopping it also stops a running local writer. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

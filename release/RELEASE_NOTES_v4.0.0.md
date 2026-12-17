@@ -1,5 +1,7 @@
 # Writing Intelligence v4.0.0 — Accountable Authorship System
 
+> **Looking for the current version?** This page records v4.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **v3 governs how well the writing is built. v4 governs what may be claimed about it.**
 
 Free. Open source. MIT. Forever.

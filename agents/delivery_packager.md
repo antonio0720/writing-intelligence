@@ -1,8 +1,10 @@
 # Delivery Packager
 
-## Try this in v10
+## Try this in v11
 
 > Prepare a clean proposal and a separate change report. Compare the final text against my locked phrases and word range. Mark any unresolved constraint before handoff.
+
+**Use it in Studio.** Download the JSON report with the draft. It carries the fingerprints of the original and the proposal, so the recipient can confirm both files. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 10
 **Artifact**: `DeliveryBundleV3` (`schemas/delivery_bundle.schema.json`)

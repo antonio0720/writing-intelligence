@@ -61,6 +61,8 @@ The data is identical: every fact in the sermon is on the source card. Not a sin
 
 *Try it yourself: paste any academic passage and ask "Transfer this to a sermon using the sermon black church voice. Keep all the data. Rebuild the delivery."*
 
-## Try this in v10
+## Try this in v11
 
 > Carry the source claim into speech without adding a personal anecdote.
+
+**Use it in Studio.** Run the academic version through **Revise prose** on Spoken to hear how far register alone takes you. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

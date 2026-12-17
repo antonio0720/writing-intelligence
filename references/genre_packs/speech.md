@@ -1,9 +1,10 @@
 # Genre Pack: Speeches
 
-## Try this in v10
+## Try this in v11
 
 > Trim this toast to 200 words. Keep the guest's name and the final line unchanged. Mark a breath before the story turns and leave room for laughter.
 
+**Use it in Studio.** Choose Spoken and aim for about 130 words a minute. Compare words per sentence before and after to see whether the speech got easier to breathe through. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

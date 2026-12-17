@@ -6,6 +6,8 @@ Model information as actor-specific: `reader_knows`, `actor_knowledge`, `used_kn
 
 No quota for cliffhangers, dramatic irony, short sentences or time bombs may automatically fail a scene. Independent-reader reports must be attributed as reader observations and their disagreements preserved.
 
-## Using v10
+## Using v11
 
 List who knows each fact before and after the edit. Preserve the reveal order.
+
+**Use it in Studio.** Lock the clue, then read `new_terms` after a rewrite to be sure nothing leaks early. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

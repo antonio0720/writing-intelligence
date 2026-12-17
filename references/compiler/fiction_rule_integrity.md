@@ -1,8 +1,10 @@
 # Fiction Rule Integrity — additive FI-35 through FI-44 contract
 
-## Try this in v10
+## Try this in v11
 
 > Replay the scene against the magic system's costs. Record the resource balance before and after each use. Flag a shortcut introduced by compression.
+
+**Use it in Studio.** Lock the sentence that states each rule of the world. A rewrite that alters it is refused. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Status:** some explicit contradiction checks executable in the sidecar; canon integration and source adjudication specified.
 

@@ -1,6 +1,6 @@
 # Writing Intelligence v3.1 — REST Reference Runtime
 
-**v10 users.** Revision is available through the [local CLI](../../USER_GUIDE.md#revision-under-constraints). This service adds no revision endpoint. Do not send private samples to an earlier route expecting a v10 comparison.
+**v11 users.** Revision is available through the [local CLI](../../USER_GUIDE.md#revision-under-constraints). This service adds no revision endpoint. Do not send private samples to an earlier route expecting a v11 comparison.
 
 
 A real, **deterministic**, tested Node/TypeScript implementation of the Writing Intelligence
@@ -102,3 +102,5 @@ docker run -p 4090:4090 -e WI_API_TOKENS=your-token wi-api
 ## v9
 
 Two v9 checks are served — `POST /v9/authorship/audit` and `POST /v9/hotphrases/scan` — by running the same Python tools as the CLI (`docs/api/API_SPEC.md`); `release` answers 403, because its authority store belongs to the operator's machine. The image now installs Python 3 for them; that image build is not exercised in CI. v9 is a preview on PR #8, not a release. Separately, the diagnostic and stress passes described above (sentence-length variance, AI-opener detection, a "detector" viewpoint) are v3.1 heuristics kept as shipped. Under v9 doctrine they are editorial signals for a human reader: none is evidence of who wrote a passage, and none is a target to edit toward.
+
+**Use it in Studio.** Studio needs no service account. Use it when a writer only has a laptop and a draft. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

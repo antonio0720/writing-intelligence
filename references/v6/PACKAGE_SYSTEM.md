@@ -419,6 +419,8 @@ The file ceiling is what makes the necessity impossible to defer. It is not the 
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Install wi.py and wi_revision.py together from one release to enable constrained revision.
+
+**Use it in Studio.** Studio ships as its own zip and is not a package in this system. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

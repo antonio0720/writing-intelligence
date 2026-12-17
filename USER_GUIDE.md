@@ -1,4 +1,14 @@
-# Writing Intelligence v10 — User Guide
+# Writing Intelligence v11 — User Guide
+
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
 
 ## Starter prompts
 
@@ -10,10 +20,10 @@
 
 For a quick check, ask for nine words including the citation in “In order to help, we are visiting West Lake [12].” Choose spoken register and lock “West Lake” and “[12]”. Expect “In order to help, we're visiting West Lake [12].”
 
-[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v10.0.0/START_HERE.md)
+[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/START_HERE.md)
 
 
-The day-to-day manual for the Sovereign Meaning Runtime, the v8 Story Intelligence engines and the v9 authorship tools. The current release is 10.0.0.
+The day-to-day manual for the Sovereign Meaning Runtime, the v8 Story Intelligence engines and the v9 authorship tools. The current release is 11.0.0.
 
 **Laws:** [`references/v6/CONSTITUTION.md`](references/v6/CONSTITUTION.md) · **v5 laws, still binding:** [`references/v5/CONSTITUTION.md`](references/v5/CONSTITUTION.md) · **One page:** [`CHEATSHEET.md`](CHEATSHEET.md) · **Install:** [`docs/INSTALL.md`](docs/INSTALL.md) · **Craft kernel, unchanged:** [`SKILL.md`](SKILL.md) · **v8 Story Intelligence:** [`references/v8/README.md`](references/v8/README.md) · **v9 authorship:** [`references/v9/README.md`](references/v9/README.md)
 

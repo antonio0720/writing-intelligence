@@ -96,6 +96,8 @@ Source: [paste your draft]
 Program data: [paste your actual numbers and sources]
 ```
 
-## Try this in v10
+## Try this in v11
 
 > Preserve each mandatory phrase and flag cuts that remove eligibility evidence.
+
+**Use it in Studio.** Set the section's limit as a range and lock the required wording. Check the budget in **Math expression**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

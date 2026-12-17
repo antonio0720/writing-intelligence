@@ -1,9 +1,10 @@
 # Genre Pack: Thriller Scene Architecture v1.0
 
-## Try this in v10
+## Try this in v11
 
 > Cut the chase by a third. Map the exits and elapsed time before and after. Keep the threat visible and flag any impossible movement.
 
+**Use it in Studio.** Watch sentence length spread in **Revise prose** before and after a cut. Lock the line that carries the reveal. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

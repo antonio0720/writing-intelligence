@@ -10,6 +10,8 @@ For script/novel/audio/comic/game adaptation, retain meaning identities (crucial
 
 Human beta reading: consent to retain feedback, anonymization strategy, question script, audience inclusion criteria, sample size, intended audience, analysis method, disagreement and author response should be written to a signed review record. This module does not gather respondents and cannot claim reader impact.
 
-## Using v10
+## Using v11
 
 Lock attributed terms and inspect any edit that generalizes a community practice.
+
+**Use it in Studio.** Lock names, honorifics and culturally specific terms before any revision. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

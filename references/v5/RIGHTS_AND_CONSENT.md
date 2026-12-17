@@ -256,6 +256,8 @@ That sentence is the boundary, and stating it does not soften anything above it.
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Confirm permission to use each writing sample and to share any matching passages.
+
+**Use it in Studio.** Use only samples and folders you have permission to process. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

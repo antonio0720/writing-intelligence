@@ -25,10 +25,12 @@ Fixture files (each example folder is self-contained):
 
 Doctrine: [`../../references/v9/README.md`](../../references/v9/README.md) · defect register: [`../../references/v9/defects.md`](../../references/v9/defects.md) · schema: [`../../schemas/v9/authorship-dossier.schema.json`](../../schemas/v9/authorship-dossier.schema.json).
 
+**Use it in Studio.** Write in Studio, then confirm authorship, meaning and venue rules with these tools. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
+
 ## Author
 
 Antonio T. Smith Jr. / Density6 LLC
 
-## Try this in v10
+## Try this in v11
 
 > Check editing permission, evidence and meaning before accepting a revision.

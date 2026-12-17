@@ -1,8 +1,10 @@
 # Argument Graph — Specialization of Architecture Graph
 
-## Try this in v10
+## Try this in v11
 
 > Trace the recommendation back through its premises. Flag any edit that converts a necessary condition into a sufficient one.
+
+**Use it in Studio.** Label paragraphs Decision, Evidence and Risk and run **Reorder paragraphs**. Gaps in the argument are easier to see in that order. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Use when**: persuasive, academic, strategic, op-ed, position-paper, pitch, or any prose whose primary job is to move a reader to belief or action.
 

@@ -1,8 +1,10 @@
 # Genre Stack Engine
 
-## Try this in v10
+## Try this in v11
 
 > Blend a technical explanation with a founder letter. Specify which genre controls the opening, which controls evidence and how to resolve a conflict over jargon.
+
+**Use it in Studio.** When two genres compete, run **Revise prose** once per register and compare the two downloads. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Allow multiple genre packs to operate simultaneously without collision.
 

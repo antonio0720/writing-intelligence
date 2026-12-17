@@ -19,3 +19,5 @@ The source is the user-provided *Japan Story OS — Canon Bible & Production Sta
 6. **External rights revised:** no copyrighted screenshots/scripts or source PDF reproduced in distributable ZIP; keep source hash instead.
 
 The included planning-pack texts/JSON in `source/notes/` are user-provided proposals, not checked Japanese reference works. This file does not claim each source page's assertions were independently fact-checked.
+
+**Use it in Studio.** Studio reads pasted text and .txt or .md folders. Extract text from a PDF first. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

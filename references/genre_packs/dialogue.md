@@ -1,9 +1,10 @@
 # Genre Pack: Dialogue v2.0
 
-## Try this in v10
+## Try this in v11
 
 > Shorten this exchange to six turns. Let the older sister evade the question twice. Remove the speaker tags for a second read and flag lines either sister could say.
 
+**Use it in Studio.** Lines that contain quotation marks are frozen in **Revise prose**, so spoken words survive. Put narration on its own lines if you want suggestions for it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

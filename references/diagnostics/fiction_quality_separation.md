@@ -8,6 +8,8 @@ Never collapse them into a single percentage or badge, particularly when any cha
 
 **v9 note.** v9 does not change fiction gates or this separation. The authorship declaration checker, the 334-rule editorial phrase catalog and the voice-sample statistics are non-fiction-oriented tools; none contributes a number to any of the channels above. In particular, a phrase-catalog hit in dialogue or narration is not a fiction defect by itself, and voice similarity or a detector's output is never a reader-experience measure. The fifth channel (format verification) and the `UNKNOWN`-stays-`UNKNOWN` rule are unchanged.
 
-## v10 practice
+## v11 practice
 
 Distinguish the number of words cut from the effect of that cut on suspense. Quote the lost clue if one disappeared.
+
+**Use it in Studio.** A lower pattern score in **Evaluate a candidate** says nothing about story quality. Keep the two judgments apart. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

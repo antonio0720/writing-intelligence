@@ -1,6 +1,6 @@
 # WRITING INTELLIGENCE v9 — FULL ENGINEERING IMPLEMENTATION & AUTHORIAL VOICE HANDOFF
 
-**Historical record.** For the current v10 workflow start with [the user guide](../../USER_GUIDE.md#revision-under-constraints). The branch status and continuation prompts below describe the original handoff.
+**Historical record.** For the current v11 workflow start with [the user guide](../../USER_GUIDE.md#revision-under-constraints). The branch status and continuation prompts below describe the original handoff.
 
 
 **Project author:** Antonio T. Smith Jr.  
@@ -1122,3 +1122,5 @@ The previous version put governance first and deferred the writing engine. That 
 **Continuation instruction:** Continue the implementation of Writing Intelligence v9 for Antonio T. Smith Jr. Use the original complete handoff, this expansion, the companion `WI9_OWNER_HANDOFF_REFERENCE` source tree, and current GitHub PR #8. Do not repeat repository-wide discovery without a named unknown; compare exact current SHAs first. Preserve v8 and prior source semantics. Extend the 334-rule phrase pack only with judged examples and negative controls. Implement the missing author-thought/voice and model-neutral composition stages. Keep `human_only` publication gates closed to AI prose. Do not optimize for a detector score or claim human authorship for machine prose. Tests alone do not constitute a writing-quality pilot or permission to merge. Record actual work, errors, exact commits, SHA digests, reviewer decisions, and next actionable checkpoint. Project author: Antonio T. Smith Jr. No co-author trailers.
 
 **Final state of this expansion:** Runnable offline v9 experimental reference kernel + **334 editorial hot-phrase rules** + **81 local tests PASS**; GitHub v9 PR #8 remains a separate unmerged proposal; **v9 release HOLD** pending voice, thought, composition, editorial trials, canonical integration, and owner approval.
+
+**Use it in Studio.** Studio is new in v11 and was not part of this handoff. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

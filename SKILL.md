@@ -1,14 +1,18 @@
 ---
 name: writing-intelligence
-description: Writing Intelligence v10 — write, edit, humanize or tighten prose while preserving the writer’s voice, evidence and intent. Use for natural rewrites, exact word counts, locked phrases, sample comparisons, redlines, fact checks, authorship review, grants, speeches, articles, fiction and technical writing. Includes offline revision proposals, cadence and overlap measurements, source anchors, change review, story analysis and proof capsules. Trigger on requests such as make this sound like me, cut this to 150 words, keep my quotes intact or check what changed.
+description: Writing Intelligence v11 — write, edit, humanize or tighten prose while preserving the writer’s voice, evidence and intent. Use for natural rewrites, exact word counts, locked phrases, sample comparisons, redlines, fact checks, authorship review, grants, speeches, articles, fiction and technical writing. Includes offline revision proposals, cadence and overlap measurements, source anchors, change review, story analysis and proof capsules. Trigger on requests such as make this sound like me, cut this to 150 words, keep my quotes intact or check what changed.
 ---
 
-# Writing Intelligence v10 — Revision under constraints
+# Writing Intelligence v11 — Revision under constraints
 
 **Author:** Antonio T. Smith Jr. — Founder & CEO, Density6 LLC
 **License:** MIT
-**Version:** 10.0.0
+**Version:** 11.0.0
 **Lineage:** v1.0 (7-pass compiler) → v2.0 (Fiction Intelligence Engine) → v3.0 (11-pass governed kernel) → v4.0 (accountability layer + deterministic verification) → v5.0 (semantic identity, dependency graph, proof-carrying release) → v6.0 (executable meaning — branches, authority, simulation, conflict-preserving merge) → v7.0 (Institutional Intelligence — authentic authorship, receipt-governed program for consequential work) → **v8.0 (Story Intelligence — 340 fiction requirements across four offline engines: fiction & thriller, arc & ending, the craft, Japan Story OS)** → **v9.0 (Authentic Voice & Authorship Provenance — firsthand vault, meaning diff, grant-bound review, per-writer voice)** → **v10.0 (constrained revision)**
+
+## Studio in v11
+
+For a standalone local browser or terminal session, use the separate [Studio download and guide](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md). Check for the Studio package before invoking it. The skill archive itself provides `wi revise`. Keep local pattern observations separate from evidence and publication permission.
 
 ## Starter prompts
 
@@ -20,7 +24,7 @@ description: Writing Intelligence v10 — write, edit, humanize or tighten prose
 
 For a quick check, ask for nine words including the citation in “In order to help, we are visiting West Lake [12].” Choose spoken register and lock “West Lake” and “[12]”. Expect “In order to help, we're visiting West Lake [12].”
 
-[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v10.0.0/START_HERE.md)
+[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/START_HERE.md)
 
 ## Revision under constraints
 
@@ -301,7 +305,7 @@ The refusals are load-bearing, not decorative. Full reasoning in [`references/v6
 
 ## The companion packs
 
-**Four bundles in v10.** `writing-intelligence` (this runtime), `writing-intelligence-craft` (the craft library, including the v8 fiction compiler references and genre addenda), `writing-intelligence-story` (the four v8 story engines) and `writing-intelligence-authorship` (the v9 authorship, vault, meaning, voice and review tools). Install all four; they are one system in four artifacts.
+**Four bundles in v11.** `writing-intelligence` (this runtime), `writing-intelligence-craft` (the craft library, including the v8 fiction compiler references and genre addenda), `writing-intelligence-story` (the four v8 story engines) and `writing-intelligence-authorship` (the v9 authorship, vault, meaning, voice and review tools). Install all four; they are one system in four artifacts.
 
 
 The craft library — 27 genre packs, the voiceprint corpus, anti-pattern and positive-pattern diagnostics, the compiler references and the diagnostic set — ships as a second installable bundle, `writing-intelligence-craft`. This is not a downgrade. A skill bundle may hold at most 200 files, and a bundle that exceeds it does not degrade, it simply does not load — which would make every install instruction in this repository false. Splitting the runtime from the library is what keeps both under the ceiling with room to grow.

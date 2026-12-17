@@ -1,5 +1,15 @@
 # Examples
 
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
 Start with [v10 revision](v10.md) to see how a word budget changes an edit and how to handle HOLD. For conversational work, choose a [starter prompt](../START_HERE.md).
 
 
@@ -57,6 +67,8 @@ v9 is released (9.0.0). These examples show declarations being checked for consi
 
 - [`../deliveries/README.md`](../deliveries/README.md) — finished work that shipped, and what a delivery means once state is the source of truth.
 - [`../references/v6/`](../references/v6/COUNTERFACTUAL_SIMULATION.md) — the doctrine each v6 example is a demonstration of.
+
+**Use it in Studio.** Every Studio task has a **Try an example** button. Clear the draft field to load one. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

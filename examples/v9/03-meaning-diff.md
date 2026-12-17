@@ -49,6 +49,8 @@ python3 scripts/wi.py authorship meaning review \
 - Accepting a delta is the writer's decision, not a check that the new wording is true.
 - No detector is run, and nothing here says who wrote either version.
 
-## Try this in v10
+## Try this in v11
 
 > Compare a tighter draft with the original and flag changes in certainty or timing.
+
+**Use it in Studio.** Download a Studio draft, save the original beside it and run this meaning comparison on the pair. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

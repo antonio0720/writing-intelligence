@@ -455,6 +455,8 @@ The planning handoff carried an off-repository `Writing_Intelligence_v7_Executio
 
 **Operating law:** `SOURCE → QUALIFY → MODEL → AUTHOR → VERIFY → AUTHORIZE → EXECUTE → RECEIPT → RECONCILE → LEARN`.
 
-## Applying this in v10
+## Applying this in v11
 
 Check the venue contract before requesting a revision. Use critique only where replacement prose is prohibited.
+
+**Use it in Studio.** For institutional work, begin with **Compare texts** and **Math expression**. They check a draft without rewriting it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

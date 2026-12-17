@@ -452,6 +452,8 @@ Two properties matter and both are consequences of the design rule.
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Map accepted edits back to claims before assigning persistent identifiers.
+
+**Use it in Studio.** Compile the downloaded draft as a new version. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

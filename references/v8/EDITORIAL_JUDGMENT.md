@@ -22,6 +22,8 @@ Recruit readers across the actual intended genre/audience, declare inclusion cri
 
 `schemas/v8/arc_override.schema.json` captures author, reason, rule, source graph root, affected nodes, effective period and proposed status. The only admissible local `status` is **proposed**. Acceptance must pass through `wi propose → simulate → authority check → decide → commit` in the canonical core, including exact-source bindings, stale-state rejection and audit receipt. A user can override an artistic heuristic; cannot override a factual continuity contradiction by silently changing text.
 
-## Applying this in v10
+## Applying this in v11
 
 Read the edited scene aloud and explain what changed in the reader’s anticipation.
+
+**Use it in Studio.** Read the original and the Studio draft side by side and write down why you prefer one. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

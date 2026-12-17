@@ -93,6 +93,8 @@ Rules that follow from this:
 
 None of this checks who wrote anything: every report carries `declaration_status: self_reported`.
 
-## v10 practice
+## v11 practice
 
 Keep conflicting dates attached to their sources. Show both readings before attempting to shorten the sentence.
+
+**Use it in Studio.** Use **Compare texts** on two sources that disagree to find the sentence where one copied the other. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

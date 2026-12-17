@@ -1,9 +1,10 @@
 # Voiceprint: Sermon — Black Church Tradition
 
-## Try this in v10
+## Try this in v11
 
 > Use my own sermon sample to place the refrain and pauses. Keep the scripture intact and leave room for a response without inventing what the congregation said.
 
+**Use it in Studio.** Choose Spoken and lock the refrain and the scripture. Studio measures rhythm in averages and cannot hear call and response, so read it aloud. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Identity
 

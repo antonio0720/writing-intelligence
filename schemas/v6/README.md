@@ -1,6 +1,6 @@
 # Writing Intelligence v6 — Definition Libraries
 
-A v10 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
+A v11 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
 
 
 The twenty documents in this directory describe the objects a v6 workspace **holds**, the operations that move it from one state to the next, and the evidence a third party needs to check that the move was legitimate. They are the v6 successor to `../v5/`, and they differ from v5 in one structural way that is visible in every file: **a v6 document is a library of definitions, not a single object.**
@@ -88,6 +88,8 @@ Every schema document in this directory:
 - constrains digests as `^sha256:[0-9a-f]{64}$` and logical ids as a lowercase UUID string, both by `$ref` into `common.schema.json` rather than by repeating the pattern;
 - uses `oneOf` with a `const` discriminator where a value has variants that carry different fields, so that an unrecognised variant fails validation instead of validating as the permissive branch;
 - expresses states that have a "we could not tell" case as three, four or five valued enumerations rather than booleans, because a boolean forces an unmeasured result into one of the two measured ones and the choice of which is always wrong somewhere.
+
+**Use it in Studio.** A Studio report grants no authority. Create the v6 decision record separately. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

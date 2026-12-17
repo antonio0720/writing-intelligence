@@ -1,9 +1,10 @@
 # Genre Pack: Government Briefs
 
-## Try this in v10
+## Try this in v11
 
 > Condense these options into a one-page decision brief. Separate delegated authority from requested authority, preserve statutory wording and show the cost of waiting.
 
+**Use it in Studio.** Start paragraphs with Decision, Background, Evidence, Risk and Next steps, then run **Reorder paragraphs** to put the recommendation first. Use **Math expression** to confirm each budget line. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

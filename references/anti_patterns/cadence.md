@@ -170,6 +170,8 @@ signature above. One match is noise. Two is suspicious. Three is a pattern
 a careful reader will notice. Report it with the span and the question it
 raises; the author decides whether the pattern is doing work.
 
-## v10 practice
+## v11 practice
 
 Find the longest sentence in this draft. Where does the thought turn? Show where a pause would clarify that turn.
+
+**Use it in Studio.** Read length spread in the Studio report. A figure near zero means every sentence runs the same length. Fix it where the thought changes pace. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

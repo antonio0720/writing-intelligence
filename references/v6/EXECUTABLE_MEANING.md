@@ -404,6 +404,8 @@ Steps 10, 11 and 12 did not become laws. They are consequences: federation, port
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Trace a changed obligation through its dependent claims before accepting the shorter wording.
+
+**Use it in Studio.** Lock the exact wording of any obligation before revising around it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

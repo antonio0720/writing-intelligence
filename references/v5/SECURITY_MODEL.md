@@ -361,6 +361,8 @@ The repository already applies this discipline. [`../../tests/v4/test_wi.sh`](..
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Keep drafts and comparison reports private. A review report includes the proposed prose.
+
+**Use it in Studio.** Studio accepts requests only from its own tab on this computer. A program passed to `--writer` runs with your permissions. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing Intelligence v11 · Studio</title>
+<style>
+:root {
+  color-scheme:light;
+  --paper:#f6f4ee; --sheet:#fffefa; --ink:#162f34; --muted:#526563; --line:#dcded5; --stroke:#929f97;
+  --accent:#066351; --soft:#e4efe8; --warm:#975224; --gold:#ecbd80; --alert:#962c26; --alertbg:#fff0e9;
+  --body:"Avenir Next","Avenir","Trebuchet MS","DejaVu Sans",sans-serif;
+  --book:"Iowan Old Style","Palatino Linotype","Georgia","DejaVu Serif",serif;
+  --code:"JetBrains Mono","Menlo","DejaVu Sans Mono",monospace;
+  --gap:16px; --pad:clamp(16px,3vw,40px); --radius:8px;
+}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--body);overflow-wrap:anywhere}
+h1,h2,p,pre{margin:0}
+h1,h2{font-family:var(--book);font-weight:normal;line-height:1.2}
+h1{font-size:clamp(1.25rem,3vw,1.65rem);letter-spacing:-.03em}
+h2{font-size:1.45rem}
+header{background:var(--ink);color:var(--sheet);border-bottom:3px solid var(--gold)}
+.wrap{max-width:1496px;margin:auto;padding-inline:var(--pad)}
+.flex{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.split{justify-content:space-between}
+header .wrap{padding-block:16px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{color:var(--gold);flex:none}
+.version{font-size:.72rem;letter-spacing:.08em;color:var(--gold);font-family:var(--code);white-space:nowrap}
+.icon{width:18px;height:18px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7;flex:none}
+header .local{display:none}
+.small,small{font-size:.85rem;color:var(--muted)}
+button,select,input,textarea{font:inherit;color:inherit}
+button,summary,select,input[type=checkbox]{cursor:pointer}
+button,select,input,textarea{border:1px solid var(--stroke);border-radius:var(--radius);background:var(--sheet);padding:10px 12px;min-height:46px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:.89rem;line-height:1.25;font-weight:600;transition:background .15s}
+button:hover,summary:hover{background:var(--soft)}
+button:active{transform:translateY(1px)}
+button:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+header :focus-visible{outline-color:var(--gold)}
+input:not([type=checkbox]),select,textarea{width:100%;font-size:1rem}
+textarea{display:block;resize:vertical;line-height:1.55;min-height:96px}
+::placeholder{color:#687776;opacity:1}
+label,.caption{display:block;font-size:.84rem;font-weight:600;margin-bottom:6px}
+select{padding-right:8px}
+#sourceLabel{font:inherit;margin:0}
+#options{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+main{padding-block:24px}
+.tools,.desk,dialog{border:1px solid var(--line);background:var(--sheet);border-radius:16px;box-shadow:0 3px 8px #182f3005}
+.tools{padding:var(--gap);margin-bottom:var(--gap)}
+.fields{display:grid;gap:var(--gap)}
+#task{font-weight:600;color:var(--accent);background:var(--soft);border-color:var(--accent)}
+#explain{margin-top:12px}
+#options{margin-top:16px}
+#options textarea{min-height:96px}
+.check{display:flex;align-items:center;gap:12px;min-height:48px;cursor:pointer;margin:0;font-size:.95rem}
+.check input{width:20px;height:20px;min-height:20px;flex:none;accent-color:var(--accent)}
+details{margin-top:12px}
+summary{font-size:.9rem;color:var(--accent);font-weight:600;padding-block:12px}
+.tools details{border-top:1px solid var(--line)}
+.desk{display:grid}
+.pane{display:flex;flex-direction:column;padding:var(--gap)}
+.pane+.pane{border-top:1px solid var(--line);background:linear-gradient(155deg,var(--sheet),#f4f7f0);border-radius:0 0 16px 16px}
+.bar{padding-bottom:12px;border-bottom:1px solid var(--line);min-height:48px}
+.bar .small{font-variant-numeric:tabular-nums}
+.text{font:1.13rem/1.75 var(--book);white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4}
+#text{border:0;border-radius:0;background:transparent;min-height:240px;padding:16px 0;flex:1;resize:vertical}
+#text:focus-visible{outline-offset:2px}
+#text.code,#output.code,pre{font: .9rem/1.6 var(--code)}
+#output{padding:16px 0;max-height:62vh;overflow:auto}
+#result{flex:1;display:flex;flex-direction:column;min-height:240px}
+#blank{margin:auto;text-align:center;padding:24px 8px;max-width:28rem}
+#blank svg{width:135px;color:var(--accent)}
+#blank p{font-family:var(--book);font-size:1.25rem;margin:12px 0 6px}
+#blank small{display:block}
+.paneFoot{margin-top:auto;border-top:1px solid var(--line);padding-top:16px}
+.primary{background:var(--accent);border-color:var(--accent);color:white;padding-inline:20px}
+.primary:hover{background:var(--ink)}
+.link{color:var(--accent);border-color:transparent;padding-inline:8px;background:transparent}
+#badge{font:600 .75rem var(--body);letter-spacing:.07em;color:var(--accent)}
+#notice{border-left:3px solid var(--accent);margin-block:16px;padding:12px;background:var(--soft)}
+#notice.error{background:var(--alertbg);color:var(--alert);border-color:var(--alert)}
+#metrics{margin:0 0 16px;font-size:.9rem}
+#metrics div{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-block:8px;border-bottom:1px solid var(--line)}
+dt{color:var(--muted)}
+dt:first-letter{text-transform:uppercase}
+dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+pre{white-space:pre-wrap;overflow:auto;max-height:360px;background:var(--paper);padding:12px;border-radius:var(--radius);overflow-wrap:anywhere}
+#report{margin-top:0}
+#report summary{padding-inline:4px}
+#review:focus{outline-offset:4px}
+footer{padding-bottom:32px}
+footer .small{font-size:.8rem}
+@media(min-width:560px){
+  header .local{display:flex;color:#d6e5dd;font-size:.85rem}
+  .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wide{grid-column:1/-1}
+  .pane,.tools{padding:24px}
+  #text,#result{min-height:310px}
+}
+@media(min-width:880px){
+  .desk{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pane+.pane{border-top:0;border-left:1px solid var(--line);border-radius:0 16px 16px 0}
+  .fields{grid-template-columns:1.35fr 1fr 1fr 1fr}
+  .fields:has(#levelWrap[hidden]){grid-template-columns:1fr 1fr}
+  .tools #explain{margin-top:16px}
+  #text,#result{min-height:clamp(280px,36vh,590px)}
+  #text{max-height:62vh}
+  main{padding-block:32px}
+}
+@media(max-width:559px){
+  #text{font-size:1.05rem}
+  .paneFoot button{flex:1}
+  #run{flex-basis:100%;order:-1}
+  #sampleButton{padding-inline:0}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap flex split">
+  <div class="brand">
+    <svg class="logo" width="36" height="40" viewBox="0 0 36 40" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M18 2 32 20 26 32H10L4 20Z M18 2V17 M10 36H26"/><circle cx="18" cy="20" r="3"/>
+    </svg>
+    <h1>Writing Intelligence <span class="version">v11</span></h1>
+  </div>
+  <div class="local flex"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg>Local studio</div>
+</div>
+</header>
+<main class="wrap">
+<form id="editor" autocomplete="off">
+  <section class="tools" aria-label="Editing options">
+    <div class="fields">
+      <div>
+        <label for="task">Task</label>
+        <select id="task" aria-describedby="explain">
+          <optgroup label="Editing">
+            <option value="revise">Revise prose</option>
+            <option value="restructure">Reorder paragraphs</option>
+            <option value="paraphrase">Paraphrase</option>
+            <option value="expand">Expand a draft</option>
+            <option value="optimize">Select a revision</option>
+            <option value="voice">Adapt to a voice</option>
+          </optgroup>
+          <optgroup label="Analysis">
+            <option value="compare">Compare texts</option>
+            <option value="evaluate">Evaluate a candidate</option>
+            <option value="comments">Python comments</option>
+            <option value="math">Math expression</option>
+          </optgroup>
+        </select>
+      </div>
+      <div id="levelWrap">
+        <label for="level">Editing intensity</label>
+        <select id="level"><option value="light">Light</option><option value="standard" selected>Standard</option><option value="strong">Strong</option></select>
+      </div>
+      <div id="registerWrap">
+        <label for="register">Register</label>
+        <select id="register"><option value="neutral">Neutral</option><option value="spoken">Spoken</option><option value="formal">Formal</option></select>
+      </div>
+      <div id="wordsWrap">
+        <label for="words" id="wordLabel">Word target · optional</label>
+        <input id="words" type="text" placeholder="150 or 120-160" maxlength="15">
+      </div>
+    </div>
+    <p class="small" id="explain"></p>
+    <details id="more">
+      <summary>Protected phrases and reference texts</summary>
+      <div class="fields">
+        <div class="wide">
+          <label for="locks">Keep these phrases unchanged · one exact phrase per line</label>
+          <textarea id="locks" rows="2" placeholder="West Lake" spellcheck="false"></textarea>
+        </div>
+      </div>
+    </details>
+    <div id="options" class="fields">
+      <div id="sampleWrap">
+        <label for="sample" id="sampleLabel">Writing sample</label>
+        <textarea id="sample" rows="3" placeholder="Paste an authorized writing sample…" spellcheck="false"></textarea>
+        <label class="check" id="permission"><input id="consent" type="checkbox">I have permission to use this writing sample for voice adaptation.</label>
+      </div>
+      <div id="compareWrap">
+        <label for="compare" id="compareLabel">Second text</label>
+        <textarea id="compare" rows="3" placeholder="Paste the other text here…" spellcheck="false"></textarea>
+      </div>
+    </div>
+  </section>
+  <div class="desk">
+    <section class="pane" aria-labelledby="sourceLabel">
+      <div class="flex split bar">
+        <h2><label for="text" id="sourceLabel">Original</label></h2>
+        <span id="count" class="small"></span>
+      </div>
+      <textarea id="text" class="text" required spellcheck="false" rows="7" placeholder="Start writing or paste a draft here…"></textarea>
+      <div class="paneFoot flex split">
+        <button id="sampleButton" class="link" type="button">Try an example</button>
+        <button id="run" class="primary" type="submit"><span id="runLabel">Revise prose</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <button id="cancel" type="button" hidden>Stop waiting</button>
+      </div>
+    </section>
+    <section id="review" class="pane" aria-labelledby="resultLabel" tabindex="-1">
+      <div class="flex split bar">
+        <h2 id="resultLabel">Proposal</h2>
+        <span id="badge"></span>
+      </div>
+      <div id="result">
+        <div id="blank">
+          <svg viewBox="0 0 144 92" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 79c24-8 34 7 53 1s33 4 64-2" opacity=".35"/>
+            <g transform="rotate(-9 70 48)"><rect x="44" y="12" width="49" height="63" rx="3" fill="#e4efe8"/><path d="M54 24h17m-17 9h29m-29 8h29m-29 8h16"/></g>
+            <path fill="#fffefa" d="m70 66 4-13 40-40a4 4 0 0 1 6 0l3 3a4 4 0 0 1 0 6L83 62Z"/>
+            <path d="m74 53 9 9m25-43 9 9M58 66l9-4m-9 4-10-1" />
+            <path stroke="#975224" d="M22 31h10m-5-5v10m85 21h14m-7-7v14"/>
+          </svg>
+          <p id="blankTitle">Your second draft goes here</p>
+          <small id="blankHint">Review each change alongside your original.</small>
+        </div>
+        <p id="notice" role="status" hidden></p>
+        <div id="output" class="text" tabindex="0" hidden></div>
+        <dl id="metrics" hidden></dl>
+      </div>
+      <div class="paneFoot" id="actions" hidden>
+        <div class="flex">
+          <button type="button" id="copy">Copy</button>
+          <button type="button" id="download">Download</button>
+          <span class="small" id="copyStatus" role="status"></span>
+        </div>
+        <details id="report"><summary>Full JSON report</summary><pre id="json" tabindex="0"></pre></details>
+      </div>
+    </section>
+  </div>
+</form>
+<noscript>Enable JavaScript to run the local editor.</noscript>
+</main>
+<footer class="wrap flex split">
+  <span class="small">Antonio T. Smith Jr. · Density6 LLC</span>
+  <span class="small">Local session · Save your work before closing this page.</span>
+</footer>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const tasks = {
+  revise: ['Revise prose','Adjust wording, contractions and length. Set an exact word count or a range, or leave it open.'],
+  restructure: ['Reorder paragraphs','Review a different order for your paragraphs. Separate paragraphs with blank lines.'],
+  paraphrase: ['Paraphrase','Use the local language model to rephrase your draft. Check the result for changes in meaning.'],
+  expand: ['Expand draft','Expand purpose clauses or contractions, then try the optional local writer if needed. Use an exact count. Verify every new detail.'],
+  voice: ['Adapt voice','Use a writing sample and the local language model. Review cadence, facts and attribution.'],
+  compare: ['Compare texts','Check shared language against a second text. Leave it blank to search your own indexed corpus.'],
+  evaluate: ['Evaluate candidate','Compare drafts of at least 20 words each with your locally trained classifier. Scores reflect its training examples and cannot establish authorship.'],
+  optimize: ['Select revision','Score line edits against your own examples and keep the lowest. With a local writer, whole rewrites compete too and can take a minute or more. Use at least 20 words. Scores cannot establish authorship.'],
+  comments: ['Review comments','Edit Python comments while checking for changes to the syntax tree and code tokens.'],
+  math: ['Check arithmetic','Enter one arithmetic expression or surround each expression in your text with dollar signs.']
+};
+const examples = {
+  revise:'In order to reach West Lake, we are taking the early train. We will arrive prior to noon.',
+  restructure:'Finally, send a copy to the team.\n\nFirst, gather the notes from the workshop.\n\nNext, sort them by topic.',
+  paraphrase:'The last train leaves at dusk. Allow enough time to cross the bridge on foot.',
+  expand:'A small garden opened behind the library. Neighbors meet there every weekend to share seeds.',
+  voice:'We are inviting everyone to join the walk along the river this weekend.',
+  compare:'The last train leaves at dusk. The station closes an hour later.',
+  evaluate:'In order to open the hall, we are waiting for the caretaker. She has the only key to the side entrance.',
+  optimize:'In order to reach the depot, we are taking the first train. We will meet you at the station prior to sunrise.',
+  comments:'# In order to check the count, utilize len.\ncount = len(items)\n',
+  math:'(18 + 6) / 4'
+};
+const form = el('editor');
+const value = id => el(id).value;
+const show = (id,on) => { el(id).hidden = !on; };
+const write = (id,text) => { el(id).textContent = text; };
+const fields = ['words','sample','compare','locks','consent'];
+const saved = new Map();
+let mode = '', active = null, payload = '', hasDraft = false;
+function resetResult(){
+  if(active) active.abort();
+  active = null;
+  payload = '';
+  for(const id of ['actions','output','notice','metrics','cancel']) show(id,false);
+  for(const id of ['output','metrics','json','badge','copyStatus']) write(id,'');
+  show('blank',true);
+  el('run').disabled = false;
+  el('report').open = false;
+  el('review').setAttribute('aria-busy','false');
+  write('runLabel',tasks[mode][0]);
+  write('count',value('text').length.toLocaleString() + ' characters');
+  show('sampleButton',!value('text'));
+}
+function changeTask(){
+  if(mode) saved.set(mode, fields.map(value));
+  mode = value('task');
+  fields.forEach((id,i)=>{if(id!=='consent') el(id).value=saved.get(mode)?.[i] || '';});
+  el('consent').checked = false;
+  const revise = mode==='revise', voice = mode==='voice', expand = mode==='expand';
+  const compare = mode==='compare', evaluate = mode==='evaluate';
+  const analysis = compare || evaluate || mode==='math';
+  const locks = !analysis && mode!=='comments';
+  show('levelWrap',revise);
+  show('registerWrap',revise);
+  show('wordsWrap',locks && mode!=='restructure');
+  show('more',locks);
+  el('more').open=false;
+  const exact=expand || voice || mode==='paraphrase';
+  write('wordLabel',expand?'Exact word target':'Word target · optional');
+  el('words').required=expand;
+  el('words').pattern=exact?'[1-9][0-9]*':'[1-9][0-9]*(-[1-9][0-9]*)?';
+  el('words').placeholder=exact?'Enter a whole number':'150 or 120-160';
+  write('explain',tasks[mode][1]);
+  write('sourceLabel',mode==='comments'?'Python source':mode==='math'?'Expression':'Original');
+  el('text').classList.toggle('code',mode==='comments'||mode==='math');
+  el('text').placeholder=mode==='comments'?'Paste Python code here…':mode==='math'?'Enter an expression…':'Start writing or paste a draft here…';
+  write('resultLabel',analysis?'Results':'Proposal');
+  write('blankTitle',analysis?'Your results will appear here':'Your second draft goes here');
+  write('blankHint',analysis?'Run the check to inspect the findings.':'Review each change alongside your original.');
+  write('sampleLabel',voice?'Writing sample':'Writing sample · optional');
+  write('compareLabel',evaluate?'Candidate draft':'Second text · optional');
+  show('permission',voice);
+  show('sampleWrap',voice || revise);
+  show('compareWrap',compare || evaluate || revise);
+  show('options',voice || compare || evaluate || revise);
+  el('sample').required=el('consent').required=voice;
+  el('compare').required=evaluate;
+  el('more').querySelector('summary').textContent=revise?'Protected phrases and reference texts':'Protected phrases';
+  (revise?el('more'):el('options').closest('section')).append(el('options'));
+  resetResult();
+}
+function notify(message,error=false){
+  show('notice',true);
+  el('notice').classList.toggle('error',error);
+  write('notice',message);
+}
+function metric(name,data){
+  if(data===undefined || data===null) return;
+  const row=document.createElement('div');
+  for(const [tag,content] of [['dt',name],['dd',data]]){
+    const node=document.createElement(tag);
+    node.textContent=content;
+    row.append(node);
+  }
+  el('metrics').append(row);
+  show('metrics',true);
+}
+function display(report){
+  hasDraft=typeof report.draft==='string';
+  write('badge',report.status);
+  show('notice',false);
+  if(hasDraft){
+    write('output',report.draft);
+    show('output',true);
+    el('output').classList.toggle('code',mode==='comments');
+  }
+  const refused=report.rewrites_refused || [];
+  if(report.status==='UNCHANGED') notify('No changes were proposed.');
+  if(refused.length) notify((report.status==='UNCHANGED'?'No changes were proposed. ':'') +
+    refused.length+' of '+(refused.length+report.rewrites_accepted)+' rewrites refused. '+refused[0]);
+  for(const [key,title] of [['words','Words'],['mean_words','Words per sentence'],['spread','Sentence length spread']]){
+    if(report.before?.[key]!=null && report.after?.[key]!=null){
+      metric(title,report.before[key]+' → '+report.after[key]);
+    }
+  }
+  if(Array.isArray(report.edits)) metric('Edits',report.edits.length);
+  for(const match of report.matches || []) metric(match.document,match.shared_sequences+' shared sequences');
+  for(const item of report.expressions || []) metric(item.expression,item.result);
+  for(const [key,data] of Object.entries(report)){
+    if(['status','draft','text','sample','compare'].includes(key)||key.includes('sha256')) continue;
+    if(['number','boolean','string'].includes(typeof data)) metric(key.replaceAll('_',' '),data);
+    else if(!hasDraft && data && typeof data==='object' && !Array.isArray(data)){
+      for(const [sub,entry] of Object.entries(data)){
+        if(['number','boolean','string'].includes(typeof entry)) metric((key+' · '+sub).replaceAll('_',' '),entry);
+      }
+    }
+  }
+  const json=JSON.stringify(report,null,2);
+  payload=hasDraft?report.draft:json;
+  write('json',json);
+  write('copy',hasDraft?'Copy draft':'Copy report');
+  write('download',hasDraft?'Download draft':'Download report');
+  show('actions',true);
+  if(!hasDraft && el('metrics').hidden){
+    notify('Review the full report below.');
+    el('report').open=true;
+  }
+}
+el('sampleButton').onclick=()=>{
+  if(value('text')) return;
+  el('text').value=examples[mode];
+  if(mode==='voice' && !value('sample')) el('sample').value='The gate clicked shut. Then came the rain. I stood on the step and waited. Funny how a quiet street can sound like a whole city when you stand still long enough to listen.';
+  if(mode==='evaluate' && !value('compare')) el('compare').value='We need the caretaker to open the hall. We are waiting for her because she has the only key to the side entrance.';
+  if(mode==='compare' && !value('compare')) el('compare').value='The last train leaves at dusk. Buy tickets at the station.';
+  if(mode==='expand' && !value('words')) el('words').value='21';
+  resetResult();
+  el('text').focus();
+};
+el('task').onchange=changeTask;
+form.oninput=event=>{
+  if(event.target===el('task')) return;
+  if(event.target===el('sample')) el('consent').checked=false;
+  resetResult();
+};
+el('cancel').onclick=()=>{
+  resetResult();
+  notify('Stopped waiting. Local processing may continue.');
+  el('run').focus();
+};
+form.onsubmit=async event=>{
+  event.preventDefault();
+  if(active) return;
+  resetResult();
+  const controller=new AbortController();
+  active=controller;
+  el('run').disabled=true;
+  show('cancel',true);
+  show('blank',false);
+  write('runLabel','Working…');
+  notify('Processing on this device…');
+  el('review').setAttribute('aria-busy','true');
+  const body={action:mode,text:value('text'),sample:value('sample'),compare:value('compare'),words:value('words'),
+    locks:value('locks').split('\n').filter(line=>line.trim()),register:mode==='revise'?value('register'):'neutral',
+    level:mode==='revise'?value('level'):'standard',consent:el('consent').checked};
+  try{
+    const response=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json','X-WI-Studio':'1'},
+      body:JSON.stringify(body),signal:controller.signal,redirect:'error'});
+    const report=await response.json();
+    if(active!==controller) return;
+    if(!response.ok || !['REVIEW','UNCHANGED'].includes(report.status)){
+      write('badge','HOLD');
+      notify(report.reason || 'The studio could not complete this task. Check your inputs and try again.',true);
+    }else display(report);
+  }catch(error){
+    if(active!==controller) return;
+    write('badge','HOLD');
+    notify('The local studio did not return a usable response. Check that the server is running, then retry.',true);
+  }finally{
+    if(active===controller){
+      active=null;
+      el('run').disabled=false;
+      show('cancel',false);
+      el('review').setAttribute('aria-busy','false');
+      write('runLabel',tasks[mode][0]);
+      el('review').focus();
+    }
+  }
+};
+el('copy').onclick=async()=>{
+  const content=payload;
+  try{
+    await navigator.clipboard.writeText(content);
+    if(content===payload) write('copyStatus','Copied');
+  }catch{
+    if(content===payload) write('copyStatus','Clipboard unavailable. Download the file instead.');
+  }
+};
+el('download').onclick=()=>{
+  const file=new Blob([payload],{type:hasDraft?'text/plain;charset=utf-8':'application/json'});
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(file);
+  link.download='writing-'+mode+(hasDraft?'.txt':'.json');
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+changeTask();
+</script>
+</body>
+</html>

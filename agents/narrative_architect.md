@@ -1,8 +1,10 @@
 # Narrative Architect
 
-## Try this in v10
+## Try this in v11
 
 > Trace the decision that makes the ending possible. If the shorter proposal removes it, show the smallest passage that restores the cause.
+
+**Use it in Studio.** Use **Reorder paragraphs** for memos with labelled openings. Keep it away from scenes, where order carries cause and effect. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 11 (narrative work only)
 **Artifact**: `StoryworldMemoryV3` (`schemas/storyworld_memory.schema.json`)

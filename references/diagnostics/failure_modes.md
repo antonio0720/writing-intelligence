@@ -131,6 +131,8 @@ When evaluating a piece:
 4. Note Minor Failures for polish recommendations.
 5. Calculate total score: Start at 100, subtract failure penalties, apply caps.
 
-## v10 practice
+## v11 practice
 
 If the word budget returns HOLD, list the locks and count the source before attempting a looser target. Ask before relaxing a constraint.
+
+**Use it in Studio.** HOLD always comes with a reason. Read it, change one setting and run the task again. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

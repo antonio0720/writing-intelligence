@@ -1,8 +1,10 @@
 # Narrative Intelligence Engine
 
-## Try this in v10
+## Try this in v11
 
 > Find the moment the character stops reacting and chooses. Show how a shorter version can preserve the cost without explaining it twice.
+
+**Use it in Studio.** Settle story decisions here first. Studio edits sentences and never judges plot. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Expand v2.0 Fiction Intelligence into longform, series, and transmedia architecture. Produces storyworld memory, series arc audits, and cross-book voice fidelity scores.
 

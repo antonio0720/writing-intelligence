@@ -453,6 +453,8 @@ Read next:
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
-Check the revision command and its companion module against plans/v10.manifest.yaml.
+Check the revision command and its companion module against plans/v11.manifest.yaml.
+
+**Use it in Studio.** The v11 manifest lists the Studio commands and the files they need. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

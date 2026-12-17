@@ -1,6 +1,6 @@
 # Writing Intelligence v3.0 — REST API Specification (Draft)
 
-**v10 client guidance.** Revision is available through the [local CLI](../INSTALL.md). There is no revision HTTP route in this specification. Keep the source and sample on the authorized machine. Handle HOLD separately from transport failures.
+**v11 client guidance.** Revision is available through the [local CLI](../INSTALL.md). There is no revision HTTP route in this specification. Keep the source and sample on the authorized machine. Handle HOLD separately from transport failures.
 
 **Status**: Draft. Reference implementation ships in v3.1.
 
@@ -209,6 +209,8 @@ GET /compile/stream/{task_id}
 ```
 
 Emits one event per pass completion with the artifact.
+
+**Use it in Studio.** Studio's local address is for its own browser tab and is not a public API. Automate with `python3 -m studio` instead. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

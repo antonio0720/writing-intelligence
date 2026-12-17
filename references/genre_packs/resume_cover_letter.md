@@ -1,9 +1,10 @@
 # Genre Pack — Resume / Cover Letter
 
-## Try this in v10
+## Try this in v11
 
 > Tighten these three bullets for the operations role. Keep my job titles and dates exact. Distinguish my own work from team outcomes and leave missing metrics blank.
 
+**Use it in Studio.** Use **Compare texts** with the job posting to see which of its phrases you echo. Then set a word range in **Revise prose** so the letter fits one page. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

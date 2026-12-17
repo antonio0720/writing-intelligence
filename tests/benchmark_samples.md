@@ -140,3 +140,5 @@ Take any output from the compiler and verify, as a reader would:
 AI-detector scores are not a criterion here or anywhere in Writing
 Intelligence. A detector result may be archived as an external observation
 only (`tests/detector_benchmark_suite.md`).
+
+**Use it in Studio.** Paste a sample into **Revise prose** to compare its counts before and after. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

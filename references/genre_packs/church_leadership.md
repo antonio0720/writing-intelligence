@@ -1,9 +1,10 @@
 # Genre Pack — Church Leadership
 
-## Try this in v10
+## Try this in v11
 
 > Draft a Sunday announcement about the new meal rotation. Lead with who needs help, keep recipients anonymous and close with the signup deadline.
 
+**Use it in Studio.** Open **Revise prose**, choose Spoken, and lock the scripture reference and any name being honoured. Read the proposal aloud before you accept it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

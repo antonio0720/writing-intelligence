@@ -6,6 +6,8 @@ A reinterpretation does not rewrite decision-time truth. `interpretations[]` are
 
 A major twist lists earlier necessary events; an opponent's guaranteed result requires counterfactual alternatives. A substitute goal names its predecessor and the causal event that made the old target no longer controlling. Dangling substitutions or goal cycles must be rejected. This suite has no proof of thematic payoff absent manuscript evidence and readers.
 
-## Using v10
+## Using v11
 
 Compare the order of reversals after tightening the scene transitions.
+
+**Use it in Studio.** Revise one sequence at a time and recheck what changed hands at its end. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

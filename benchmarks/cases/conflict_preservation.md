@@ -210,3 +210,5 @@ None. This is a runtime-correctness case and is not scored.
 - **Kind inference from prose.** A future classifier that reads digits out of `text` would make CONF-02 report `Quantity`. That is a regression even though it looks like an improvement: it means the delta classifier is guessing rather than comparing typed fields, and the guess would drive an authority requirement.
 - **Silent clean merges.** Any change to branch or ref handling that makes divergence harder to construct turns CONF-01 into CONF-03 without failing anything. The twin is the only defence.
 - **Resolution without attribution.** A convenience flag that resolves conflicts without an actor would pass CONF-01 through CONF-03 and break the record.
+
+**Use it in Studio.** A Studio rewrite must not settle the conflict. Lock both figures. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

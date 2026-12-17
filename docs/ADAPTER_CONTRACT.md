@@ -1,6 +1,6 @@
 # Canonical Graph Adapter Contract — Strict Read-Only Boundary
 
-**v10 integration.** A revision report refers to one exact source. Verify its digest before presenting character offsets. Keep proposals outside the graph until the writer chooses a candidate. Recompute anchors and impact for that candidate. The read-only adapter has no review authority.
+**v11 integration.** A revision report refers to one exact source. Verify its digest before presenting character offsets. Keep proposals outside the graph until the writer chooses a candidate. Recompute anchors and impact for that candidate. The read-only adapter has no review authority.
 
 ## Current technical fact
 
@@ -75,3 +75,5 @@ The adapter described above is a read-only export boundary, and v9 adds a second
 - A detector score is never an adapter input, gate or output field (WI9-H).
 
 The existing non-goals stand: the arc adapter is still not implemented, and nothing here makes a v9 verdict a canonical state change.
+
+**Use it in Studio.** Run `python3 -m studio revise draft.txt` from an adapter. It prints JSON. Exit code 0 means a result, 2 means bad arguments and 3 means HOLD. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

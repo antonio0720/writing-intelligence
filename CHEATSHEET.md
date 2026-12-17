@@ -1,4 +1,14 @@
-# Writing Intelligence v10 — Cheatsheet
+# Writing Intelligence v11 — Cheatsheet
+
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
 
 ## Starter prompts
 
@@ -10,12 +20,12 @@
 
 For a quick check, ask for nine words including the citation in “In order to help, we are visiting West Lake [12].” Choose spoken register and lock “West Lake” and “[12]”. Expect “In order to help, we're visiting West Lake [12].”
 
-[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v10.0.0/START_HERE.md)
+[More prompts for business, research, fiction and speeches](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/START_HERE.md)
 
 
 One page. Depth: [`USER_GUIDE.md`](USER_GUIDE.md) · [`SKILL.md`](SKILL.md) · [`references/v6/`](references/v6/CONSTITUTION.md) · [`references/v5/`](references/v5/CONSTITUTION.md) · v8: [`references/v8/README.md`](references/v8/README.md) · v9: [`references/v9/README.md`](references/v9/README.md) · install: [`docs/INSTALL.md`](docs/INSTALL.md)
 
-**Free. MIT. Forever.** — Antonio T. Smith Jr. / Density6 LLC · v10.0.0
+**Free. MIT. Forever.** — Antonio T. Smith Jr. / Density6 LLC · v11.0.0
 
 ---
 
@@ -165,7 +175,7 @@ Executable today: B, C, D, E, F, G (claim atoms), H, I, K, L (bundles), **M, N, 
 
 ## Install — one line per surface
 
-**Four bundles.** Upload Runtime (200 files), Craft (86), Story (184) and Authorship (71) separately. Both Runtime and Authorship include v10 revision. A clone gets you all four.
+**Four bundles.** Upload Runtime (200 files), Craft (86), Story (184) and Authorship (71) separately. Both Runtime and Authorship include v11 revision. A clone gets you all four.
 
 ```bash
 # Claude Code / terminal agent — user-scoped skill (everything, one clone)
@@ -180,7 +190,7 @@ curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main
 # ...then the craft and story bundles, uploaded the same way:
 curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/writing-intelligence-craft.skill
 curl -LO https://raw.githubusercontent.com/antonio0720/writing-intelligence/main/writing-intelligence-story.skill
-# Authorship with v10 revision
+# Authorship with v11 revision
 curl -LO https://github.com/antonio0720/writing-intelligence/releases/latest/download/writing-intelligence-authorship.skill
 # pinned versions with checksums: https://github.com/antonio0720/writing-intelligence/releases/latest
 

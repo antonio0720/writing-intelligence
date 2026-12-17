@@ -8,6 +8,8 @@ Use consented, appropriately supervised and privacy-protective feedback. Record 
 
 No real reader feedback is supplied in this package. The benchmark cases measure structural refusal, not reading enjoyment. Young-author satisfaction must be solicited without requiring identity disclosure to a public endpoint.
 
-## Using v10
+## Using v11
 
 Blind the order of the two drafts. Record comprehension separately from preference.
+
+**Use it in Studio.** Show readers the original and the Studio draft unlabelled and in random order. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

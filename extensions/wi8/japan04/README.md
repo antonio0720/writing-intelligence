@@ -1,7 +1,8 @@
 # Writing Intelligence v8 — Japan Story OS (Independent ZIP #4)
 
-**Using this in v10.** Install Story for these checks. Use Runtime for revision, then recheck the scene against the original story projection. The package history below describes the earlier independent archive.
+**Using this in v11.** Install Story for these checks. Use Runtime for revision, then recheck the scene against the original story projection. The package history below describes the earlier independent archive.
 
+**Use it in Studio.** Lock names, honorifics, place names and romanization, one per line, before using **Revise prose** on narration. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Product claim:** A locally executable, offline *projection and draft studio*, with reusable Japan-focused research/fiction contracts. **NOT** a fully shipped v8 feature, real-world culture verification, guardian authentication, source ingestion engine, manuscript generator, manga renderer, publishing integration, or canonical graph runtime. **GitHub is unchanged.**
 

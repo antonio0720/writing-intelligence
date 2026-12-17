@@ -231,6 +231,8 @@ Output NO report when:
 - User asks for a specific transformation (compress, transfer, etc.)
 - User is in drafting mode and hasn't asked for evaluation
 
-## v10 practice
+## v11 practice
 
 Report the register, requested budget, measured count and any HOLD separately from editorial judgments.
+
+**Use it in Studio.** Attach the Studio JSON report to this diagnostic. It records each edit, the counts and both fingerprints. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

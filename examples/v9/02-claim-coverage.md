@@ -68,6 +68,8 @@ returns `HOLD` (exit **3**) with, among others, `DECISION_REQUIRED` and `AUTHORI
 
 Back to [`README.md`](README.md).
 
-## Try this in v10
+## Try this in v11
 
 > After shortening the draft, show which claims lost their anchors.
+
+**Use it in Studio.** Recheck claim coverage whenever the Studio report lists new terms. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

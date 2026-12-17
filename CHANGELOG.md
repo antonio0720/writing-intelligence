@@ -7,6 +7,12 @@ Semantic versioning per `governance/VERSIONING.md`.
 
 ---
 
+## [11.0.0] — 2026-12-16 — Studio
+
+Added the standalone [browser editor and CLI](studio/README.md), local comparison collections, optional on-device model integration, paragraph ordering, constrained expansion, Python comment revision and arithmetic review. Studio and both skill CLIs use one revision engine.
+
+Select a revision scores line edits and, with a local writer, up to three checked whole rewrites. Rewrites that change a number, quotation, citation, URL, negation count or protected phrase are refused. Added Studio starter prompts and brought the supporting guides forward to v11.
+
 ## [10.0.0] — 2026-12-16 — Revision under constraints
 
 Added offline `wi revise` to the runtime and authorship bundles. It proposes English edits under word budgets and literal locks, reports cadence and lexical overlap, and refuses unreachable counts. The build checks v9 and v10 alongside earlier suites.

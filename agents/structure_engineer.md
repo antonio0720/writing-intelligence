@@ -1,8 +1,10 @@
 # Structure Engineer
 
-## Try this in v10
+## Try this in v11
 
 > Map each paragraph to a reader question. Merge duplicate answers, keep prerequisites ahead of instructions and show the resulting word budget by section.
+
+**Use it in Studio.** Run **Reorder paragraphs** for a first pass and read `paragraph_order` in the report to see exactly what moved. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 4
 **Artifact**: `ArchitectureGraphV3` (`schemas/architecture_graph.schema.json`)

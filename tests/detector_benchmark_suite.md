@@ -40,3 +40,5 @@ Writing quality is judged by people, against the author's own material:
 
 The editorial adversarial cases in [`adversarial_cases.md`](adversarial_cases.md)
 attack a draft the way a hard reader would; none of them reads a detector.
+
+**Use it in Studio.** Studio's local score is not a detector result. Report it separately with the sizes of both folders. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

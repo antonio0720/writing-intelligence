@@ -723,3 +723,5 @@ A future author/evaluator should generate real manuscript passages for each pair
 **Expected mechanism:** `process.release`; class `process`; no inferred pass solely from absence of a signal.
 
 **Canonical owner:** `references/diagnostics/scorecard.md`.
+
+**Use it in Studio.** Studio does not run these fiction checks. Use it only for line edits after they pass. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

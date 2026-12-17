@@ -1,8 +1,10 @@
 # Domain Pack Guide
 
-## v10 pack authoring
+## v11 pack authoring
 
 Give each pack a protected-terms example, an editing boundary and a failure case. For a public notice try “Keep ‘within 30 days’ verbatim. Shorten the lead for a general audience. Flag changes to legal duties for my review.” Pass the phrase to `wi revise` with `--lock "within 30 days"`. Test a missing phrase and an impossible word count. Both must return HOLD. Store approved terminology in the pack and keep private drafts out of fixtures.
+
+**Use it in Studio.** Test a new pack's advice against **Revise prose** in all three registers. Document any phrase your domain must lock. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 How to build a new genre pack that meets the v3.0 standard.
 

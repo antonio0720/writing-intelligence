@@ -1,9 +1,10 @@
 # Fiction Arc and Ending Addendum — proposed for v8
 
-## Try this in v10
+## Try this in v11
 
 > Trim the final chapter by one page. Trace the promise, the costly choice and its consequence through both versions. Restore any setup the payoff now lacks.
 
+**Use it in Studio.** Finish the arc checks first. Then trim the scene in **Revise prose** on Light, locking the line where the character chooses. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 The conscious external want and the inferred inner need are two distinguishable pressures. They may reinforce, conflict, change or remain unresolved. The author declares a character interpretation; readers may disagree. A four-quadrant ending frame is useful only when the writer intends a terminal binary want/need resolution, and even then it is just one analytical view.
 

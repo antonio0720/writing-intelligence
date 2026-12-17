@@ -192,38 +192,45 @@ def configure(parser):
     parser.set_defaults(func=run)
 
 
+def propose(text, level="standard", register="neutral", words=None, locks=()):
+    """One proposal engine shared by the standalone CLI and Studio."""
+    before = profile(text)
+    low, high = 0, 2000000
+    if words is not None:
+        if not re.fullmatch(r"[0-9]{1,7}(-[0-9]{1,7})?", words):
+            raise ValueError("Expected N or MIN-MAX")
+        bounds = list(map(int, words.split("-")))
+        low, high = bounds[0], bounds[-1]
+        if not 0 < low <= high:
+            raise ValueError("Invalid word range")
+    mask, citations = protection(text, locks)
+    options = list(candidates(text, mask, level, register))
+    if len(options) > 10000:
+        raise ValueError("More than 10000 suggestions. Review in sections.")
+    edits = select(options, before["words"], low, high)
+    if edits is None:
+        raise ValueError("Word budget unreachable with available edits and locks")
+    chunks, cursor = [], 0
+    for e in edits:
+        chunks.extend([text[cursor:e["start"]], e["replacement"]])
+        cursor = e["end"]
+    draft = "".join(chunks) + text[cursor:]
+    after = profile(draft)
+    if not low <= after["words"] <= high:
+        raise ValueError("Final word count outside budget")
+    report = dict(status="REVIEW" if edits else "UNCHANGED", draft=draft,
+                  source_sha256=hashlib.sha256(text.encode()).hexdigest(),
+                  draft_sha256=hashlib.sha256(draft.encode()).hexdigest(),
+                  before=before, after=after, edits=edits, citation_spans=citations,
+                  totals=Counter(e["category"] for e in edits))
+    return report
+
+
 def run(args):
     try:
         text = load(args.draft)
-        before = profile(text)
-        low, high = 0, 2000000
-        if args.words is not None:
-            if not re.fullmatch(r"[0-9]{1,7}(-[0-9]{1,7})?", args.words):
-                raise ValueError("Expected N or MIN-MAX")
-            bounds = list(map(int, args.words.split("-")))
-            low, high = bounds[0], bounds[-1]
-            if not 0 < low <= high:
-                raise ValueError("Invalid word range")
-        mask, citations = protection(text, args.lock)
-        options = list(candidates(text, mask, args.level, args.register))
-        if len(options) > 10000:
-            raise ValueError("More than 10000 suggestions. Review in sections.")
-        edits = select(options, before["words"], low, high)
-        if edits is None:
-            raise ValueError("Word budget unreachable with available edits and locks")
-        chunks, cursor = [], 0
-        for e in edits:
-            chunks.extend([text[cursor:e["start"]], e["replacement"]])
-            cursor = e["end"]
-        draft = "".join(chunks) + text[cursor:]
-        after = profile(draft)
-        if not low <= after["words"] <= high:
-            raise ValueError("Final word count outside budget")
-        report = dict(status="REVIEW" if edits else "UNCHANGED", draft=draft,
-                      source_sha256=hashlib.sha256(text.encode()).hexdigest(),
-                      draft_sha256=hashlib.sha256(draft.encode()).hexdigest(),
-                      before=before, after=after, edits=edits, citation_spans=citations,
-                      totals=Counter(e["category"] for e in edits))
+        report = propose(text, args.level, args.register, args.words, args.lock)
+        draft = report["draft"]
         if args.sample:
             report["sample"] = profile(load(args.sample))
             if report["sample"]["sentence_units"] < 3:

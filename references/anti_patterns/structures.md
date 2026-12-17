@@ -132,6 +132,8 @@ Detection: Rewrite the sentence in plain language. If the plain version says exa
 
 Fix: Default to the plainest structure that preserves meaning. Complexity should come from the idea, not the syntax.
 
-## v10 practice
+## v11 practice
 
 Find the paragraph that repeats the previous argument. Show me a shorter order without losing the concession.
+
+**Use it in Studio.** Whole-sentence patterns need **Paraphrase** with a local writer, or your own rewrite. **Revise prose** changes phrases only. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

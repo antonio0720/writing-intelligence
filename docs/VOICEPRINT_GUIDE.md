@@ -1,8 +1,20 @@
 # Voiceprint Guide
 
-## v10 sample comparison
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
+## v11 sample comparison
 
 > Compare this draft with my own sample. Show where sentence length and contraction use differ. Suggest one change I can read aloud. Keep people, numbers and claims from the sample out of the draft.
+
+**Use it in Studio.** Measure samples in **Revise prose**. Then launch with `--apple` or `--writer PATH` to test **Adapt to a voice**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 Run `python3 scripts/wi.py revise draft.txt --sample sample.txt --compare source.txt`. Use only authorized material. Read `before`, `after` and `sample` side by side. The spread is the population standard deviation of sentence-unit lengths. Fewer than three sample units trigger a warning. The sample supplies measurements only. The separate comparison file produces vocabulary overlap and shared five-word sequences. Neither measure identifies an author. Keep overlap examples private.
 

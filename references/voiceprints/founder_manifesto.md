@@ -1,9 +1,10 @@
 # Voiceprint: Founder Manifesto
 
-## Try this in v10
+## Try this in v11
 
 > Shape this into a founder letter. Keep the specific decision I made and its cost. Mark any personal story that lacks support in my notes.
 
+**Use it in Studio.** Use Strong to turn phrases such as “make a decision” into “decide”. Lock the one sentence people should repeat. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Identity
 

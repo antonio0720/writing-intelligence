@@ -1,6 +1,6 @@
 # Versioning — Writing Intelligence
 
-For v10, compare `python3 scripts/wi.py --version`, `plans/v10.manifest.yaml`, all four SKILL stamps and the changelog. Prior schema numbers, API versions and historical receipts keep their original values.
+For v11, compare `python3 scripts/wi.py --version`, `plans/v11.manifest.yaml`, all four SKILL stamps and the changelog. Prior schema numbers, API versions and historical receipts keep their original values.
 
 
 Writing Intelligence follows [Semantic Versioning](https://semver.org/) (MAJOR.MINOR.PATCH).
@@ -223,12 +223,12 @@ use, because a pre-release artifact is still an artifact somebody may verify a y
 
 ## Skill Bundle Version Alignment
 
-Writing Intelligence 10.0.0 ships in four bundles with one release version.
+Writing Intelligence 11.0.0 ships in four bundles with one release version.
 
 - `writing-intelligence.skill` — the runtime
 - `writing-intelligence-craft.skill` — the craft library
 - `writing-intelligence-story.skill` — v8 Story Intelligence (`packs/story/SKILL.md`)
-- `writing-intelligence-authorship.skill` — authorship, meaning review, venue checks and v10 revision
+- `writing-intelligence-authorship.skill` — authorship, meaning review, venue checks and v11 revision
 
 `SKILL.md` carries the version stamp, and `scripts/build-skill.sh` refuses to build unless
 the CLI version, the `SKILL.md` stamp and the `CHANGELOG.md` heading are one number.
@@ -291,3 +291,5 @@ carries the promise that a reader with the file and a Python interpreter can ver
 offline, with no model and no prior knowledge of the project. That promise has no expiry
 date in it, so no release may introduce one. `references/v6/BUILD_MANIFEST.md` §8 states
 the same rule as release-candidate requirement J.
+
+**Use it in Studio.** `python3 -m studio serve` prints its version at launch. It must match the release tag. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

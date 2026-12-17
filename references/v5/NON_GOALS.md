@@ -274,6 +274,8 @@ Read next:
 - [`../v4/NON_GOALS.md`](../v4/NON_GOALS.md) — the v4 originals
 - [`../../README.md`](../../README.md) — the project
 
-## Applying this in v10
+## Applying this in v11
 
 A feasible edit certifies neither authorship nor factual accuracy. Explain what remains for the reader to check.
+
+**Use it in Studio.** Studio's pattern score describes your own two folders. It is not proof of who wrote a text. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,9 +1,10 @@
 # Voiceprint: Literary Recursive
 
-## Try this in v10
+## Try this in v11
 
 > Let the opening image return in the last paragraph with a changed meaning. Preserve the long middle sentence if the return depends on its rhythm.
 
+**Use it in Studio.** Use Light only. Strong edits flatten deliberate repetition. Lock the phrase that returns. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Identity
 

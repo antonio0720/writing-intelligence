@@ -1,9 +1,10 @@
 # Voiceprint: Sovereign Commander
 
-## Try this in v10
+## Try this in v11
 
 > Tighten these instructions into a decision, an owner and a deadline. Keep the chain of approval explicit and flag any order beyond the speaker's authority.
 
+**Use it in Studio.** Use Strong and aim for a lower words-per-sentence figure. Lock the order itself so its wording stays exact. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Identity
 

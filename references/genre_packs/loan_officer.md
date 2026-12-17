@@ -1,9 +1,10 @@
 # Genre Pack — Loan Officer / Banking Communication
 
-## Try this in v10
+## Try this in v11
 
 > Rewrite this explanation for a first-time borrower. Preserve rate, APR, dates and conditions. Mark estimates clearly and flag anything that sounds like a guarantee.
 
+**Use it in Studio.** Lock the rate, the term and the required disclosure. Check payment arithmetic in **Math expression**, which returns exact fractions. Use **Revise prose** on Spoken for the explanation around them. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

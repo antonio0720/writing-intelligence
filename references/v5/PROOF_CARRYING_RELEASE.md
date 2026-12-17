@@ -487,6 +487,8 @@ Two of those rows are honest today rather than aspirational, and they are worth 
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Rebuild release evidence after changing a draft. An earlier receipt covers the earlier bytes.
+
+**Use it in Studio.** Finish wording in Studio before building the release proof. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

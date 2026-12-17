@@ -738,6 +738,8 @@ into machinery that already runs.
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Use the proposal as an input to review. Re-run the applicable craft and evidence passes.
+
+**Use it in Studio.** Studio works on text and does not compile meaning. Use both in that order. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

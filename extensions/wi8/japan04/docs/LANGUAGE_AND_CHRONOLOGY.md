@@ -16,6 +16,8 @@ Honorifics are relational actions, not universal rank labels. `-san` to bare sur
 
 A named Tokyo station is not an Osaka district. Travel claims require sources or declared fictional mechanisms. `scene_travel()` checks *declared adjacency only*; it does not query maps, paths, platforms, schedules, walking speed, terrain or transfer conditions. An invented district must live in a named fictional world and its relation to real geography be apparent to readers. Okinawa/Naha and northern Ainu communities have histories and contemporary identities that should not be treated as Kyoto variants.
 
-## Using v10
+## Using v11
 
 Lock each approved romanization and check dates after shortening narration.
+
+**Use it in Studio.** Lock era names, dates and romanized words. Studio's suggestions cover English only. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,8 +1,10 @@
 # Arc/Ending Projection Pass (Additive Specification)
 
-## Try this in v10
+## Try this in v11
 
 > Project the protagonist's final choice onto two endings. Separate what she gets from what she learns. Identify the earlier scene each ending requires.
+
+**Use it in Studio.** Run the ending projection before line edits. Then lock the final line in **Revise prose**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Status:** stand-alone prototype implemented for typed fixture exports; integrated v8 compiler pass **not implemented**.
 

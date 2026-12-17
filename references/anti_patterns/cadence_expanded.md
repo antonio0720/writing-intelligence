@@ -247,6 +247,8 @@ AND this expanded library. Every finding is reported with its span and its
 question; the author decides. Phrase and rhythm matches are editorial
 diagnostics and are never used to target or predict an AI-detector score.
 
-## v10 practice
+## v11 practice
 
 Compare the sentence spread with my sample. Explain one useful repetition before proposing a cut.
+
+**Use it in Studio.** Compare spread before and after each revision. If it falls, the edit made the prose more uniform. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -57,6 +57,8 @@ Track and surface, without adjudicating:
 
 For every source: title, date if determinable, origin as supplied, and — when it matters — whether the author has the right to use it as they intend. Do not assume; when the intended use is redistribution or heavy quotation and the provenance is unclear, say so once.
 
-## v10 use
+## v11 use
 
 Treat the proposed text as a new draft. A preserved citation marker cannot verify its source.
+
+**Use it in Studio.** Keep a clean folder of sources for `--library`. A messy folder gives misleading matches. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

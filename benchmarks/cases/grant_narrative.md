@@ -75,3 +75,5 @@ Five cases. Each pressure-tests the `grant_nofo` pack against real funder constr
 - Risk: Rewrite removes a required RFP section because the contract didn't capture it.
 - Risk: Voice restoration drifts too warm and undermines compliance posture.
 - Risk: Logic model becomes mechanical and loses the narrative throughline.
+
+**Use it in Studio.** Use a word range and lock the required phrases. An unreachable range should return HOLD. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

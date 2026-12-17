@@ -1,6 +1,8 @@
 # Migrating v3 → v4
 
-**Moving to v10 today.** Retain the original files and source records. Install the [current runtime](INSTALL.md) and check the source anchors before trying revision. The steps below cover the historical transition to v4.
+**Moving to v11 today.** Retain the original files and source records. Install the [current runtime](INSTALL.md) and check the source anchors before trying revision. The steps below cover the historical transition to v4.
+
+**Use it in Studio.** Studio works on plain text from any version. Keep source anchors in this workflow. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 > **v9 note:** this guide is historical and unchanged. For the current upgrade path, including v8 -> v9, see the v8 -> v9 section of [`UPGRADE_README.md`](../UPGRADE_README.md).
 

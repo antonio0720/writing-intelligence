@@ -8,6 +8,8 @@ A concealed clue earns a payoff when a reader can locate the original stimulus *
 
 The opening's narrative promises should reuse the existing ledger and graph identities for B048, B019 and the series' opening-to-ending promise ledger. This submodule never creates a second source of closure.
 
-## Using v10
+## Using v11
 
 Trim the first page while preserving the question that pulls the reader forward.
+
+**Use it in Studio.** Try the opening at three word targets in **Revise prose** and ask a reader which one makes them turn the page. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

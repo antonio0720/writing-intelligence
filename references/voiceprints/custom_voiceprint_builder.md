@@ -1,9 +1,10 @@
 # Custom Voiceprint Builder
 
-## Try this in v10
+## Try this in v11
 
 > Compare three samples I wrote for the same audience. Separate recurring habits from topic vocabulary. Test the profile against a fourth sample I held back.
 
+**Use it in Studio.** Paste each sample into **Revise prose** and note words per sentence, spread and contractions. Three samples that agree give you a usable range. With a local writer, test it in **Adapt to a voice**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Purpose
 

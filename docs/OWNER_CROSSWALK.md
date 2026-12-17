@@ -1,8 +1,10 @@
 # Canonical Ownership / Source-Rule Crosswalk
 
-## v10 revision ownership
+## v11 revision ownership
 
 `scripts/wi.py` owns CLI registration. `scripts/wi_revision.py` owns protected spans, measurement, edit selection and refusal. `tests/v10/test_revision.py` checks the public command. The writer decides what to accept. The existing authorship workflow retains responsibility for venue review.
+
+**Use it in Studio.** `studio/engine.py` owns task routing and rewrite checks, `studio/patterns.py` owns local scoring and `scripts/wi_revision.py` owns line edits. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 This is a merge plan, **not a claim that any existing repo file was modified**.
 

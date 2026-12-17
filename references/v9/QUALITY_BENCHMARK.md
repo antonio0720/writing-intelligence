@@ -74,6 +74,8 @@ v9 passes an editorial pilot only when source owners explicitly accept semantic 
 
 **Program state:** NOT YET EXECUTED.
 
-## v10 practice
+## v11 practice
 
-Score a v10 candidate blind. Report feasibility and lock retention separately from preferences. Keep any unreachable target in the denominator.
+Score a v11 candidate blind. Report feasibility and lock retention separately from preferences. Keep any unreachable target in the denominator.
+
+**Use it in Studio.** Present Studio drafts blind beside the originals. Leave the pattern score out of the reader's packet. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

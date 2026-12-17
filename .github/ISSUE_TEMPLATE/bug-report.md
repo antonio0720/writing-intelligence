@@ -46,6 +46,8 @@ Reminder: every v9 report is a declaration check (`declaration_status: self_repo
 ## Score (if available)
 If you scored the output against the editorial rubric, which categories were weakest? Detector scores are not a bug-report criterion.
 
-## v10 details
+## v11 details
 
 Give the bundle version, register, level, word budget and a synthetic example. Include the expected and actual counts and exit status. Remove personal text.
+
+**Use it in Studio.** For a Studio problem, include the task, the settings, your operating system and the HOLD reason. Replace private text with a short made-up example. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

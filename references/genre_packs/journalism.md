@@ -1,9 +1,10 @@
 # Genre Pack — Journalism / Feature Writing
 
-## Try this in v10
+## Try this in v11
 
 > Cut this report to 350 words. Preserve each direct quote verbatim. Mark allegations, identify their sources and check whether the response still appears near the allegation.
 
+**Use it in Studio.** Quotations are frozen in **Revise prose**. Use **Compare texts** against the press release to see how much of its wording stayed in your story. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

@@ -145,6 +145,8 @@ jobs:
         run: |
           ARGS=(
             "${{ steps.v.outputs.tag }}"
+            dist/writing-intelligence-studio.zip
+            dist/writing-intelligence-studio.zip.sha256
             dist/writing-intelligence.skill
             dist/writing-intelligence.skill.sha256
             dist/writing-intelligence-craft.skill
@@ -165,6 +167,8 @@ jobs:
           if gh release view "${{ steps.v.outputs.tag }}" >/dev/null 2>&1; then
             echo "release exists; replacing assets"
             gh release upload "${{ steps.v.outputs.tag }}" \
+              dist/writing-intelligence-studio.zip \
+              dist/writing-intelligence-studio.zip.sha256 \
               dist/writing-intelligence.skill \
               dist/writing-intelligence.skill.sha256 \
               dist/writing-intelligence-craft.skill \

@@ -28,3 +28,5 @@ All examples here are synthetic test contracts, not anthropological findings or 
 | Legacy CID alias collision vs clean migration | Preserve originals, block silent overwrites |
 | Stale draft proposal vs unchanged draft | CAS rejects stale; rejected suggestion returns original exact bytes |
 | Faux release flag vs genuine authorized external publish | Preview only; publisher integration explicitly absent |
+
+**Use it in Studio.** Lock Japanese names and terms before a Studio edit. Cultural errors still need these cases and a reader. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

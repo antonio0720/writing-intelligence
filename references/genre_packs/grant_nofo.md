@@ -1,9 +1,10 @@
 # Genre Pack — Grant Writing / NOFO / RFP Response
 
-## Try this in v10
+## Try this in v11
 
 > Fit the need statement into 250 words. Preserve the service area, source year and denominator. Map the surviving sentences to the funder's scoring criteria.
 
+**Use it in Studio.** Set the section limit as a range such as `230-250` in **Revise prose** and lock the language the notice requires. Wrap budget arithmetic in dollar signs and check it with **Math expression**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema** — high-value, complex, evidence-heavy.
 

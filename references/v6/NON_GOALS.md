@@ -433,6 +433,8 @@ Read next:
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 A feasible edit certifies neither authorship nor factual accuracy. Explain what remains for the reader to check.
+
+**Use it in Studio.** Studio keeps these limits and adds no approval of its own. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

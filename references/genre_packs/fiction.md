@@ -1,9 +1,10 @@
 # Genre Pack: Fiction v2.0
 
-## Try this in v10
+## Try this in v11
 
 > Revise the kitchen scene from the child's point of view. Keep the broken cup in sight. Mark any detail only the adults could know.
 
+**Use it in Studio.** Use **Revise prose** on Light for narration only. Quoted lines stay as written. Use **Compare texts** to catch a phrase you repeat between two chapters. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

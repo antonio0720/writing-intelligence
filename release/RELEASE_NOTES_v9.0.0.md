@@ -1,5 +1,7 @@
 # Writing Intelligence v9.0.0 — Authentic Voice & Authorship Provenance
 
+> **Looking for the current version?** This page records v9.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **Every tool in this field makes prose sound better. v9 keeps it yours: your experience, your numbers, your positions and your voice survive every edit, and nothing goes out under your name that you did not stand behind.**
 
 Free. Open source. MIT. Forever. Offline, standard-library Python, no account, no model required.

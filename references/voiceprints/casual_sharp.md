@@ -1,9 +1,10 @@
 # Voiceprint: Casual Sharp
 
-## Try this in v10
+## Try this in v11
 
 > Cut the warm-up from this note. Keep my dry aside, use contractions where I do and end on the direct question.
 
+**Use it in Studio.** Choose Spoken and Strong, then check the length spread. This voice needs a few very short sentences beside the longer ones. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Identity
 

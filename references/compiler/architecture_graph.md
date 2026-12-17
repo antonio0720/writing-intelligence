@@ -1,8 +1,10 @@
 # Architecture Graph Engine — Pass 4
 
-## Try this in v10
+## Try this in v11
 
 > Map the argument before and after the cut. Show which conclusion lost a supporting paragraph and where the missing premise belongs.
+
+**Use it in Studio.** For short documents, **Reorder paragraphs** gives a quick decision-first order to compare with the graph. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Replace loose structural advice with explicit graphs of nodes (sections, paragraphs, claims, beats) and edges (supports, contrasts, escalates, resolves, foreshadows, pays off).
 

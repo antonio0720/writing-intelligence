@@ -1,8 +1,10 @@
 # Storyworld Memory — Doctrine
 
-## Try this in v10
+## Try this in v11
 
 > Record the revised treaty terms in a proposed continuity note. Separate public knowledge from secrets and list every later scene affected by the date change.
+
+**Use it in Studio.** Copy protected names and terms from the storyworld into Studio's protected phrases, one per line. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Schema**: `schemas/storyworld_memory.schema.json`
 

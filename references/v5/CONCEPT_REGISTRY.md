@@ -379,6 +379,8 @@ Three refusals, each one a thing this feature will be mistaken for.
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Use literal locks for each spelling of a governed term. Check aliases after editing.
+
+**Use it in Studio.** Paste registered terms into Studio's protected phrases before revising. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

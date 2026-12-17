@@ -54,3 +54,5 @@ The following categories carry placeholder structure pending v3.0.1 case authori
 - `longform_continuity_audit.md`
 
 Each will follow the same 5-case structure shown in `ai_slop_rewrite.md` and `grant_narrative.md`. Until populated, the manifest reserves 50 case slots; v3.0.0 ships with 10 fully-authored cases (AI Slop + Grant) and reserved slots for the rest, to be filled via community contribution per `governance/RFC_PROCESS.md`.
+
+**Use it in Studio.** Say which Studio task a writer would use for this case, with its settings. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

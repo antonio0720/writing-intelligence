@@ -1,6 +1,18 @@
-# Contributing to Writing Intelligence v10
+# Contributing to Writing Intelligence v11
 
-Writing Intelligence 10.0.0 adds `python3 scripts/wi.py revise draft.txt` in the runtime and authorship bundles. Replace the old bundles together. Existing v9 dossiers remain compatible. Run `python3 -m unittest discover -s tests/v10` from a checkout to verify the revision engine.
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
+Writing Intelligence 11.0.0 adds the standalone [Studio](studio/README.md). Run `python3 -m unittest discover -s tests/v11` after changing it.
+
+Writing Intelligence 10.0.0 added `python3 scripts/wi.py revise draft.txt` in the runtime and authorship bundles. Replace the old bundles together. Existing v9 dossiers remain compatible. Run `python3 -m unittest discover -s tests/v10` from a checkout to verify the revision engine.
 
 Welcome. Writing Intelligence is free and open under MIT. Contributions are how it stays alive and how it gets better than its author alone could make it.
 

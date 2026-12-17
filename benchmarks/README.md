@@ -1,4 +1,4 @@
-# Writing Intelligence v10 — Benchmarks
+# Writing Intelligence v11 — Benchmarks
 
 For constrained revision, report word-count compliance, preserved locks, replay accuracy and refusals separately. Run `python3 -m unittest discover -s tests/v10`. These checks cannot establish editorial preference.
 
@@ -207,6 +207,8 @@ Release decision: <PASS | BLOCKED>
 A gate with no authored case reports `--` with the reason. It never reports as passed. An unevaluated gate blocks the release the same as a failing one, and is listed separately, because "nobody wrote the case" and "the mechanism is broken" call for different work.
 
 The report never prints a combined figure across the two classes.
+
+**Use it in Studio.** Keep evaluation drafts outside the `--human` and `--machine` folders. Studio refuses to score a document it learned from. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

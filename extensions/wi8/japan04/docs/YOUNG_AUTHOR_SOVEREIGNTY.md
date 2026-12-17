@@ -23,6 +23,8 @@ Stop release on unverified authorization, unresolved sensitive identity, unattri
 
 No minimum words per day, no mandatory 12-episode season, no mandatory training/tournament/ranking, no creativity performance scalar. Optional writer-chosen goals and reviews should assess whether assistance was useful. Abandoned worlds remain available for voluntary rediscovery.
 
-## Using v10
+## Using v11
 
 Keep the author’s own language available for comparison. Ask which lines should remain untouched.
+
+**Use it in Studio.** A young writer can see every suggestion and refuse any of them. Start with **Revise prose** on Light. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

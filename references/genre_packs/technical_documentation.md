@@ -1,9 +1,10 @@
 # Genre Pack — Technical Documentation
 
-## Try this in v10
+## Try this in v11
 
 > Shorten the setup guide. Preserve commands, flags and version numbers exactly. Explain each expected result and give a recovery step for the first likely failure.
 
+**Use it in Studio.** **Python comments** tidies ordinary comments and returns nothing unless the code tokens are identical. Code blocks and commands stay frozen in **Revise prose**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

@@ -13,6 +13,8 @@ The shapes above are descriptions of what working paragraphs tend to do, not tem
 
 The Paragraph Physics Audit Checklist's cadence checks are reading aids. Where one conflicts with the author's meaning, the meaning wins.
 
-## v10 practice
+## v11 practice
 
 Keep the paragraph’s pivot. Show the shortest sentence that makes the next paragraph necessary.
+
+**Use it in Studio.** Separate paragraphs with blank lines and label their openings. **Reorder paragraphs** then shows you a decision-first version to compare. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

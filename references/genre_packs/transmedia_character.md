@@ -1,9 +1,10 @@
 # Genre Pack: Transmedia Character Deepening v1.0
 
-## Try this in v10
+## Try this in v11
 
 > Adapt this scene for audio and a comic panel. Keep the character's secret intact. Show which sound or visual cue replaces the narrator in each version.
 
+**Use it in Studio.** Run **Compare texts** between the character's scenes in two formats to find catchphrases that became crutches. Lock the ones you mean to keep. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

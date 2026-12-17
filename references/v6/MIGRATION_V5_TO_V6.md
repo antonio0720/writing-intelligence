@@ -412,6 +412,8 @@ Four things it does that nothing else can:
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Migrate existing state before trying a new edit. Compare the original document after migration.
+
+**Use it in Studio.** You can use Studio before, during or after this migration. It reads plain text. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

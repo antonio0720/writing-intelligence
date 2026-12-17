@@ -22,6 +22,8 @@ Literal ZIP entry paths include different top-level folders; canonical installat
 
 Block adoption on ambiguous canon owner, broken dependency closure, missing source rights, incompatible schema ID, undisclosed human decision, failing legacy regression, reader-review fabrication, or any wave claiming `shipped` without receipt. Do not lower tests or relax constraints to force a green result.
 
-## Using v10
+## Using v11
 
 Install the current Story skill for the combined engines. The merge procedure below is historical.
+
+**Use it in Studio.** The Studio download is a separate archive. Do not merge it into these packages. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

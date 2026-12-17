@@ -1,8 +1,10 @@
 # Arena Delivery Engine — Pass 8
 
-## Try this in v10
+## Try this in v11
 
 > Adapt this announcement for email and a meeting agenda. Keep the deadline identical and verify each channel's length limit independently.
+
+**Use it in Studio.** Match the register in Studio to the room. Choose Spoken for a stage and Formal for a board packet. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Convert the same intelligence into the exact delivery format where it must perform.
 

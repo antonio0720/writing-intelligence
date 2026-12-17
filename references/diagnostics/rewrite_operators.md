@@ -247,6 +247,8 @@ Method:
 3. Express it in a way that extends beyond what was argued — into consequence, challenge, or image
 4. End on a sentence the reader will carry. Not a question. Not a platitude. A landing.
 
-## v10 practice
+## v11 practice
 
 Compare a light edit with a strong edit. Show which verbs shift obligation or agency and keep the safer version for review.
+
+**Use it in Studio.** Light, Standard and Strong each include the level below. Start with Light and move up only if the draft needs it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

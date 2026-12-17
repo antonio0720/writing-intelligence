@@ -1,8 +1,10 @@
 # Stress Tester
 
-## Try this in v10
+## Try this in v11
 
 > Read the shorter version as a skeptical reviewer. Find the strongest objection the removed material used to answer and recommend the shortest defensible repair.
+
+**Use it in Studio.** Try to break a brief in Studio. Ask for an impossible word count or lock a phrase that is missing. Both should return HOLD. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 9
 **Artifact**: Stress battery report (embedded; see this spec)

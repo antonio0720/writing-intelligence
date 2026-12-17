@@ -58,6 +58,8 @@ Keep samples private. Confirm consent before using a real writing sample for mea
 
 A voiceprint records statistics of a voice. It does not authenticate origin and cannot make a draft "human-authored". Do not submit a living person's writing without their consent.
 
-## v10 details
+## v11 details
 
 Use synthetic examples in public reports. Keep permission records and real voice samples private.
+
+**Use it in Studio.** Include words per sentence, spread and contractions from a Studio report on a sample you may share. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

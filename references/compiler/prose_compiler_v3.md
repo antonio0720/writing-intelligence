@@ -1,8 +1,10 @@
 # Prose Compiler v3 — Pass 6
 
-## Try this in v10
+## Try this in v11
 
 > Give me a light edit and a more compressed alternative. Show the word savings and identify one sentence worth keeping at full length for emphasis.
+
+**Use it in Studio.** **Revise prose** performs only phrase-level replacements from this compiler's territory. The structural passes still need an editor. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Preserve v2.0's sentence-level excellence while making every transformation testable, logged, and voice-impact-aware.
 

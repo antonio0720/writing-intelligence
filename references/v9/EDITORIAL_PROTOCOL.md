@@ -111,6 +111,8 @@ A v9 program candidate succeeds when human author review and blind editorial rev
 
 **Release state: HOLD.** This file is governance guidance and an experimental plan, not proof that a prose generation engine implements it.
 
-## v10 practice
+## v11 practice
 
 Check venue permission, collect literal locks and run `wi revise` on the permitted draft. Recheck meaning and anchors against the accepted bytes.
+
+**Use it in Studio.** Use Studio at the proposal step and keep the human read at the end. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

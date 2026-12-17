@@ -24,3 +24,5 @@
 | WI8-41 | Adversarial cultural QA | Named positive & negative variation fixtures pass locally | False nationwide generalizations are not accepted |
 | WI8-42 | Human calibration and real writer feedback | Attributed author/reader reports with explicit unverified states | Automated aesthetic grade never labeled reader-verified |
 | WI8-43 | Canonical merge and release proof | Upstream v4-v7 regression, exact authority, independent receipts | Local test pass never upgrades upstream wave to shipped |
+
+**Use it in Studio.** Studio arrived in v11, after this plan. It does not change these waves. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

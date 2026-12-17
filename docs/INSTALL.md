@@ -1,6 +1,16 @@
 # Install
 
-**Writing Intelligence 10.0.0** · [Get the four downloads](https://github.com/antonio0720/writing-intelligence/releases/tag/v10.0.0)
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
+**Writing Intelligence 11.0.0** · [Get the four downloads](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
 
 Start with `writing-intelligence.skill` for everyday editing. Add Craft for genre-specific guidance, Story for fiction analysis and Authorship for evidence and venue review. Both the runtime and Authorship include the same offline revision command. Install all four for the full collection.
 
@@ -49,7 +59,7 @@ The payload ships as **four bundles**, each within the 200-file ceiling, each bu
 | `writing-intelligence.skill` | 200 | The runtime with constrained revision — `SKILL.md`, the v4–v8 doctrine indexes, `references/v4`–`v7`, all schemas through v6, the agents, `docs/`, `governance/`, `plans/` with the v6 through v10 manifests and receipts, `scripts/wi.py`, `scripts/check-manifest.py`, and the `tests/v4`–`v7` fixtures |
 | `writing-intelligence-craft.skill` | 86 | The craft library — genre packs, voiceprints, anti- and positive patterns, diagnostics, the compiler references, including v8's fiction references and genre addenda |
 | `writing-intelligence-story.skill` | 184 | v8 Story Intelligence — the fiction & thriller, arc & ending, craft (C121–C180) and Japan Story OS engines, `references/v8`, `rules/`, `schemas/v8`, `policies/`, `tests/v8`, `tests/v8_arc`, `scripts/test-v8.sh` |
-| `writing-intelligence-authorship.skill` | 71 | Includes v10 revision.  **New in v9** — `scripts/wi-authorship.py`, `scripts/wi.py`, `schemas/v9`, `prototypes/wi9`, `references/v9`, `examples/v9`, `tests/v9`, `scripts/test-v9.sh` |
+| `writing-intelligence-authorship.skill` | 71 | Includes v11 revision.  **New in v9** — `scripts/wi-authorship.py`, `scripts/wi.py`, `schemas/v9`, `prototypes/wi9`, `references/v9`, `examples/v9`, `tests/v9`, `scripts/test-v9.sh` |
 
 Each skill has its own `SKILL.md`. A Claude description can contain up to 1,024 characters. The runtime uses all 200 file slots, so check the build before adding any file. A repository checkout also includes development tools and the optional REST service.
 
@@ -83,13 +93,13 @@ The skill triggers on any writing, editing, auditing, fact-checking or verificat
 
 ## 2. Cowork and Claude.ai — the uploaded bundle
 
-1. Download your chosen skills and their matching `.sha256` files from the same [v10.0.0 release](https://github.com/antonio0720/writing-intelligence/releases/tag/v10.0.0). The following shell example retrieves and checks the entire set in a new directory.
+1. Download your chosen skills and their matching `.sha256` files from the same [v11.0.0 release](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0). The following shell example retrieves and checks the entire set in a new directory.
 
    ```bash
    set -e
    cd "$(mktemp -d)"
    pwd
-   base=https://github.com/antonio0720/writing-intelligence/releases/download/v10.0.0
+   base=https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0
    for pack in writing-intelligence writing-intelligence-craft writing-intelligence-story writing-intelligence-authorship; do
      curl -fLO "$base/$pack.skill"
      curl -fLO "$base/$pack.skill.sha256"
@@ -138,7 +148,7 @@ printf 'In order to help, we are visiting West Lake [12].' > "$sample"
 python3 scripts/wi.py revise "$sample" --register spoken --lock 'West Lake' --words 9
 ```
 
-Look for `wi 10.0.0`, then `REVIEW` with a nine-word proposal, “In order to help, we're visiting West Lake [12].” Keep `scripts/wi_revision.py` beside `scripts/wi.py`. If you have only an older standalone script, replace it with the extracted distribution.
+Look for `wi 11.0.0`, then `REVIEW` with a nine-word proposal, “In order to help, we're visiting West Lake [12].” Keep `scripts/wi_revision.py` beside `scripts/wi.py`. If you have only an older standalone script, replace it with the extracted distribution.
 
 This is the half of the system that does not require trusting anything. It compares bytes, numbers and dates. Command table: [`../CHEATSHEET.md`](../CHEATSHEET.md). Worked walkthrough: [`../USER_GUIDE.md`](../USER_GUIDE.md).
 
@@ -215,7 +225,7 @@ python3 scripts/wi.py --version
 ```
 
 ```
-wi 10.0.0
+wi 11.0.0
 ```
 
 ### 2. The v4 adversarial suite
@@ -277,7 +287,7 @@ python3 scripts/wi.py doctor
 ```
 
 ```
-Writing Intelligence 10.0.0 — capability report
+Writing Intelligence 11.0.0 — capability report
 
 python            3.11.15
 schema            5.0.0
@@ -452,7 +462,7 @@ CI also checks that every relative link in this repository resolves (`python3 sc
 
 ## Running the v9 tools
 
-**10.0.0 is the release.** The latest downloads install 10.0.0, including the authorship bundle. From a checkout you can also run the v9 tools directly with `python3 scripts/wi.py authorship <tool>`, standard library only, offline, Python 3.8 or newer, on macOS or Linux (Windows refuses with `PLATFORM_UNSUPPORTED`). See [`../references/v9/README.md`](../references/v9/README.md).
+**11.0.0 is the release.** The latest downloads install 11.0.0, including the authorship bundle. From a checkout you can also run the v9 tools directly with `python3 scripts/wi.py authorship <tool>`, standard library only, offline, Python 3.8 or newer, on macOS or Linux (Windows refuses with `PLATFORM_UNSUPPORTED`). See [`../references/v9/README.md`](../references/v9/README.md).
 
 ```bash
 # 1. The authorship-claim declaration checker (not an authorship verifier)
@@ -509,4 +519,6 @@ The dossier format and its limits are in [`SCHEMA_AND_LIMITS.md`](SCHEMA_AND_LIM
 
 ---
 
-**Antonio T. Smith Jr. / Density6 LLC** · MIT · v10.0.0
+**Antonio T. Smith Jr. / Density6 LLC** · MIT · v11.0.0
+
+**Use it in Studio.** After unzipping, run `python3 -m studio revise draft.txt` on any text file. A JSON result means the install works. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -361,3 +361,5 @@ Compare automated findings with blinded human readers, including false-positive/
 Freeze a versioned program/manifest, enumerate actual executable checks, run negative and regression tests, preserve v4–v7 behavior, and forbid `shipped` without inspectable command/result/readback receipt.
 
 **Scope:** partially_executable. locally testable manifest and receipts (not upstream shipped)
+
+**Use it in Studio.** These rules run in the story tools. Use Studio for wording after they pass. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

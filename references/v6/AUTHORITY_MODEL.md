@@ -461,6 +461,8 @@ Every refusal names the grant, the reason and a repair. A refusal that says only
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 A named reviewer in a prompt supplies no grant. Check release authority independently.
+
+**Use it in Studio.** Running a Studio task approves nothing. Record approval separately. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

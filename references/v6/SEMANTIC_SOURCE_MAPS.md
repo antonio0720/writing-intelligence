@@ -721,6 +721,8 @@ explanation, and it does.
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Apply original character offsets in descending order before rebuilding the source map.
+
+**Use it in Studio.** Edit positions in a Studio report refer to the original. Rewrites carry none, so map them again. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

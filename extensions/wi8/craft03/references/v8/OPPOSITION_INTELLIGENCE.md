@@ -6,6 +6,8 @@ An intelligent opposition requires ability, resources, incentives, knowledge, pl
 
 Witness statements belong to separate testimony perspectives, and harm cannot be cleared by backstory or charisma. A mentor-mask antagonist must have actual historical helpful behavior plus meaningful reveal evidence, not merely a last-minute villain label. The standalone suite tests selected structural symptoms and leaves moral cognition, testimony credibility and reader sympathy to review.
 
-## Using v10
+## Using v11
 
 Protect the antagonist’s decisive move. Check whether the scene still imposes a cost.
+
+**Use it in Studio.** Lock the opponent's stated goal so a tighter draft keeps the pressure. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,8 +1,10 @@
 # Chapter Construction Doctrine v1.0
 
-## Try this in v10
+## Try this in v11
 
 > Cut this chapter to 2,000 words while preserving the opening disturbance and final choice. Identify the first scene that repeats a beat.
+
+**Use it in Studio.** Studio accepts up to 256,000 bytes per field. Local-model tasks take 6,500 characters, so send a chapter in scenes. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Purpose
 

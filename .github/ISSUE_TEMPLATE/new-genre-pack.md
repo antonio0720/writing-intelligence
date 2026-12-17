@@ -37,6 +37,8 @@ Does this genre have venue rules about who may write or assist (for example a hu
 ## Sources / references
 What did you draw from to build this pack? (Style guides, editorial standards, professional experience)
 
-## v10 details
+## v11 details
 
 Supply a starter prompt, a protected term and a plausible length constraint.
+
+**Use it in Studio.** List the phrases a writer in this genre should lock and the register that fits. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,18 +1,18 @@
 ---
 name: writing-intelligence-story
-description: Story Intelligence for Writing Intelligence v10 — the four offline fiction engines introduced in v8, carrying 340 numbered requirements. Fiction and thriller audit (tension, rule integrity, power limits and cost, promise debt). Arc, want/need and ending intelligence (two-clock character state, the sweet, semi-sweet, bittersweet and bitter ending algebra, arc kept separate from ending). The craft of openings, fights, opposition, suspense and sequences. A Japan Story OS for culturally careful worlds, folklore variants, names and a private author vault. Each engine is stdlib Python, read-only and deterministic, and never certifies a good novel; publication gates HOLD until an editor and real readers have spoken. Load alongside writing-intelligence for novels, thrillers, mysteries, fantasy, manga, screenplays and series. Trigger when unnamed — 'does my ending land', 'is the villain too smart', 'why is this scene flat', 'does this magic cost enough', 'is this accurate to Japan'.
+description: Story Intelligence for Writing Intelligence v11 — the four offline fiction engines introduced in v8, carrying 340 numbered requirements. Fiction and thriller audit (tension, rule integrity, power limits and cost, promise debt). Arc, want/need and ending intelligence (two-clock character state, the sweet, semi-sweet, bittersweet and bitter ending algebra, arc kept separate from ending). The craft of openings, fights, opposition, suspense and sequences. A Japan Story OS for culturally careful worlds, folklore variants, names and a private author vault. Each engine is stdlib Python, read-only and deterministic, and never certifies a good novel; publication gates HOLD until an editor and real readers have spoken. Load alongside writing-intelligence for novels, thrillers, mysteries, fantasy, manga, screenplays and series. Trigger when unnamed — 'does my ending land', 'is the villain too smart', 'why is this scene flat', 'does this magic cost enough', 'is this accurate to Japan'.
 ---
 
-# Writing Intelligence v10 — Story Intelligence
+# Writing Intelligence v11 — Story Intelligence
 
 **Author:** Antonio T. Smith Jr. — Founder & CEO, Density6 LLC
 **License:** MIT
-**Version:** 10.0.0
+**Version:** 11.0.0
 **Companion to:** `writing-intelligence` (the Sovereign Meaning Runtime) and `writing-intelligence-craft` (the craft library)
 
 ---
 
-## Starter prompts for v10
+## Starter prompts for v11
 
 > Cut the train-platform scene to 400 words. The reader must see the missing key before Mara does. Keep her last line verbatim. Track who knows what before and after the cut and flag any clue the ending needs.
 

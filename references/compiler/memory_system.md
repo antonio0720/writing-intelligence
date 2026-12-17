@@ -1,8 +1,10 @@
 # Multi-Session Memory System
 
-## Try this in v10
+## Try this in v11
 
 > Prepare a handoff for the next chapter. Separate confirmed choices, rejected edits and unresolved questions. Keep private source excerpts out of the summary.
+
+**Use it in Studio.** Studio remembers nothing after you close it. Download the draft and JSON report if the project needs a record. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Purpose
 

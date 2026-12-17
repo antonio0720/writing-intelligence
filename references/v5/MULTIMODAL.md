@@ -386,6 +386,8 @@ The benchmark is exact rather than approximate because approximate anchor resolu
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Review the transcript separately and keep timecodes locked. Check the result against the recording.
+
+**Use it in Studio.** Studio handles text only. Paste captions and transcripts, then check them against the media. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

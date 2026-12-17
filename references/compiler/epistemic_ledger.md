@@ -1,8 +1,10 @@
 # Epistemic Ledger Engine — Pass 5
 
-## Try this in v10
+## Try this in v11
 
 > Classify the sentences in this shorter version by evidence type. Flag a prediction presented as an observation or a citation detached from its claim.
+
+**Use it in Studio.** Lock words that carry certainty, such as “may”, “estimated” and “reported”, before any rewrite. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Make factual integrity a first-class system primitive. Every major claim in a v3.0 draft is classified, sourced, and accountable.
 

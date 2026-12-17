@@ -657,6 +657,8 @@ The distinction that matters in that table: the *actions* a plan orders are, in 
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Stop after a word-budget HOLD. Preserve the target until the writer changes it.
+
+**Use it in Studio.** A script can call `python3 -m studio`, but it must stop on exit code 3 and wait for a person. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

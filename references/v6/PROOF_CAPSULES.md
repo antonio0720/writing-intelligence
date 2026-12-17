@@ -466,6 +466,8 @@ The consequence is that a valid capsule and a current release are different asse
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Verify the capsule for the reviewed version. Rebuild after any new edit.
+
+**Use it in Studio.** Add the accepted text to a capsule, not the Studio proposal. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

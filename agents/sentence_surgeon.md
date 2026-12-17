@@ -1,8 +1,10 @@
 # Sentence Surgeon
 
-## Try this in v10
+## Try this in v11
 
 > Propose two ways to shorten this paragraph. Show each original span and replacement, explain the saving and flag any change to certainty or obligation.
+
+**Use it in Studio.** **Revise prose** lists every edit with its position, reason and word cost. Accept or reject each one before making deeper cuts by hand. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 6
 **Artifact**: `ProseRewriteLogV3` (`schemas/prose_rewrite_log.schema.json`)

@@ -40,6 +40,8 @@ Private author drafts -> local vault -> proposed changes -> author review -> pos
 7. A guardian workflow cannot force a private creative rewrite; public distribution is independently controlled.
 8. A reviewer saying 'beautiful' creates an attributed judgment, not a verified reader outcome.
 
-## Using v10
+## Using v11
 
 Use the Story projection for context and apply prose edits in the separate Runtime skill.
+
+**Use it in Studio.** Studio edits English sentences only. Cultural and chronology checks stay in this package. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

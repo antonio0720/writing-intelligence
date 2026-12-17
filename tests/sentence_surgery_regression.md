@@ -80,3 +80,5 @@ Each case scored on:
 - Rewrite log entry per transformation
 
 Pass rate ≥ 90% required for v3.0 release gate.
+
+**Use it in Studio.** Run each sentence through **Revise prose** and confirm numbers and negation survive. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

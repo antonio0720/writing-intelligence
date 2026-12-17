@@ -85,3 +85,5 @@ Not reproduced and left open: `decided_at` is self-declared, so "the grant was a
 - Windows is refused, not supported.
 - The phrase scanner's Markdown masking is heuristic and Python `re` has no timeout; only reviewed local rule packs are accepted.
 - No real writer's samples, no 60-case benchmark, no external human review: WI9-03's real-writer run, WI9-07 and WI9-09 have not happened, and nothing here substitutes for them.
+
+**Use it in Studio.** Report a Studio defect with its task, settings and HOLD reason. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

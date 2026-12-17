@@ -1,0 +1,16 @@
+schema: wi.build-manifest/v1
+program: writing-intelligence-v11
+core_version: 11.0.0
+version_target: 11.0.0
+baseline_sha: 6b0f9ae6532c94e0d361eb657148ac766b99ada0
+waves:
+  - id: WI11-01
+    name: Shared revision engine for Studio and skills
+    status: shipped
+    depends_on: []
+    proves:
+      commands: [revise]
+      artifacts: [scripts/wi_revision.py, scripts/wi.py, USER_GUIDE.md]
+    exit:
+      - Standalone local browser editor and CLI share the same revision engine
+      - Local reference scoring and grounded expansion have negative tests

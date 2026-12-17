@@ -1,8 +1,10 @@
 # Cross-Document Consistency Auditing
 
-## Try this in v10
+## Try this in v11
 
 > Compare the summary, appendix and press note. Find every inconsistent figure or reporting period and point to the source that should settle it.
+
+**Use it in Studio.** Put the related documents in one folder, launch with `--library` and run **Compare texts** with the second field empty. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Purpose
 

@@ -1,9 +1,10 @@
 # Genre Pack: Medical Writing
 
-## Try this in v10
+## Try this in v11
 
 > Simplify the discharge handout for a family caregiver. Keep the clinician's instructions, units and warning signs verbatim. List ambiguous directions for clinical review.
 
+**Use it in Studio.** Use Light in **Revise prose** and lock doses, units and drug names. Avoid **Paraphrase** for clinical statements, since a small shift in wording can change the instruction. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

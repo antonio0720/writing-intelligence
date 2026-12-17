@@ -55,6 +55,8 @@ The permitted route for this venue is **research only**: the author uses the not
 
 Next: [`02-claim-coverage.md`](02-claim-coverage.md).
 
-## Try this in v10
+## Try this in v11
 
 > Check venue permission before proposing any replacement sentence.
+
+**Use it in Studio.** For a human-only venue, use only the analysis tasks **Compare texts** and **Math expression**. Leave the rewriting tasks alone. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

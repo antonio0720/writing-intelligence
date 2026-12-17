@@ -1,4 +1,4 @@
-# Writing Intelligence v10 — Revision under constraints
+# Writing Intelligence v11 — Studio
 
 
 [![Release](https://img.shields.io/github/v/release/antonio0720/writing-intelligence?label=release&color=0b7285)](https://github.com/antonio0720/writing-intelligence/releases/latest)
@@ -7,17 +7,27 @@
 
 **Write to a word limit without losing a name, quotation or number.** Preview each change locally, inspect its effect and decide what to keep. No server, account or API key required.
 
-[Download v10.0.0](https://github.com/antonio0720/writing-intelligence/releases/latest) · [Install](#install)
+[Download v11.0.0](https://github.com/antonio0720/writing-intelligence/releases/latest) · [Install](#install)
 
 Created by **[Antonio T. Smith Jr.](https://densitysix.com)** — Founder & CEO, [Density6 LLC](https://densitysix.com)
 
-[**What v9 adds**](#what-v9-adds) · [**What v8 is**](#what-v8-is-in-one-paragraph) · [**See it work**](#see-it-work) · [**60-second tour**](#the-60-second-tour) · [**Install**](#install) · [**The eighteen laws**](#the-eighteen-laws) · [**What runs and what does not**](#what-runs-and-what-does-not) · [**What it refuses to do**](#what-it-refuses-to-do)
+[**Studio**](#start-without-claude) · [**What v10 adds**](#what-v10-adds) · [**What v9 adds**](#what-v9-adds) · [**What v8 is**](#what-v8-is-in-one-paragraph) · [**See it work**](#see-it-work) · [**60-second tour**](#the-60-second-tour) · [**Install**](#install) · [**The eighteen laws**](#the-eighteen-laws) · [**What runs and what does not**](#what-runs-and-what-does-not) · [**What it refuses to do**](#what-it-refuses-to-do)
 
 ---
 
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
 ## Start here
 
-[16 starter prompts](START_HERE.md) · [Run a worked example](examples/v10.md) · [Quick reference](CHEATSHEET.md) · [Complete guide](USER_GUIDE.md)
+[Starter prompts for Studio and the skills](START_HERE.md) · [Run a worked example](examples/v10.md) · [Quick reference](CHEATSHEET.md) · [Complete guide](USER_GUIDE.md)
 
 > Make this email warmer in 90–110 words. Keep the price and deadline. Show edits that change a promise.
 
@@ -33,7 +43,7 @@ python3 scripts/wi.py revise example-v10.txt --register spoken --words 6
 python3 scripts/wi.py revise example-v10.txt --register spoken --words 4 --text
 ```
 
-The original stays on disk. Review the [options and limits](USER_GUIDE.md#revision-under-constraints) and [release notes](release/RELEASE_NOTES_v10.0.0.md). The v9 blinded benchmark and independent review remain open.
+The original stays on disk. Review the [options and limits](USER_GUIDE.md#revision-under-constraints) and [release notes](release/RELEASE_NOTES_v11.0.0.md). The v9 blinded benchmark and independent review remain open.
 
 ## What v9 adds
 
@@ -428,7 +438,7 @@ A skill bundle may hold at most 200 files. A bundle over that ceiling does not d
 | **`writing-intelligence.skill`** | 200 | The runtime with constrained revision: the skill, the v4–v7 doctrine and the v8 index, the v6–v8 manifests and receipts, the schemas, the twelve agents, `scripts/wi.py`, and the fixtures that prove the verifier works |
 | **`writing-intelligence-craft.skill`** | 86 | The craft library: 27 genre packs plus the v8 fiction addenda, the voiceprint corpus and fingerprint engine, the anti-pattern and positive-pattern diagnostics, the compiler references (including v8's novel architecture, rule integrity, reader experience and arc-ending projection), the diagnostic set |
 | **`writing-intelligence-story.skill`** | 184 | **New in v8.** Story Intelligence: the fiction & thriller, arc & ending, craft (C121–C180) and Japan Story OS engines, their 340-requirement registers, schemas and suites, and `scripts/test-v8.sh` |
-| **`writing-intelligence-authorship.skill`** | 71 | Includes v10 revision.  **New in v9.** `scripts/wi-authorship.py` (audit, release), `scripts/wi.py` (its claim classifier and v6 grant store), `schemas/v9`, the `prototypes/wi9` kernel and per-writer tools (vault, meaning diff, ledger, voice, structure, chunked scan, model connector) with 334 phrase rules, `references/v9`, `examples/v9`, `tests/v9` and `scripts/test-v9.sh`, which runs inside the extracted bundle |
+| **`writing-intelligence-authorship.skill`** | 71 | Includes v11 revision.  **New in v9.** `scripts/wi-authorship.py` (audit, release), `scripts/wi.py` (its claim classifier and v6 grant store), `schemas/v9`, the `prototypes/wi9` kernel and per-writer tools (vault, meaning diff, ledger, voice, structure, chunked scan, model connector) with 334 phrase rules, `references/v9`, `examples/v9`, `tests/v9` and `scripts/test-v9.sh`, which runs inside the extracted bundle |
 
 The runtime now holds 200 files, including the v7 and v8 doctrine, manifests and receipts. They are one system in four artifacts. `scripts/build-skill.sh` enforces the 200-file ceiling and the 1024-character skill description limit as build gates for all four and prints the arithmetic, so it cannot regress into an upload nobody can install.
 
@@ -436,7 +446,7 @@ If only the runtime is present, the craft doctrine summarized in [`SKILL.md`](SK
 
 ### Claude Code or any terminal agent — as a skill *(recommended)*
 
-One clone gets you all four bundles' contents, the CLI, the v8 engines, the v9 tools and v10 revision.
+One clone gets you all four bundles' contents, the CLI, the v8 engines, the v9 tools and v11 revision.
 
 ```bash
 git clone https://github.com/antonio0720/writing-intelligence \
@@ -481,6 +491,7 @@ Full matrix of every surface and exactly what each one can and cannot do: [**`do
 Do not take this README's word for any of it.
 
 ```bash
+python3 -m unittest discover -s tests/v11
 python3 -m unittest discover -s tests/v10
 bash scripts/test-v9.sh
 bash tests/v4/test_wi.sh     # 3 checks  — the v4 accountability floor
@@ -502,6 +513,8 @@ The fixtures are adversarial on purpose: an inflated figure, a reshaped quotatio
 Law C — *never report work not done* — applies to this project's claims about itself as strictly as to anything it governs. This section is a feature of the release, not an apology.
 
 **Executable today, offline, with no model:** the whole v4 floor (`preserve` · `scan-sources` · `extract-claims` · `verify` · `gate`); the whole v5 graph (`init` · `ingest` · `atomize` · `anchor` · `graph` · `impact` · `diff` · `test` · `explain` · `bundle` · `verify-release` · `doctor`); and the sixteen v6 commands (`canon` · `branch` · `propose` · `proposals` · `simulate` · `decide` · `commit` · `log` · `merge` · `conflicts` · `authority` · `obligations` · `as-of` · `constraints` · `capsule` · `why`).
+
+**Standalone in v11.** Use `python3 -m studio` from the Studio archive or checkout for the browser editor. Run `python3 -m studio --help` for its CLI. The four skills retain the separate v11 line editor.
 
 **Executable in v9, offline, with no model:** `wi authorship audit · release · vault · meaning · ledger · phrase-review · voice · voice-review · voice-compare · scan · structure · compose`, implemented once in `scripts/wi-authorship.py` and `prototypes/wi9/`. They check declarations, hold unsourced first-person claims and silent meaning changes, and flag editorial questions; they do not authenticate a writer, verify sources, rewrite prose or run a detector. `compose` calls only a model program you name. The 60-case benchmark (WI9-07) has not run.
 
@@ -528,7 +541,7 @@ Law C — *never report work not done* — applies to this project's claims abou
 
 The refusals are load-bearing, not decorative. Full reasoning in [`references/v6/NON_GOALS.md`](references/v6/NON_GOALS.md).
 
-- **Detector evasion.** Anti-slop is a craft objective — prose that does not pattern-match to machine writing because it is genuinely better built. It is not a laundering service.
+- **Detector evasion.** Anti-slop is a craft objective — prose that does not pattern-match to machine writing because it is genuinely better built. It is not a laundering service. Studio's optional pattern score (v11) compares drafts with two folders you choose. It is a style measurement on your own examples, not a commercial detector result, and it never decides whether a venue permits the work.
 - **Passing off AI prose as a person's, or writing for a human-only venue (v9).** The authorship checker holds a human-only submission that declares AI prose or unlisted assistance; it never invents a firsthand scene, never adds noise to look human, and never treats a detector score as a target. For a human-only venue the permitted output is a research brief.
 - **Source generation.** It will never construct a citation. If a claim needs support and none exists, the output is `needs_source`. Inventing a plausible reference is the single most damaging thing this system could do, and the anchor model exists so it cannot happen quietly.
 - **Truth verification.** It verifies support within the sources you supplied. It cannot tell you the source is right, and it says so the first time it says anything.
@@ -600,6 +613,8 @@ Schemas are what turn a skill into infrastructure: CLI execution, CI writing che
 
 ```
 SKILL.md                  The skill. Start here if you are a model.
+studio/                   Standalone Python CLI and browser editor
+scripts/wi_revision.py    Shared editorial proposals
 scripts/wi.py             The canonical deterministic core. One file, stdlib only, offline.
 
 references/v8/            Story Intelligence: fiction & arc constitutions, ending algebra, arc state machine, editorial judgment, rule crosswalk, index
@@ -674,7 +689,7 @@ services/api/             REST reference runtime for the v3 craft kernel
 | [`docs/INSTALL.md`](docs/INSTALL.md) | Every surface and what each can actually do |
 | [`references/v9/README.md`](references/v9/README.md) | v9 — authorship, firsthand vault, meaning diff, voice, defect register, wave states |
 | [`references/v8/README.md`](references/v8/README.md) | Index of v8 Story Intelligence — the four parts, reading order, status |
-| [`release/RELEASE_NOTES_v9.0.0.md`](release/RELEASE_NOTES_v9.0.0.md) | What 9.0.0 ships and what it does not claim |
+| [`release/RELEASE_NOTES_v9.0.0.md`](release/RELEASE_NOTES_v9.0.0.md) | What 9.0.0 shipped and what it does not claim |
 | [`release/RELEASE_NOTES_v8.0.0.md`](release/RELEASE_NOTES_v8.0.0.md) | What 8.0.0 shipped and what it did not |
 | [`references/v7/README.md`](references/v7/README.md) | The v7 Institutional Intelligence program |
 | [`references/v6/README.md`](references/v6/README.md) | Index of the v6 doctrine, and the order to read it in |

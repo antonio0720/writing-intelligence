@@ -72,6 +72,8 @@ Detect the surface from the tools available, not by asking.
 
 **Never claim a check ran where it could not.** In chat, `scripts/wi.py` does not exist. Do not reference it, do not imply it ran, and do not present chat-side careful reading as mechanical verification. That is Law C, and it is easiest to violate by habit — by carrying a Claude Code output shape into a chat response.
 
-## v10 use
+## v11 use
 
 Both CLI bundles expose `wi revise`. The single-file verifier still supports the v4 checks.
+
+**Use it in Studio.** Studio is the surface for people without an assistant. It runs in a browser on their own computer. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,6 +1,6 @@
 # Certification
 
-Optional v10 practice uses the [word-budget example](../examples/v10.md). It does not change existing certification requirements.
+Optional v11 practice uses the [word-budget example](../examples/v10.md). It does not change existing certification requirements.
 
 
 Writing Intelligence v6.0.0 is a runtime. Someone operates it, under authority, and the decisions they record become permanent state. Certification is an optional way to show you can do that without corrupting the record.
@@ -150,6 +150,8 @@ Stated plainly, because a credential that hides its limits is the failure mode a
 - `certification/exam_rubrics.md` — the audit procedure and the pass/fail lines a reviewer marks.
 
 `certification/operators.md` is referenced by both files as the roster of awarded tiers. It does not exist yet; nobody has been certified. It will be created when the first tier is awarded, and not before, because an empty roster file implies a scheme that has run.
+
+**Use it in Studio.** Practise without an assistant. Complete one **Revise prose** task, one HOLD and one **Compare texts** review, and keep the three reports. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

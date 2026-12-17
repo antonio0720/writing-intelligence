@@ -125,6 +125,8 @@ Recognize these in your own output before the author has to.
 
 **Metric transfer across languages.** Average sentence length in words is meaningless for Chinese and misleading for German. See `LANGUAGE_TIERS.md`. Report the metric as unavailable rather than computing an English-shaped number on text that does not work that way.
 
-## Applying this in v10
+## Applying this in v11
 
 Keep the proposal, the original and the reviewer decision together. Explain each accepted change.
+
+**Use it in Studio.** Keep the Studio report with the source record. It shows what changed, not whether the claim is true. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

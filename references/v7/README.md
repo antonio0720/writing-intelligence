@@ -1,7 +1,8 @@
 # references/v7 — Writing Intelligence v7
 
-**Using v10.** Establish what editing the institution permits before proposing any change. Retain the original text and the applicable policy.
+**Using v11.** Establish what editing the institution permits before proposing any change. Retain the original text and the applicable policy.
 
+**Use it in Studio.** Ask whether rewriting is allowed before choosing a Studio task. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 v7 is the **Institutional Intelligence Expansion** (program WI7-IIP): making
 Writing Intelligence the trusted environment for work whose consequences are
@@ -24,4 +25,4 @@ Operating law for every v7 domain:
 A domain may stop anywhere in that sequence and say why. It may never skip from
 generated prose to a claimed institutional outcome.
 
-> **Authorship in v10.** Apply the institution’s rules to each proposed contribution before drafting. See the [authorship guide](../v9/README.md).
+> **Authorship in v11.** Apply the institution’s rules to each proposed contribution before drafting. See the [authorship guide](../v9/README.md).

@@ -88,3 +88,5 @@ Each case scored on:
 - Drift magnitude reported accurately (within ±10%)
 
 Pass rate ≥ 80% required for v3.0 release gate.
+
+**Use it in Studio.** Compare words per sentence and spread for the sample and the draft in one Studio report. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

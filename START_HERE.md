@@ -1,4 +1,35 @@
-# Writing Intelligence v10 starter prompts
+# Writing Intelligence v11 starter prompts
+
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
+## Studio starter prompts
+
+Studio has tasks instead of a chat box. Pick the task, paste the draft and use these settings.
+
+| Goal | Task | Settings |
+|---|---|---|
+| Sound less stiff | Revise prose | Intensity Standard, Register Spoken. Put names and dates under protected phrases. |
+| Hit a word limit | Revise prose | Intensity Strong, Word target `95-105`. HOLD means a person has to choose the cut. |
+| Lead with the decision | Reorder paragraphs | Start paragraphs with Decision, Evidence, Risk or Next steps. |
+| Rework the sentences | Paraphrase | Launch with `--apple` or `--writer PATH`. Check every new term in the report. |
+| Match my own writing | Adapt to a voice | Same launch. Paste 30 or more of your own words and confirm permission. |
+| Move toward my samples | Select a revision | Launch with `--human ./writer --machine ./generated`, plus `--apple` for whole rewrites. |
+| Check two drafts for copied wording | Compare texts | Paste the second text, or launch with `--library ./sources` and leave it empty. |
+| Tidy code comments | Python comments | Paste the whole file. Code tokens must stay identical or nothing is returned. |
+
+No local model? Paste one of these into any assistant you already use, then bring the answer back to **Evaluate a candidate**.
+
+> Rewrite this draft with new sentence structures. Keep every fact, number, name, quotation and “not” exactly as written. Vary how sentences open and how long they run. Return only the prose, then list any word you were unsure about.
+
+> Here are three samples I wrote and one draft. Describe my sentence length, punctuation and level of formality in four lines. Revise the draft to match. Use no details from the samples.
 
 **Antonio T. Smith Jr. · Density6 LLC**
 

@@ -22,6 +22,8 @@
 
 Stop before merge on changed upstream HEAD, path collision, unresolved core graph schema ownership, governance downgrade, missing author role authentication, nonportable source rights, failed negative tests, or a proposed status falsely promoted to shipped. Reconcile the defect; do not introduce second canonical truth.
 
-## Using v10
+## Using v11
 
 Use the current Story bundle for normal installation. Keep these historical steps for package comparison.
+
+**Use it in Studio.** Accept wording changes from Studio before merging, so reviewers read one settled text. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

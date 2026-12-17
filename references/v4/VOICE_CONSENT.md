@@ -51,6 +51,8 @@ The author can act on a passage. They cannot act on 88%.
 
 When an author says a shift was deliberate, that governs — for this document. Do not generalize it to their permanent profile without asking. A voice that quietly absorbs every one-off decision stops being a baseline and becomes a running average of accidents.
 
-## v10 use
+## v11 use
 
 Use `--sample` only with permission. Share measured features only when the writer has agreed.
+
+**Use it in Studio.** **Adapt to a voice** will not run until you confirm permission. Changing the sample clears the confirmation. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

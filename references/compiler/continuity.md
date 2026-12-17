@@ -1,8 +1,10 @@
 # Continuity System
 
-## Try this in v10
+## Try this in v11
 
 > Compare the revised opening with chapter six. Track the date, the injured hand and who has the spare key. Flag contradictions by passage.
+
+**Use it in Studio.** Lock names, dates and places before revising a chapter. Any lock that no longer matches returns HOLD. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Purpose
 

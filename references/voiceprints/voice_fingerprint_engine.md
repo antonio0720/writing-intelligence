@@ -1,9 +1,10 @@
 # Voice Fingerprint Engine
 
-## Try this in v10
+## Try this in v11
 
 > Measure cadence and contractions in my sample and revision. Identify the paragraph with the largest audible shift. Treat the measurements as clues for a read-aloud check.
 
+**Use it in Studio.** Studio reports four simple measures of a sample and never sends the sample to the writer. Treat them as a starting point for the fuller fingerprint here. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Upgrade voiceprints from descriptive docs into measurable authorial profiles.
 

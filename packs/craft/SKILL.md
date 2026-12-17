@@ -7,12 +7,12 @@ description: The craft library for Writing Intelligence — 27 genre packs (gran
 
 **Author:** Antonio T. Smith Jr. — Founder & CEO, Density6 LLC
 **License:** MIT
-**Version:** 10.0.0
+**Version:** 11.0.0
 **Companion to:** `writing-intelligence` — the Sovereign Meaning Runtime
 
 ---
 
-## Starter prompts for v10
+## Starter prompts for v11
 
 > Turn these field notes into a short newsletter for parents. Start with the change to Friday pickup. Keep the school name, times and quoted policy exact. End with one action a parent can take today.
 

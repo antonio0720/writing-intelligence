@@ -1,11 +1,11 @@
 # Benchmark Runbook
 
-For v10, record the original, permitted changes, register, target range and literal locks before scoring. Replay edits against the original in descending offset order. A failed lock or false success fails the case regardless of prose quality.
+For v11, record the original, permitted changes, register, target range and literal locks before scoring. Replay edits against the original in descending offset order. A failed lock or false success fails the case regardless of prose quality.
 
 
 Two classes, two procedures. Run both. Report them separately.
 
-The original quality benchmarks retain their scoring rules in v10. The v9 editorial benchmark (WI9-07) has its own protocol in [`references/v9/QUALITY_BENCHMARK.md`](../references/v9/QUALITY_BENCHMARK.md) and has not run; the v9 regression suite is `bash scripts/test-v9.sh`.
+The original quality benchmarks retain their scoring rules in v11. The v9 editorial benchmark (WI9-07) has its own protocol in [`references/v9/QUALITY_BENCHMARK.md`](../references/v9/QUALITY_BENCHMARK.md) and has not run; the v9 regression suite is `bash scripts/test-v9.sh`.
 
 There is no `wi benchmark` subcommand. The v3 runbook named one and marked it "reference implementation ships in v3.1"; it never shipped, and naming a command that does not exist is the failure mode this project exists to prevent. Every command below was read out of `scripts/wi.py` before it was written here.
 
@@ -175,3 +175,5 @@ Point 1 is the one that gets skipped. Recording observed output as the expectati
 ## Reports
 
 Reports live in `reports/`, which does not exist until the first run writes one. Each report is tagged with the version and the date, and prints Class A and Class B separately with no combined figure.
+
+**Use it in Studio.** Record the Studio version, task, settings and whether a local writer was enabled for every run. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

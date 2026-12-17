@@ -1,5 +1,7 @@
 # Writing Intelligence v5.0.1
 
+> **Looking for the current version?** This page records v5.0.1. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **Packaging only.** No change to the core, the doctrine, the schemas, or any verdict this system produces. If you already have v5.0.0 running from a clone, nothing about your results changes.
 
 If you tried to **upload the v5.0.0 bundle and it was rejected, this is the release that fixes it.**

@@ -170,3 +170,5 @@ Each case scored on:
 - Delivery block applied when required
 
 Required: 100% recall on EPI-01, EPI-03, EPI-10 (the hard-block cases). Required: ≥ 90% recall across all 10 cases.
+
+**Use it in Studio.** Check that a Studio rewrite keeps every hedge. Lock the ones that matter. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

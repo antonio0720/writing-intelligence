@@ -1,8 +1,10 @@
 # Corpus Auditor
 
-## Try this in v10
+## Try this in v11
 
 > Identify which sample paragraphs I may reuse, which I may study for cadence and which contain third-party quotations. Exclude uncertain material from the voice sample.
+
+**Use it in Studio.** Launch with `--library ./sources` and run **Compare texts** with the second field empty. It names the documents that share wording with the draft. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 2
 **Artifact**: `CorpusMapV3` (`schemas/corpus_map.schema.json`)

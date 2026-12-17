@@ -1,8 +1,10 @@
 # Style Transfer Engine
 
-## Try this in v10
+## Try this in v11
 
 > Use my approved sample to adjust formality and pacing. Preserve the draft's facts and flag any distinctive phrase shared with the sample for my review.
+
+**Use it in Studio.** **Adapt to a voice** passes measurements of the sample to the local writer, not its text. Use a sample you have permission to use. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Purpose
 

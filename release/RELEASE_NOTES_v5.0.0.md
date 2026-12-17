@@ -1,5 +1,7 @@
 # Writing Intelligence v5.0.0 — The Proof-Carrying Authorship OS
 
+> **Looking for the current version?** This page records v5.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **v3 governs how well the writing is built. v4 governs what may be claimed about it. v5 governs what a finished document can prove about itself to a reader who does not trust the author, the tools, or the model that helped.**
 
 Free. Open source. MIT. Forever.

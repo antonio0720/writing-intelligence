@@ -1,8 +1,10 @@
 # Intake Contract Engine — Pass 0
 
-## Try this in v10
+## Try this in v11
 
 > Turn this request into a short editing brief. Record the audience, authority to rewrite, literal locks, word budget and how we will count citations.
+
+**Use it in Studio.** A Studio request needs a draft, a task, exact locks, a register and an optional word range. Agree on those five at intake. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Convert every chaotic request into a governed task object before any writing begins.
 

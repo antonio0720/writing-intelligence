@@ -1,8 +1,10 @@
 # Character Role Archetypes v1.0
 
-## Try this in v10
+## Try this in v11
 
 > Test whether the mentor and rival exert different pressures after the rewrite. Show where each forces a choice the other could not.
+
+**Use it in Studio.** Use **Compare texts** on two characters' narration to see whether their sections share the same phrases. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Purpose
 

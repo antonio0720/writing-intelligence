@@ -1,8 +1,10 @@
 # Corpus Governance Engine — Pass 2
 
-## Try this in v10
+## Try this in v11
 
 > Sort the supplied examples by permission and purpose. Use only my approved writing for cadence and keep reference quotations out of the proposed copy.
+
+**Use it in Studio.** `--library` indexes only .txt and .md files directly inside the folder you name. Keep restricted material in a different folder. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Purpose**: Prevent source confusion, hallucinated context, and accidental blending of unrelated material.
 

@@ -1,6 +1,6 @@
 # Writing Intelligence v9 — Owner Handoff Reference Kernel
 
-In v10, generate a candidate with `python3 scripts/wi.py revise draft.txt` from the repository root. Save the proposed text separately before running the meaning comparison. Keep the JSON receipt out of the manuscript.
+In v11, generate a candidate with `python3 scripts/wi.py revise draft.txt` from the repository root. Save the proposed text separately before running the meaning comparison. Keep the JSON receipt out of the manuscript.
 
 
 **Project owner and designated author:** Antonio T. Smith Jr. — Density6 LLC
@@ -73,3 +73,5 @@ Every one works on the writer's own material on their own machine and is reachab
 | `wi9_provider.py` | `compose` | bring-your-own-model connector, gated by `wi9_composition.py`; best result `DRAFT_REVIEW_REQUIRED` |
 
 Use `python3 -m unittest discover -s tests -p 'test_*.py' -q` for the local unit tests (**190** at 2026-10-28; 84 at the ZIP plus D-15). They are synthetic-fixture tests, not a blinded writing-quality study and not evidence of any writer's experience. The complete engineering handoff is [`references/v9/ENGINEERING_HANDOFF.md`](../../references/v9/ENGINEERING_HANDOFF.md).
+
+**Use it in Studio.** Run the meaning comparison here on any Studio draft you plan to publish. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,9 +1,10 @@
 # Genre Pack: Strategy Documents
 
-## Try this in v10
+## Try this in v11
 
 > Reduce this plan to the decision, the tradeoff and the first reversible experiment. Preserve the budget ceiling and identify the result that would change our direction.
 
+**Use it in Studio.** Label paragraphs Decision, Evidence, Risk and Next steps, then run **Reorder paragraphs**. Check cross-references such as “as noted above” after the move. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

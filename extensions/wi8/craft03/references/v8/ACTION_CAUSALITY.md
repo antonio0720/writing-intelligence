@@ -6,6 +6,8 @@ A fight is not graded by violence quantity. Physical victory can be a failure ag
 
 The standalone fixture is a topology *declaration*: an unrepresented door, capability or item does not prove a manuscript error until extraction completeness is established. Report structural failures **relative to declared geometry**, not omniscient claims about prose never parsed.
 
-## Using v10
+## Using v11
 
 Preserve the action that makes the reaction possible. Flag an orphaned reaction after each cut.
+
+**Use it in Studio.** Keep each cause ahead of its effect. Never use **Reorder paragraphs** on an action scene. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

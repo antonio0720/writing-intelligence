@@ -177,6 +177,8 @@ A primitive is useful when the writer's own analysis performs it: an historian w
 
 The human-only and disclosure rules in `academic_mode.md` ("v9: Academic Integrity") apply to any assignment that uses these primitives. Fiction, poetry and creative nonfiction courses follow their own gates, which v9 does not change.
 
-## v10 practice
+## v11 practice
 
 Lock the discipline’s terms, units and symbols. Ask which proposed simplification would change the operational definition.
+
+**Use it in Studio.** Lock the terms your field defines precisely. A plain synonym from **Revise prose** can be wrong in a discipline. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

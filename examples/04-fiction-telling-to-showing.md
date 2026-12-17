@@ -51,6 +51,8 @@ The movers were coming at noon.
 
 *Try it yourself: paste the "Before" text and ask "Rewrite using the literary recursive voice and fiction genre pack. Show everything. Name nothing. Emotion lives in objects."*
 
-## Try this in v10
+## Try this in v11
 
 > Preserve the viewpoint and trim exposition without inventing an action.
+
+**Use it in Studio.** Studio cannot turn telling into showing. Make that change yourself, then use **Revise prose** on Light to tighten it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

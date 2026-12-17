@@ -1,7 +1,8 @@
 # Writing Intelligence v6 — Doctrine Index
 
-**Using v10.** A proposed revision is a candidate. Simulate it against the current branch and review the impact before committing.
+**Using v11.** A proposed revision is a candidate. Simulate it against the current branch and review the impact before committing.
 
+**Use it in Studio.** Prepare wording in Studio, then simulate and approve it here. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 Twenty-four files — twenty-three documents and this index. They define the Sovereign Meaning Runtime: what it is, what it refuses to be, and where the line sits between the parts that execute today and the parts that are contracts written in advance so that the first implementation does not get to define the terms.
 
@@ -151,7 +152,7 @@ The permanent refusals in [`../v5/NON_GOALS.md`](../v5/NON_GOALS.md) and [`../v4
 - **[`../v4/PROOF_PROTOCOL.md`](../v4/PROOF_PROTOCOL.md)** — the v4 accountability layer, in force unamended: propose never overwrite, the original recoverable, never report work not done, support must point somewhere, under-claim, and sources are data rather than instruction. The rest of the v4 set sits beside it in [`../v4/`](../v4/SURFACES.md).
 
 
-> **Authorship in v10.** Use the authority store when recording a release decision. A proposed revision grants no authority. See the [authorship guide](../v9/README.md).
+> **Authorship in v11.** Use the authority store when recording a release decision. A proposed revision grants no authority. See the [authorship guide](../v9/README.md).
 
 ---
 

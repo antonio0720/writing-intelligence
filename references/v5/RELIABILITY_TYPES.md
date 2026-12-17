@@ -213,6 +213,8 @@ Read next:
 - [`../v4/ACCOUNTABILITY_LAYER.md`](../v4/ACCOUNTABILITY_LAYER.md) — the v4 reliability language these types extend
 - [`../v4/LANGUAGE_TIERS.md`](../v4/LANGUAGE_TIERS.md) — when a `measured` metric is unavailable rather than zero
 
-## Applying this in v10
+## Applying this in v11
 
 Treat a lock match as a literal check. Record retained meaning only after review.
+
+**Use it in Studio.** Lock the words that state confidence, so a smoother sentence does not become a stronger claim. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

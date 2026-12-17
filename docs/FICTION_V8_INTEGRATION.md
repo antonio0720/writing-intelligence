@@ -1,6 +1,6 @@
 # Integration contract: Writing Intelligence mainline
 
-**Current installation.** For v10, use [Story and the runtime](INSTALL.md). The add-only procedure below records the original v8 integration path. Run `bash scripts/test-v8.sh` from the checkout to exercise all four engines.
+**Current installation.** For v11, use [Story and the runtime](INSTALL.md). The add-only procedure below records the original v8 integration path. Run `bash scripts/test-v8.sh` from the checkout to exercise all four engines.
 
 ## Baseline observed
 
@@ -39,9 +39,11 @@ Map `canon.*` and `StoryworldMemoryV3` to IR IDs without retyping source truth. 
 
 The v7 manifest is a different program: do not mark its waves shipped on the strength of v8 fiction tests. For a formal v8 release, create a new authoritative program manifest and receipt format compatible with `scripts/check-manifest.py`, with actual console output, negative controls and remote readback. The included `plans/v8-fiction.proposal.json` is an explicit proposal, not a substitute for a WI release receipt.
 
-## Authorship in v10 — integration notes
+## Authorship in v11 — integration notes
 
-The v9 authorship tools ship alongside the v10 revision command.
+The v9 authorship tools ship alongside the v11 revision command.
+
+**Use it in Studio.** Save a Studio draft as a new file, then point the story tools at it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 - v9 is additive on the same mainline. It adds `scripts/wi-authorship.py`, `schemas/v9/`, `references/v9/` and `prototypes/wi9/`; it removes nothing from the install list above and does not change the v7 CLI, or the fiction sidecar. The 200-file bundle ceiling still applies; re-check the file count before building any bundle that includes v9 files.
 - Add the v9 checks to the verification list for a clone that carries them: `python3 -m unittest discover -s tests/v9 -p 'test_*.py'` alongside `tests/v7/test_wi7.sh`.

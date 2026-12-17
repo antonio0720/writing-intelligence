@@ -1,6 +1,6 @@
 # Writing Intelligence v3.0 — MCP Server Specification (Draft)
 
-**v10 tool boundary.** No MCP revision tool ships here. Where local execution is authorized, run the [CLI](../INSTALL.md) in the manuscript directory and report the returned status. Otherwise describe manual suggestions and leave counts unverified.
+**v11 tool boundary.** No MCP revision tool ships here. Where local execution is authorized, run the [CLI](../INSTALL.md) in the manuscript directory and report the returned status. Otherwise describe manual suggestions and leave counts unverified.
 
 **Status**: Draft. Reference implementation ships in v3.1.
 
@@ -207,6 +207,8 @@ A conformant MCP server MUST:
 - Return outputs validating against the schemas
 - Honor delivery blocks from the epistemic ledger
 - Never invent content in `wi_arena_repackage`
+
+**Use it in Studio.** Studio ships no MCP tool. An authorized assistant with terminal access can run `python3 -m studio` and read the JSON. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

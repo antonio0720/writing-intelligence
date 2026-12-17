@@ -1,5 +1,7 @@
 # Writing Intelligence v3.0.0 — Sovereign Writing Operating System
 
+> **Looking for the current version?** This page records v3.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **Released**: May 26, 2026
 **Author**: Antonio T. Smith Jr. — Founder & CEO, Density6 LLC
 **License**: MIT (free, forever)

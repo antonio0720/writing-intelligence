@@ -343,3 +343,5 @@ and a button.
 **Not a criterion**: any AI-detector result. Detector scores are never a target.
 
 **Technique**: Full 7-pass pipeline with all v2.0 modules active
+
+**Use it in Studio.** Try a case in Studio with its key phrase locked. A changed lock must never reach the draft. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

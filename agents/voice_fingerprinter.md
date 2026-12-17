@@ -1,8 +1,10 @@
 # Voice Fingerprinter
 
-## Try this in v10
+## Try this in v11
 
 > Compare my sample and edited draft by sentence length and contractions. Identify one place where the shorter version loses my emphasis and explain why.
+
+**Use it in Studio.** Paste an approved sample into **Revise prose** to measure sentence length, spread and contractions. **Adapt to a voice** needs a local writer and confirmed permission. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 7
 **Artifact**: `VoiceFingerprintV3` + voice match report (`schemas/voice_fingerprint.schema.json`)

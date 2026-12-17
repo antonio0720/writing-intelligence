@@ -1,8 +1,10 @@
 # Scene Graph — Specialization of Architecture Graph
 
-## Try this in v10
+## Try this in v11
 
 > Reconstruct the scene as an ordered chain of actions. Identify where the revised version shows a reaction before its trigger.
+
+**Use it in Studio.** Copy one scene at a time into Studio and recheck its causes and consequences after accepting an edit. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Use when**: fiction, screenplay, narrative nonfiction, transmedia, audio drama, game cutscene, chapter, or any prose whose primary engine is scene-level cause and effect.
 

@@ -249,6 +249,8 @@ Every error is emitted in one shape:
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 The revision digests cover UTF-8 text including line endings. Recompute after changing normalization.
+
+**Use it in Studio.** Studio fingerprints are SHA-256 of the exact text. Changing one space changes them. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

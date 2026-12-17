@@ -1,11 +1,13 @@
 # Release Checklist — Writing Intelligence
 
-## v10 distribution checks
+## v11 distribution checks
 
+- [ ] Run `python3 -m unittest discover -s tests/v11` and `python3 scripts/build-studio.py`.
 - [ ] Run `python3 -m unittest discover -s tests/v10`. Run both packaged CLIs against the [worked example](../examples/v10.md), including the unreachable budget.
 - [ ] Check the four SKILL descriptions against 1,024 characters, count files against 200 and verify `wi_revision.py` in both CLI bundles.
 - [ ] Check the [starter prompts](../START_HERE.md), install routes, announcement and tagged downloads against the same commit. Compare each downloaded file with its digest.
 
+**Use it in Studio.** Launch the published Studio archive on a clean machine and run one task from its README. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 Releases are published by [`.github/workflows/release.yml`](../.github/workflows/release.yml),
 never by hand.

@@ -1,5 +1,7 @@
 # Writing Intelligence 10.0.0 — Revision under constraints
 
+> **Looking for the current version?** This page records v10.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 By Antonio T. Smith Jr. · Density6 LLC
 
 Download **writing-intelligence.skill** for the runtime. The authorship bundle also includes the new command. Craft and Story remain optional companions. Upload each desired .skill file separately.

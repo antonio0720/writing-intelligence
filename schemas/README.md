@@ -1,6 +1,6 @@
 # Writing Intelligence — Machine-Readable Schemas
 
-A v10 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
+A v11 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
 
 
 There are two schema families in this repository, and they answer different questions (plus a v9 schema, below).
@@ -78,6 +78,8 @@ A v3.0-conforming implementation MUST:
 3. Treat any `unsafe` source status as a delivery block.
 4. Treat any high-stakes domain output without an `epistemic_ledger` as a benchmark fail.
 5. Refuse to package a `delivery_bundle` that contains content not present in approved upstream artifacts.
+
+**Use it in Studio.** Studio reports are plain JSON and are not governed by these schemas. Read the `status` field first. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

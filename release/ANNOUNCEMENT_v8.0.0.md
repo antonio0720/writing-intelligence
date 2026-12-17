@@ -1,5 +1,7 @@
 # Writing Intelligence v8 — A Green Check Is Not a Good Novel
 
+> **Looking for the current version?** This page records v8.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **By Antonio T. Smith Jr. — Founder & CEO, Density6 LLC**
 
 ---

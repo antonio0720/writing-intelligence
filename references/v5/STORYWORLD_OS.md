@@ -492,6 +492,8 @@ The v3 schema at [`../../schemas/storyworld_memory.schema.json`](../../schemas/s
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Keep canon names locked. Compare the scene before and after for lost rules or costs.
+
+**Use it in Studio.** Copy canon names into Studio's protected phrases before editing a scene. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

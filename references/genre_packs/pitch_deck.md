@@ -1,9 +1,10 @@
 # Genre Pack: Pitch Deck / Investor Presentation
 
-## Try this in v10
+## Try this in v11
 
 > Reduce each slide to one claim and its strongest supporting figure. Keep the reporting period visible. Put assumptions and definitions in speaker notes.
 
+**Use it in Studio.** Work one slide at a time in **Revise prose** with a word target such as `25`. Lock the metric. Check growth and margin arithmetic in **Math expression**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

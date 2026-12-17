@@ -1,8 +1,10 @@
 # Dialogue Commander
 
-## Try this in v10
+## Try this in v11
 
 > Make this conversation less formal without changing the witness's quoted testimony. Flag every contraction that alters a character's established speech.
+
+**Use it in Studio.** Quoted lines are frozen in **Revise prose**. Use it on the narration around a conversation and leave the speech to this agent. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 6 (runs when dialogue is present)
 **Artifact**: Dialogue stress report (embedded in stress battery)

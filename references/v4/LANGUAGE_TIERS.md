@@ -47,6 +47,8 @@ A translated document carries the source document's claims. Verification does no
 
 Preserve the original alongside the translation, always. Law B applies with extra force here, because a translation error is invisible to a monolingual reader in a way a rewrite error is not.
 
-## Applying this in v10
+## Applying this in v11
 
 Report a measured count as measured. Describe improved flow as an editorial judgment.
+
+**Use it in Studio.** Studio's suggestions cover English. Other languages pass through unchanged or need a local writer you trust. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

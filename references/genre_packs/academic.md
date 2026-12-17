@@ -1,9 +1,10 @@
 # Genre Pack: Academic Writing
 
-## Try this in v10
+## Try this in v11
 
 > Bring the abstract under 200 words. Preserve the sample size, confidence interval and study design. Highlight any edit that turns an association into a cause.
 
+**Use it in Studio.** Run **Compare texts** between a chapter and the paper it draws on. Shared five-word sequences show where you need quotation marks or a citation. Then use **Revise prose** with Register Formal to expand contractions. Bracketed and parenthetical year citations stay frozen. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

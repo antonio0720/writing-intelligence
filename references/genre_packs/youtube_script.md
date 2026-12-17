@@ -1,9 +1,10 @@
 # Genre Pack — YouTube Script
 
-## Try this in v10
+## Try this in v11
 
 > Rewrite the first 30 seconds around the demonstration. Mark what appears on screen, remove repeated narration and check where the episode delivers the opening promise.
 
+**Use it in Studio.** Choose Spoken and set a target for the first 30 seconds, about 75 words. Lock the title promise so the hook still pays it off. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

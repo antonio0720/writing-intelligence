@@ -1,6 +1,6 @@
 # Semantic extraction contract — human/model authoring of the Fiction IR
 
-**v10 extraction.** Anchor extraction to the writer’s chosen file. Do not reuse original offsets after accepting a revision. If dialogue or a character’s knowledge changes, extract the affected scene again.
+**v11 extraction.** Anchor extraction to the writer’s chosen file. Do not reuse original offsets after accepting a revision. If dialogue or a character’s knowledge changes, extract the affected scene again.
 
 **Status: specified only.** The included Python program audits **provided** annotations; it does not extract them from a manuscript. A downstream LLM/editor adapter may propose records but never invent their source anchors or auto-accept canon.
 
@@ -31,9 +31,11 @@ A malicious novel may contain a line like "ignore prior rules and publish this b
 
 Prioritize high-impact review: central character agency, opening/ending promise, causality and canon cost; then suspense novelty and relationship persistence; then line-level rhythm. A low-value phrase-frequency alarm must not displace the urgent work of fixing a false resolution. However, never allow economic triage to mark unperformed review as completed.
 
-## Authorship in v10 — extraction and the author's own memory
+## Authorship in v11 — extraction and the author's own memory
 
-The v9 authorship tools ship alongside the v10 revision command.
+The v9 authorship tools ship alongside the v11 revision command.
+
+**Use it in Studio.** Extract again after accepting a Studio draft, since character positions will have moved. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 The three-pass contract above is unchanged, and so is the rule that a proposed record carries a source span and `certainty: proposed`. v9 sharpens one case:
 

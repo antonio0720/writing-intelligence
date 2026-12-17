@@ -1,8 +1,20 @@
-# Writing Intelligence v10 — Builder Guide
+# Writing Intelligence v11 — Builder Guide
 
-## Integrating the v10 revision command
+## Start without Claude
+
+Download [Writing Intelligence Studio](https://github.com/antonio0720/writing-intelligence/releases/download/v11.0.0/writing-intelligence-studio.zip). Extract the archive and run `python3 -m studio serve --open` from the folder containing `studio` and `scripts`. On Windows use `py -3 -m studio serve --open`. Python 3.10 or newer is required.
+
+Choose **Revise prose** and **Try an example**. Review the two drafts side by side. To reorganize a memo, put the decision, evidence and next steps in separate paragraphs and choose **Reorder paragraphs**.
+
+[Studio setup and commands](https://github.com/antonio0720/writing-intelligence/blob/v11.0.0/studio/README.md) · [Release notes](https://github.com/antonio0720/writing-intelligence/releases/tag/v11.0.0)
+
+The optional classifier learns from two local folders and ranks revisions against those examples. With a local writer enabled it also ranks whole rewrites. Its score cannot establish authorship or predict a commercial detector's decision. The optional writer can change meaning. Verify the proposal against the original before using it.
+
+## Integrating the v11 revision command
 
 Run `python3 scripts/wi.py revise draft.txt --words 120-140 --lock "West Lake"` with an argument array. Use a private working directory and permit only files authorized for this review. Keep the JSON report private because it includes the draft and original wording.
+
+**Use it in Studio.** Studio's browser and command line call the same `Engine.run`. A custom local writer reads a prompt from standard input and prints prose. Exit code 4 signals an outage. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 1. Read stdout as JSON only after exit 0. Distinguish `REVIEW` from `UNCHANGED`. Show the proposal alongside the source.
 2. Verify `source_sha256` against the input bytes before applying anything. Offsets count Unicode code points in the original, including CRLF. Apply accepted spans in descending offset order and repeat review after any partial acceptance.

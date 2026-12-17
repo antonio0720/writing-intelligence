@@ -270,6 +270,8 @@ Use the review ledger, `prototypes/wi9/wi9_phrase_review.py`, so the decision is
 
 Any edit to the draft changes its digest and makes the old decisions stale; re-scan. The reviewer name is declared, not authenticated, and a reviewed phrase is not proof of origin or of source truth. Editing a phrase to change a scanner's output, rather than to say the thing better, is outside this system's purpose.
 
-## v10 practice
+## v11 practice
 
 Compare each proposed substitution with the sentence it came from. Reject any edit that changes scope.
+
+**Use it in Studio.** Standard in **Revise prose** replaces wordy stock phrases such as “due to the fact that”. Use this list for the ones it leaves. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

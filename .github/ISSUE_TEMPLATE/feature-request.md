@@ -33,6 +33,8 @@ If this touches authorship, voice, sources or venues, say how it keeps: source b
 ## Would you build it?
 Are you willing to submit a PR for this, or are you requesting someone else build it?
 
-## v10 details
+## v11 details
 
-Describe a v10 request that fails today and one case where the tool should refuse to propose a change.
+Describe a v11 request that fails today and one case where the tool should refuse to propose a change.
+
+**Use it in Studio.** Check the current Studio task list first and say which task comes closest. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

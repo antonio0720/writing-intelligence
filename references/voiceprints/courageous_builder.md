@@ -1,9 +1,10 @@
 # Voiceprint — Courageous Builder
 
-## Try this in v10
+## Try this in v11
 
 > Rewrite this setback message for a shop owner. Name the missed target plainly, acknowledge the work already done and give one action within reach today.
 
+**Use it in Studio.** Lock the line that states the risk you are taking. Use **Revise prose** on Standard to trim the setup around it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pattern**: Branded operator persona. Reusable for founder assistants, ministry assistants, sales assistants, grant assistants, vertical bots — any voice that speaks to people who are building something hard and need both honesty and momentum.
 

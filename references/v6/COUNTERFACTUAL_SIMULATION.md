@@ -568,6 +568,8 @@ The asymmetry from [`../v5/STALENESS.md`](../v5/STALENESS.md) §8 applies unchan
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Simulate a proposed cut before adopting it. Identify the dependency that loses support.
+
+**Use it in Studio.** Make two Studio drafts with different settings and simulate each before choosing. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

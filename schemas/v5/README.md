@@ -1,6 +1,6 @@
 # Writing Intelligence v5 — State Schemas
 
-A v10 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
+A v11 revision report contains source offsets and fingerprints. Keep it separate from schema-governed claims and approvals. Use only the reviewed draft when creating a new document version.
 
 
 The fifteen schemas in this directory describe the objects a v5 workspace **holds**, not the artifacts a writing pass **produces**. That distinction is the whole reason this directory exists alongside `../`.
@@ -192,6 +192,8 @@ Every schema in this directory:
 - sets `"additionalProperties": false` wherever the shape is closed, and uses `unevaluatedProperties` where a variant composes a shared base;
 - constrains digests as `^sha256:[0-9a-f]{64}$` and logical ids as a lowercase UUID string;
 - keeps shared shapes — digest, logical id, timestamp, actor, basis, evidence mode — in local `$defs` and references them with `$ref`, so each file validates standalone with no network retrieval.
+
+**Use it in Studio.** Copy accepted Studio wording into a new version before creating v5 records for it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Author
 

@@ -135,6 +135,8 @@ These cap the maximum score at 65 regardless of other category marks:
 | 70-79 | C | Usable but soft. Needs argument and voice tightening. |
 | Below 70 | D/F | Weak. Significant revision required across multiple categories. |
 
-## v10 practice
+## v11 practice
 
 Record actual counts separately. Give no extra points simply for reaching the target word count.
+
+**Use it in Studio.** Score the original and the Studio proposal separately, without knowing which is which. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

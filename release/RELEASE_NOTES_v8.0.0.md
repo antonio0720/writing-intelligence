@@ -1,5 +1,7 @@
 # Writing Intelligence v8.0.0 — Story Intelligence
 
+> **Looking for the current version?** This page records v8.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **v4–v7 built an evidence standard for prose that makes claims. v8 holds fiction to the same standard — and refuses, permanently, to let a structural pass stand in for a good novel.**
 
 Free. Open source. MIT. Forever.

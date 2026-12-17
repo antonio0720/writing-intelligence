@@ -1,9 +1,10 @@
 # Genre Pack: Sermons
 
-## Try this in v10
+## Try this in v11
 
 > Shape these notes into a spoken opening and a closing refrain. Preserve the scripture quotation and translation. Mark pauses and distinguish my interpretation from the passage.
 
+**Use it in Studio.** Choose Spoken in **Revise prose** and lock the text you are preaching from. Read each contraction aloud. Restore the full form where you want weight. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

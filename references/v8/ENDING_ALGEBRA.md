@@ -49,6 +49,8 @@ A character can start wanting to win a medal and later want to protect a friend.
 5. `arc_family=flat, ending=sweet` => valid; no forced personal change.
 6. `two protagonists with opposed goals` => two independent ending projections; no synthesized “book succeeded” scalar.
 
-## Applying this in v10
+## Applying this in v11
 
 Compare the ending before and after revision. Preserve the distinction between what the character wanted and needed.
+
+**Use it in Studio.** Lock the final choice and its cost before trimming an ending. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

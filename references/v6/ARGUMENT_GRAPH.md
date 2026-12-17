@@ -433,6 +433,8 @@ Arguments are scored on **structural assertions only**. There is no benchmark fo
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 After trimming an argument, check that every conclusion still has a supporting premise.
+
+**Use it in Studio.** **Reorder paragraphs** moves whole paragraphs. Recheck which claim each one supports afterwards. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

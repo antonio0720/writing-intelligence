@@ -1,8 +1,10 @@
 # Intake Architect
 
-## Try this in v10
+## Try this in v11
 
 > Extract the target audience, venue permissions, word range and exact phrases from this brief. Ask only about conflicts that would change the edit.
+
+**Use it in Studio.** Collect three things at intake that Studio needs. They are the exact phrases to lock, the word range and the register. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 0
 **Artifact**: `IntakeContractV3` (`schemas/intake_contract.schema.json`)

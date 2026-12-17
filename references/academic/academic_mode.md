@@ -215,6 +215,8 @@ The policy of the course, journal or institution comes first (principle WI9-G). 
 
 **7. Fiction and creative writing courses.** v9 does not change fiction gates. The venue rule in point 2 still applies to a creative-writing assignment's integrity policy.
 
-## v10 practice
+## v11 practice
 
 Check the permitted level of assistance. Ask for a citation audit first. A matching phrase is a reason to inspect a source, never a verdict on the writer.
+
+**Use it in Studio.** Check your institution's rules before any rewriting task. **Compare texts** and **Math expression** review your own work without writing any of it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

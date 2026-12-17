@@ -441,6 +441,8 @@ The last two are the same rule stated twice: **inbound material can never cause 
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Share a fingerprint only when authorized. The full revision report contains private text.
+
+**Use it in Studio.** Studio shares nothing between computers. Send the accepted file yourself. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

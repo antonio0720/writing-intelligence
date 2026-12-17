@@ -1,9 +1,10 @@
 # Genre Pack — Social Media
 
-## Try this in v10
+## Try this in v11
 
 > Cut this post to the platform's character limit, including the link. Keep the disclosure visible before the fold and report the counted characters separately from words.
 
+**Use it in Studio.** Set a tight target such as `30` in **Revise prose**. If it returns HOLD, the post needs one fewer idea. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **v3.0 Domain Pack Schema**
 

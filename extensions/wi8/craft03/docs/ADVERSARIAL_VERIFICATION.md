@@ -27,6 +27,8 @@
 
 Run `bash tests/v8_craft/run.sh`. For the current archive, count and actual outputs are recorded separately in `receipts/LOCAL_CRAFT03_TESTS.json`. Falsification should happen at the layer claiming truth. This suite cannot prove the upstream v6 adapter because no such adapter is included.
 
-## Using v10
+## Using v11
 
 Test a shortened opening that loses its inciting event. The word count may pass while the story check fails.
+
+**Use it in Studio.** Add one Studio case of your own. Lock a phrase the scene depends on and confirm an impossible target returns HOLD. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

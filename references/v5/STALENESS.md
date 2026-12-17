@@ -351,6 +351,8 @@ Coverage is reported the way every other measurement in this project is reported
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 When the source hash changes, regenerate the proposal before applying source offsets.
+
+**Use it in Studio.** If the original changes, run the Studio task again. Old positions no longer apply. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

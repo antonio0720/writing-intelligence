@@ -1,6 +1,8 @@
 # Migrating v4 → v5
 
-**Moving to v10 today.** Back up the entire workspace, including hidden files and `wi.lock`. Use [the current installation guide](INSTALL.md) and test on a copy. The v10 revision command can operate directly on a manuscript file without migrating the workspace.
+**Moving to v11 today.** Back up the entire workspace, including hidden files and `wi.lock`. Use [the current installation guide](INSTALL.md) and test on a copy. The v11 revision command can operate directly on a manuscript file without migrating the workspace.
+
+**Use it in Studio.** Work in Studio on a copy outside the workspace, then bring the accepted text back through this process. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 > **v9 note:** this guide is historical and unchanged. For the current upgrade path, including v8 -> v9, see the v8 -> v9 section of [`UPGRADE_README.md`](../UPGRADE_README.md).
 

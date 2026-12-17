@@ -403,6 +403,8 @@ The test is not a preference for austerity. It is the only ordering rule that su
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Keep revision outside the mutable workspace until the writer adopts a proposal.
+
+**Use it in Studio.** Studio sits outside the workspace. Bring accepted text back as a new version. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

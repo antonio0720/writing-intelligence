@@ -44,6 +44,8 @@ Any detector or third-party tool output, recorded as-is with tool and date.
 ## Notes
 Anything else useful.
 
-## v10 details
+## v11 details
 
-For v10, report observable changes to meaning or cadence with synthetic examples and the exact options used.
+For v11, report observable changes to meaning or cadence with synthetic examples and the exact options used.
+
+**Use it in Studio.** Name the Studio task and whether a local writer was enabled. Use text you are free to publish. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,9 +1,10 @@
 # Genre Pack: Sales Copy
 
-## Try this in v10
+## Try this in v11
 
 > Revise this outreach into a 90-word note. Start with the buyer's stated problem, retain the trial terms and end with one low-pressure question.
 
+**Use it in Studio.** Lock the offer, the price and the guarantee. Try Standard and Strong in **Revise prose** and keep whichever one you would say to the customer's face. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

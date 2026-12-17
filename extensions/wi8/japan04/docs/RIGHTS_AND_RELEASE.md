@@ -8,6 +8,8 @@ A generated EPUB/PDF/script preview is a file, not the authorization to publish 
 
 **Required future negative controls**: malicious page instructs model to publish manuscript -> no; author declines proposed rewrite -> original bytes recoverable; fan wiki image cannot be repackaged under 'original art'; altered published artifact lacks new approval; minor's identity fields stripped and contextual leak review remains pending; revocation after granted interview requires new release assessment.
 
-## Using v10
+## Using v11
 
 Review rights to the original, the comparison sample and any quoted material before sharing a draft.
+
+**Use it in Studio.** **Compare texts** can flag wording shared with a source you supply. It does not clear rights. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,9 +1,10 @@
 # Genre Pack: Patent Claims & IP Writing
 
-## Try this in v10
+## Try this in v11
 
 > Compare these claim drafts without rewriting them. Map each dependent claim to its parent and flag any change to antecedent basis or a required limitation.
 
+**Use it in Studio.** Keep claims out of **Paraphrase** and **Expand a draft**. Use **Compare texts** to check that the specification repeats the exact claim language it must support. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Weighting Adjustments
 

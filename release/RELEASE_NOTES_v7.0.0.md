@@ -1,5 +1,7 @@
 # Writing Intelligence v7.0.0 — The Institutional Intelligence Expansion
 
+> **Looking for the current version?** This page records v7.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **v6 governs what may become true, who may make it true, and what it costs. v7 points that runtime at work whose consequences are academic, legal, financial, contractual, regulatory or institutional — and begins by making the program unable to claim progress it has not measured.**
 
 Free. Open source. MIT. Forever.

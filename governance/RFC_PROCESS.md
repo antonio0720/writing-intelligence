@@ -374,3 +374,5 @@ Three laws bind every contribution:
   basis and the resulting proof closure.
 
 The RFC process exists to keep all three alive.
+
+**Use it in Studio.** Use **Reorder paragraphs** to put the proposal first and **Revise prose** on Light to trim it. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

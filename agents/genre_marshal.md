@@ -1,8 +1,10 @@
 # Genre Marshal
 
-## Try this in v10
+## Try this in v11
 
 > Adapt this research memo for a public newsletter. Tell me which evidence rules remain binding and which technical terms can move to a glossary.
+
+**Use it in Studio.** Set the register in Studio to match the genre call. Formal expands contractions, Spoken adds them and Neutral leaves them alone. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 1
 **Artifact**: `GenreStackV3` (`schemas/genre_stack.schema.json`)

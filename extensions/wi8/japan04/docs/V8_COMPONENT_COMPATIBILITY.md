@@ -9,6 +9,8 @@
 
 **Integration rule:** canon write and version identity remain with the existing v5/v6 core. Four independent diagnostic packages can coexist as proposed adapters, but their disagreements must be typed, never average themselves into a false novel-wide truth. No package changes the creative author's approved story without a decision bound to exact state.
 
-## Using v10
+## Using v11
 
 Run the Story checks after revision and compare the updated projection with the prior one.
+
+**Use it in Studio.** Studio runs beside these components and shares no files with them. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

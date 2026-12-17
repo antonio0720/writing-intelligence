@@ -1,9 +1,10 @@
 # Voiceprint: Academic Rigorous
 
-## Try this in v10
+## Try this in v11
 
 > Revise this discussion in the register of my methods section. Preserve the limits of the evidence and flag any verb that overstates the result.
 
+**Use it in Studio.** Choose Formal in **Revise prose** to expand contractions. Keep hedges such as “may” and “suggests” under protected phrases. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Identity
 

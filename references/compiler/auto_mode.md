@@ -1,8 +1,10 @@
 # Compiler Auto-Mode Engine
 
-## Try this in v10
+## Try this in v11
 
 > Choose a review path for this mixed memoir and policy essay. Explain which passages need firsthand confirmation and which require external sources.
+
+**Use it in Studio.** Studio has no automatic mode. You choose the task, see every change and decide what to keep. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Purpose
 

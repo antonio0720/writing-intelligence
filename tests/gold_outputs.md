@@ -211,3 +211,5 @@ Score: 92/100. Emotion shown through action (keys on counter, staring into
 fridge, clock detail). Subtext (the restaurant call reveals without
 explaining). Dialogue compressed. No adverbs on tags. Power dynamic visible.
 The final line carries the weight.
+
+**Use it in Studio.** Use **Compare texts** to measure how much wording a new draft shares with the gold version. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

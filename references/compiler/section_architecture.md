@@ -1,8 +1,10 @@
 # Section Architecture
 
-## Try this in v10
+## Try this in v11
 
 > Allocate 600 words across problem, evidence and recommendation. Reserve room for the required disclaimer and show the remaining allowance after each section.
+
+**Use it in Studio.** Give each section its own word range in **Revise prose** and add up the results before assembling the document. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 ## Principle
 

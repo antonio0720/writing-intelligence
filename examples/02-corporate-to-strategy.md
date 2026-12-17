@@ -61,6 +61,8 @@ Our leadership team is committed to empowering our people to deliver best-in-cla
 
 *Try it yourself: paste the "Before" text and ask "Rewrite this as a strategy memo using the sovereign commander voice and strategy genre pack."*
 
-## Try this in v10
+## Try this in v11
 
 > Keep the decision, owner and timing while trimming this memo to the requested length.
+
+**Use it in Studio.** Paste the “before” text, choose Strong, then run **Reorder paragraphs** with labelled openings. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

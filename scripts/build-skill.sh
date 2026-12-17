@@ -68,7 +68,10 @@ PAYLOAD=(
   PATENTS.md
   agents
   docs
-  governance
+  # The ADR template remains a repository-only contributor resource.
+  governance/RELEASE_CHECKLIST.md
+  governance/RFC_PROCESS.md
+  governance/VERSIONING.md
   plans
   references/v4
   references/v5
@@ -296,6 +299,7 @@ if command -v python3 >/dev/null 2>&1; then
       exit 1
     fi
   done
+  python3 -m unittest discover -s tests/v11
   python3 -m unittest discover -s tests/v10
   bash scripts/test-v9.sh
   # v8: the four story engines and their cross-engine twins.
@@ -663,6 +667,7 @@ fi
 # Checksum and publish
 # --------------------------------------------------------------------------
 echo "==> Checksum"
+python3 scripts/build-studio.py
 
 if command -v shasum >/dev/null 2>&1; then
   ( cd "$OUT_DIR" && shasum -a 256 "$NAME.skill" > "$NAME.skill.sha256" )

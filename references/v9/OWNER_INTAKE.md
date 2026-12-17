@@ -40,6 +40,8 @@ An automated security and correctness review of the v9 code was run from a fresh
 
 Everything else in [`WAVES.yaml`](WAVES.yaml) marked open is engineering work: the private vault (WI9-02), the thought-fidelity pass (WI9-04), and the last WI9-08 items listed there.
 
-## v10 practice
+## v11 practice
 
-For v10 evaluation, supply only authorized samples and the intended register. Use synthetic material when sharing receipts publicly.
+For v11 evaluation, supply only authorized samples and the intended register. Use synthetic material when sharing receipts publicly.
+
+**Use it in Studio.** Ask the writer for phrases to lock, a word range and an approved sample. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

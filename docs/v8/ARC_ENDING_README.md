@@ -1,6 +1,8 @@
 # Writing Intelligence v8 — Arc, Want/Need & Ending Intelligence
 
-**Using Story with v10.** Try “Review my last scene for the decision that resolves the central conflict. Keep the last line intact and show me where the consequence lands.” Review arc findings before line edits. Use the runtime for revision and the Story bundle for the arc checks.
+**Using Story with v11.** Try “Review my last scene for the decision that resolves the central conflict. Keep the last line intact and show me where the consequence lands.” Review arc findings before line edits. Use the runtime for revision and the Story bundle for the arc checks.
+
+**Use it in Studio.** Lock the decisive line, then tighten the paragraphs before it in **Revise prose**. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Independent ZIP #2.** This package implements the arc/ending portion of the user-supplied **120-requirement** specification while preserving the 60 previous fiction/thriller requirements as *references* to the separately delivered ZIP #1. It is **not** a replacement for that ZIP, does **not** incorporate its source code, and does **not** edit GitHub.
 

@@ -1,5 +1,7 @@
 # Writing Intelligence v6.0.0 — The Sovereign Meaning Runtime
 
+> **Looking for the current version?** This page records v6.0.0. [Get the latest release](https://github.com/antonio0720/writing-intelligence/releases/latest) for Studio, the browser editor that works without an assistant account.
+
 **v3 governs how well the writing is built. v4 governs what may be claimed about it. v5 governs what a finished document can prove about itself. v6 governs what may become true, who is permitted to make it true, and what it costs.**
 
 Free. Open source. MIT. Forever.

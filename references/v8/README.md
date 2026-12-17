@@ -1,7 +1,8 @@
 # references/v8 — Story Intelligence
 
-**Using v10.** Separate narration from dialogue. Compare the edited scene against the existing story state before adopting a shorter version.
+**Using v11.** Separate narration from dialogue. Compare the edited scene against the existing story state before adopting a shorter version.
 
+**Use it in Studio.** Use Story for structure and Studio for sentences. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 v8 is the fiction half of Writing Intelligence brought up to the evidence standard v4–v7 built. It was delivered as four independent packages, each built and tested on its own, and folded into this repository additively — no v4–v7 file changed behaviour, and nothing from the four packages was dropped.
 
@@ -49,4 +50,4 @@ bash scripts/test-v8.sh
 
 All four suites, the positive controls, the refusals (exit 2), the publication holds (exit 3), and the 340-requirement count.
 
-> In v10, use the [authorship tools](../v9/README.md) for memoir and the revision command on narration only. Preserve dialogue and story facts. Cadence follows the thought.
+> In v11, use the [authorship tools](../v9/README.md) for memoir and the revision command on narration only. Preserve dialogue and story facts. Cadence follows the thought.

@@ -361,6 +361,8 @@ The last row is the one that cannot be answered without a knowledge axis, and it
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Keep effective dates distinct from the date the writer approved a revised sentence.
+
+**Use it in Studio.** Note the date you accepted a Studio draft. The report does not record one. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

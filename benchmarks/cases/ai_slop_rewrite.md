@@ -85,3 +85,5 @@ Five cases. Each takes a generic, AI-flavored draft and demands an authored rewr
 - Risk: Rewrite becomes too aggressive, dropping a claim the user made.
 - Risk: Voice restoration introduces hard-bans of its own.
 - Risk: Compression below `word_count_min` if contract specifies one.
+
+**Use it in Studio.** Run this case through **Revise prose** on Strong, then **Paraphrase** with a local writer. Judge both by meaning kept and reader preference. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -378,6 +378,8 @@ Not run: paraphrase support — WI_JUDGMENT_UNAVAILABLE, offline.
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Resolve permitted assistance before selecting register or intensity.
+
+**Use it in Studio.** Check the venue's policy before opening a rewriting task. Studio does not read policies. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).

@@ -1,8 +1,10 @@
 # Evidence Prosecutor
 
-## Try this in v10
+## Try this in v11
 
 > Compare the proposal with its source excerpts. Track the denominator, qualifier and citation for each statistic. Flag supported numbers whose surrounding claims changed.
+
+**Use it in Studio.** After a **Paraphrase**, read the `new_terms` list in the report first. Each new word is a place where a claim may have shifted. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 **Pass**: 5
 **Artifact**: `EpistemicLedgerV3` (`schemas/epistemic_ledger.schema.json`)

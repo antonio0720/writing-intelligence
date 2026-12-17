@@ -1,8 +1,10 @@
 # The Writing Board — Twelve Specialist Agents
 
-## Try this in v10
+## Try this in v11
 
 > Route this 150-word grant summary through intake, evidence, revision and delivery. Show where the length limit conflicts with required wording. Keep the unedited source available for review.
+
+**Use it in Studio.** Studio covers the sentence-level jobs of this board without any assistant. **Revise prose** edits, **Compare texts** checks shared wording and **Reorder paragraphs** handles structure. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
 
 Writing Intelligence decomposes the 11-pass kernel into a coordinated multi-agent writing board. Each agent owns one job and emits one artifact. The board runs as a single skill or as a multi-agent orchestration.
 

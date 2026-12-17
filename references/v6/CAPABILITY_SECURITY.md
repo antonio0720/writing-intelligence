@@ -586,6 +586,8 @@ The last row is worth reading beside the threat table in [`../v5/SECURITY_MODEL.
 
 *Author: Antonio T. Smith Jr. · Density6 LLC · MIT.*
 
-## Applying this in v10
+## Applying this in v11
 
 Request only permission to read the draft and sample. Treat publication as a separate decision.
+
+**Use it in Studio.** Start Studio without `--writer` when no outside program should run. [Get Studio](https://github.com/antonio0720/writing-intelligence/releases/latest).
